@@ -1,0 +1,22 @@
+{
+  "benchmark": "BLS12-381 G1 variable-base MSM",
+  "library": "arkworks ark-ec 0.5.0 / ark-bls12-381 0.5.0 (parallel, asm)",
+  "algorithm": "Pippenger, signed digits (msm_bigint_wnaf)",
+  "d": 472756,
+  "scalars": "full",
+  "scalar_distribution": "uniform F_r (255-bit)",
+  "cpu_model": "INTEL(R) XEON(R) GOLD 6538Y+",
+  "os": "linux x86_64",
+  "rayon_threads": 8,
+  "seed": 20261209,
+  "setup_seconds": 7.241,
+  "warmup": 5,
+  "reps": 20,
+  "mean_seconds": 0.895548,
+  "std_seconds": 0.008394,
+  "min_seconds": 0.874629,
+  "median_seconds": 0.896332,
+  "max_seconds": 0.906895,
+  "correctness": "msm == naive on first 1024; all runs == reference",
+  "run_seconds": [0.902481, 0.896402, 0.874629, 0.903554, 0.895658, 0.897536, 0.896473, 0.896152, 0.906895, 0.901556, 0.896262, 0.903683, 0.902003, 0.890333, 0.900962, 0.875778, 0.894646, 0.889974, 0.895956, 0.890020]
+}

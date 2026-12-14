@@ -1,0 +1,53 @@
+
+===== attempt 1 started 2026-12-13T04:19:15.109295+00:00 =====
+["/home/chenmengjia/.venv-real/bin/python", "real_threshold/run_paillier_multiprocess.py", "--parties", "4", "--corruption-threshold", "1", "--key-length", "3072", "--base-port", "44600", "--drop-player-id", "1", "--output-dir", "/home/chenmengjia/samp-paper-rerun-20261212/threshold/paillier_dkg_3072_n4_drop1/run-output"]
+{
+  "parties": 4,
+  "corruption_threshold": 1,
+  "reconstruction_threshold": 3,
+  "drop_player_id": 1,
+  "online_subset": "2,3,4",
+  "key_length_requested": 3072,
+  "logical_clients": 4,
+  "ciphertexts_per_client": 1,
+  "canonical_ciphertext_bytes_per_client": 769,
+  "modulus_bits": [
+    3076,
+    3076,
+    3076,
+    3076
+  ],
+  "modulus_fingerprint": "6e711ab653463c45",
+  "dkg_seconds_by_party": [
+    6956.984378,
+    6956.996481,
+    6956.996716,
+    6956.985521
+  ],
+  "encrypt_seconds_by_party": [
+    0.033576,
+    0.033638,
+    0.033573,
+    0.033817
+  ],
+  "broadcast_and_aggregate_seconds_by_party": [
+    0.002408,
+    0.002226,
+    0.00226,
+    0.001952
+  ],
+  "partial_decrypt_seconds_by_online_party": [
+    0.553019,
+    0.552213,
+    0.5518
+  ],
+  "combine_seconds_by_online_party": [
+    0.000271,
+    0.000263,
+    0.000265
+  ],
+  "critical_path_round_seconds": 0.589515,
+  "wall_seconds_including_dkg_and_startup": 6959.390491959988,
+  "full_private_key_present": false,
+  "distributed_decryption": "PASS"
+}

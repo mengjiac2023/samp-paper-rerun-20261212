@@ -1,0 +1,4 @@
+
+===== attempt 1 started 2026-12-12T23:13:51.994240+00:00 =====
+["/home/chenmengjia/.cargo/bin/cargo", "build", "--release", "--locked"]
+    Finished `release` profile [optimized] target(s) in 0.04s

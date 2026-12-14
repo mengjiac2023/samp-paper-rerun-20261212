@@ -1,0 +1,36 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/samp-g1-dropout/benchmarks/msm_bls12_381/target/release/client_commit",
+    "--d",
+    "472756",
+    "--bits",
+    "16",
+    "--reps",
+    "10",
+    "--warmup",
+    "3"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 73.21451571997022,
+  "environment_overrides": {
+    "RAYON_NUM_THREADS": "1"
+  },
+  "finished_at_utc": "2026-12-12T23:16:07.308174+00:00",
+  "job": "cifar100_d472756_t1",
+  "output_sha256": {
+    "attempt-1.json": "4872ee3505aa74e482b60a96b89d1f58b13608b977ea95958db8638c0f089ff9",
+    "console.log": "311610399992dc7c4d8b98a7a65416566d14ca8df2b565cf0f730e8bbca88310",
+    "result.json": "ac1137722feb452c7f2d56b3228dd4cf9ab1e9733f915d8bf075a50b26cd56e9"
+  },
+  "return_code": 0,
+  "stage": "commit",
+  "started_at_utc": "2026-12-12T23:14:54.092214+00:00",
+  "validation": {
+    "commit_mean_seconds": 0.618867,
+    "d": 472756,
+    "generator_seconds": 61.959,
+    "threads": 1
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-real/bin/python",
+    "real_threshold/run_paillier_multiprocess.py",
+    "--parties",
+    "4",
+    "--corruption-threshold",
+    "1",
+    "--key-length",
+    "3072",
+    "--base-port",
+    "44600",
+    "--drop-player-id",
+    "1",
+    "--output-dir",
+    "/home/chenmengjia/samp-paper-rerun-20261212/threshold/paillier_dkg_3072_n4_drop1/run-output"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 6959.530190211954,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-13T06:15:14.641006+00:00",
+  "job": "paillier_dkg_3072_n4_drop1",
+  "output_sha256": {
+    "attempt-1.json": "de4ea0e40f223b02a5ba54d459c3880fee6b2fd3bd08d22654b5b1c52993b42e",
+    "console.log": "f9945909d5b82cdc0ec5284b39ba3b51f957ff0c50bf72daf9b832c32d642a53",
+    "run-output/party_0.log": "3079cc6b366c3f0f8a4c40246dafd2eaca3a4007fec69873ecb232eef4a20d8f",
+    "run-output/party_1.log": "6c12f36e4fc2ce04aefd2df03ab65cff162728556b23f45daf4e7d1f06fc4945",
+    "run-output/party_2.log": "46be8d5d9887de9acac697291d3b31c4c13033b91aeb9b746e6187dc3bc1d2d3",
+    "run-output/party_3.log": "b56ed68c5f9b8fd79aeecf0d6fdc5e193a3a2b0b8321c3dff4c326891a6840f6",
+    "run-output/summary.json": "d5642b89bb78d45281dac1963322c4013bbeaa20edc0af5d223f62b714a486a2"
+  },
+  "return_code": 0,
+  "stage": "threshold",
+  "started_at_utc": "2026-12-13T04:19:15.109295+00:00",
+  "validation": {
+    "canonical_ciphertext_bytes_per_client": 769,
+    "critical_path_round_seconds": 0.589515,
+    "dkg_seconds_max": 6956.996716,
+    "modulus_bits": 3076,
+    "online_subset": "2,3,4"
+  }
+}

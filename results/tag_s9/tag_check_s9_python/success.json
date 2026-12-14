@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-training/bin/python",
+    "benchmarks/projection_check/bench_tag_check_s9.py",
+    "--runs",
+    "20",
+    "--warmup",
+    "2",
+    "--backend",
+    "python",
+    "--output",
+    "/home/chenmengjia/samp-paper-rerun-20261212/tag_s9/tag_check_s9_python/result.json"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 19.727129750011954,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-12T23:09:19.870359+00:00",
+  "job": "tag_check_s9_python",
+  "output_sha256": {
+    "attempt-1.json": "aacdc3e559bcc7eb735675194d53d587367f1f314891c3301d48e3c2734014a0",
+    "console.log": "996dd9d0a86fbc461a16816c52c625b1e883bdb8407f8c2322ede19999a63371",
+    "result.json": "66d02c963dc807e4c6ad12669323fa694ddadf55792703568f85233c38793062"
+  },
+  "return_code": 0,
+  "stage": "tag_s9",
+  "started_at_utc": "2026-12-12T23:09:00.141712+00:00",
+  "validation": {
+    "json": "result.json",
+    "top_level_type": "dict"
+  }
+}

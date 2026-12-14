@@ -1,0 +1,44 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/samp-g1-dropout/benchmarks/msm_bls12_381/target/release/samp-msm-bls12-381",
+    "--scalars",
+    "full",
+    "--reps",
+    "20",
+    "--warmup",
+    "5"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 31.634134934982285,
+  "environment_overrides": {
+    "RAYON_NUM_THREADS": "8"
+  },
+  "finished_at_utc": "2026-12-12T23:12:27.309938+00:00",
+  "job": "d472756_full_t8",
+  "output_sha256": {
+    "attempt-1.json": "837191838f224c6919b36f938055b0e3cf7d65872c9e25acbd941b515c27a93f",
+    "console.log": "b701086d6eb2c427c532dc64d3419314001b5b700f397898a13a32d75c7e913d",
+    "result.json": "bc6830b54a62447aeaa2c535d3ac9f9834311da939efb438e2d4fde97b19a81b"
+  },
+  "return_code": 0,
+  "stage": "msm",
+  "started_at_utc": "2026-12-12T23:11:55.674387+00:00",
+  "validation": {
+    "keys": [
+      "algorithm",
+      "benchmark",
+      "correctness",
+      "cpu_model",
+      "d",
+      "library",
+      "max_seconds",
+      "mean_seconds",
+      "median_seconds",
+      "min_seconds",
+      "os",
+      "rayon_threads"
+    ]
+  }
+}

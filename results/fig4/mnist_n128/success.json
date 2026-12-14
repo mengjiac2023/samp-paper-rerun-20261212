@@ -1,0 +1,41 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-training/bin/python",
+    "paper_scalability.py",
+    "--n",
+    "128",
+    "--runs",
+    "6",
+    "--quan-bits",
+    "16",
+    "--quan-alpha",
+    "5.0",
+    "--seed",
+    "42",
+    "--model",
+    "mnist",
+    "--workers",
+    "30",
+    "--output",
+    "/home/chenmengjia/samp-paper-rerun-20261212/fig4/mnist_n128/result.json"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 274.03400406299625,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-13T07:37:41.246299+00:00",
+  "job": "mnist_n128",
+  "output_sha256": {
+    "attempt-1.json": "f4aed5c06928ea36c1e0de0a961df476c08cd249ba73f85763b46b0119752cff",
+    "console.log": "468ad330e37f655150c3bbdffe0adcb2204ccd224d23dc6a743044e207a2badc",
+    "result.json": "690d79b2676e9a22e8416e24779cf797d08b40b8cec9eb25b4977954b01d24d3"
+  },
+  "return_code": 0,
+  "stage": "fig4",
+  "started_at_utc": "2026-12-13T07:33:07.210739+00:00",
+  "validation": {
+    "json": "result.json",
+    "top_level_type": "list"
+  }
+}

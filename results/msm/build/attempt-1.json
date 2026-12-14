@@ -1,0 +1,18 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.cargo/bin/cargo",
+    "build",
+    "--release",
+    "--locked"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout/benchmarks/msm_bls12_381",
+  "elapsed_seconds": 22.3658785999869,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-12T23:09:42.238915+00:00",
+  "job": "build",
+  "return_code": 0,
+  "stage": "msm",
+  "started_at_utc": "2026-12-12T23:09:19.871447+00:00"
+}

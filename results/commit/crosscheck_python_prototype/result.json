@@ -1,0 +1,37 @@
+{
+  "all_match": true,
+  "checks": [
+    {
+      "d": 1,
+      "seed": 20261212,
+      "x_in_input_range": true,
+      "x_has_negative_values": false,
+      "generators_match": true,
+      "commitment_matches": true
+    },
+    {
+      "d": 2,
+      "seed": 20261213,
+      "x_in_input_range": true,
+      "x_has_negative_values": false,
+      "generators_match": true,
+      "commitment_matches": true
+    },
+    {
+      "d": 17,
+      "seed": 20261228,
+      "x_in_input_range": true,
+      "x_has_negative_values": true,
+      "generators_match": true,
+      "commitment_matches": true
+    },
+    {
+      "d": 300,
+      "seed": 20261511,
+      "x_in_input_range": true,
+      "x_has_negative_values": true,
+      "generators_match": true,
+      "commitment_matches": true
+    }
+  ]
+}

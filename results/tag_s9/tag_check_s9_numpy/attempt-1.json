@@ -1,0 +1,24 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-training/bin/python",
+    "benchmarks/projection_check/bench_tag_check_s9.py",
+    "--runs",
+    "20",
+    "--warmup",
+    "2",
+    "--backend",
+    "numpy",
+    "--output",
+    "/home/chenmengjia/samp-paper-rerun-20261212/tag_s9/tag_check_s9_numpy/result.json"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 5.373158384987619,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-12T23:09:00.140311+00:00",
+  "job": "tag_check_s9_numpy",
+  "return_code": 0,
+  "stage": "tag_s9",
+  "started_at_utc": "2026-12-12T23:08:54.765947+00:00"
+}

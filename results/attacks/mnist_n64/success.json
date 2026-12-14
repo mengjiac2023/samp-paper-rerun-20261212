@@ -1,0 +1,39 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-training/bin/python",
+    "attack_experiments.py",
+    "--n",
+    "64",
+    "--trials",
+    "2",
+    "--quan-bits",
+    "16",
+    "--quan-alpha",
+    "5.0",
+    "--model",
+    "mnist",
+    "--seed",
+    "42",
+    "--output",
+    "/home/chenmengjia/samp-paper-rerun-20261212/attacks/mnist_n64/result.json"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 5118.564927254978,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-13T01:31:16.012385+00:00",
+  "job": "mnist_n64",
+  "output_sha256": {
+    "attempt-1.json": "a68820c7109efe87458243c3280836dee5d5b0427803c0a0d6ae580363f8d6f0",
+    "console.log": "809589b047b776b35c4e2bd113c981cb6ae057078e9e9370fe0bc82a6771647f",
+    "result.json": "cafc48efa4963ec9ee88141868718a80564e49048d85a244eb824ab6c766fb81"
+  },
+  "return_code": 0,
+  "stage": "attacks",
+  "started_at_utc": "2026-12-13T00:05:57.445976+00:00",
+  "validation": {
+    "json": "result.json",
+    "top_level_type": "dict"
+  }
+}

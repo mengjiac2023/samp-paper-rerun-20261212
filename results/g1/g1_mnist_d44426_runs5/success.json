@@ -1,0 +1,82 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-real/bin/python",
+    "-m",
+    "real_threshold.g1_bfv_smoke",
+    "--runs",
+    "5",
+    "--dimension",
+    "44426",
+    "--base-port",
+    "44400",
+    "--output-dir",
+    "/home/chenmengjia/samp-paper-rerun-20261212/g1/g1_mnist_d44426_runs5/run-output"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 570.7602159560192,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-13T01:40:50.529081+00:00",
+  "job": "g1_mnist_d44426_runs5",
+  "output_sha256": {
+    "attempt-1.json": "cff7adf9b5c08bc19fc2217e654f43753ef58b7014f86003b8768e42d9176057",
+    "console.log": "69413b3c807dead051da6bfcbee06be410858e40740cb383062336c17d256b77",
+    "run-output/client-registry.json": "9758ad79d02a9e508ea8dd911e4fa9f11bdb0ff3526fbd1f1a9a490f029a8233",
+    "run-output/g1-smoke.json": "29bb3866ed4f9d07ee94e3ec694495507f34078f8f92955ee874e0d5e6b9242b",
+    "run-output/holder-keys/c0.ed25519": "55d7fb64a3da761353dbbecb8fb82a06b9b18c152900e4ef04a78be9766a904c",
+    "run-output/holder-keys/c0.x25519": "adf22985c86b518725989b2bc7a79fbe0a5abcddb55b31ed27a6fca5f029189c",
+    "run-output/holder-keys/c1.ed25519": "aa149a0bb63e45f346c6c00edf8675fcbfd6e21457f9b4a4d5cefe5facfd9d7a",
+    "run-output/holder-keys/c1.x25519": "31fdf8c2596af676cc96433ec5385b73adad89cbe65a464f3bccaf255776cee6",
+    "run-output/holder-keys/c2.ed25519": "700148662f3e1cc80893b1a599816a5ad36a2eeef90c3f84522fa46d93b4db8b",
+    "run-output/holder-keys/c2.x25519": "18b4b3bf4a14ae449e76cf8b7110bdf326df982a048b7464b08a211d8264d6e6",
+    "run-output/holder-registry.json": "736249a38a63b22c06e5d305b9945ead2398670cbd44c5bb9ad758e0d3fb6c4c",
+    "run-output/logs/c0.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run-output/logs/c1.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run-output/logs/c2.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run-output/rounds/fallback-c0.json": "a787fbc97e24d25c419bc94cc2471b95ad090cfa657de50434f23b541cac3a93",
+    "run-output/rounds/fallback-c1.json": "a787fbc97e24d25c419bc94cc2471b95ad090cfa657de50434f23b541cac3a93",
+    "run-output/rounds/responses-c0.json": "23981c0c564e83f638ff0ac3382e75f0c3255b516faf1dd5ee596c746b770b78",
+    "run-output/rounds/responses-c1.json": "23981c0c564e83f638ff0ac3382e75f0c3255b516faf1dd5ee596c746b770b78",
+    "run-output/rounds/responses-c2.json": "23981c0c564e83f638ff0ac3382e75f0c3255b516faf1dd5ee596c746b770b78",
+    "run-output/rounds/responses-c3.json": "b56315de9e4d22e5d5e42de0ea0366b8aa976d91afd8542aa70c3a3f10272904",
+    "run-output/rounds/responses-c4.json": "0f41f6831d9b82cbf98c69493542ede52576dd68c1575c3eca5d5090eb30a646",
+    "run-output/rounds/responses-c5.json": "0f41f6831d9b82cbf98c69493542ede52576dd68c1575c3eca5d5090eb30a646",
+    "run-output/tls/c0.cert.pem": "4ffb4d005154b1c14bdec54326cb1d09f19d02d07474ebcd51d697382f2fdbf4",
+    "run-output/tls/c0.key.pem": "a479953d7e6b02770e5349743aaefd9eb186f6d4b5058a31e07c43fa128c9ccb",
+    "run-output/tls/c1.cert.pem": "a15ce716243cf5db9f5efc7959d784751ded37899934ab83b4dbfd13b7c50b4a",
+    "run-output/tls/c1.key.pem": "2eb2d2699b3cf8d3408dfa6017ce0751d922ac6850aa81fed02c694b5c8fc469",
+    "run-output/tls/c2.cert.pem": "30d375e077b09114831538ed036ed93bceac617a8534f44879378a0922a1714e",
+    "run-output/tls/c2.key.pem": "7e62a14bb02fcf7b1baa8e99912bb8d7124ef422b9ca651230db605fb5171856",
+    "run-output/tls/ca.pem": "29c78a6663497c5143e69c41b95ab3046007632cd4033c9162d981c7b4f74bac",
+    "run-output/tls/coordinator.cert.pem": "de811ba39b0fd330e27ccb6f8e3579f80f90b6c0f8733f723e02e29c451e10eb",
+    "run-output/tls/coordinator.key.pem": "5ae4324c7e01934c213341b563ddf6b75639a6d8d73955ef44bde7b152a5c486",
+    "run-output/witness-registry.json": "367d1ceed21b5ffd33d82cbb6a5e853265ac056b1b7827bda216eb0ed6d33a9f"
+  },
+  "return_code": 0,
+  "stage": "g1",
+  "started_at_utc": "2026-12-13T01:31:19.767470+00:00",
+  "validation": {
+    "end_to_end_round_seconds_median": {
+      "a-no-dropout-fast-path": 2.2822051231050864,
+      "b-upload-dropout-proper-subset": 1.65438091091346,
+      "c-tag-dropout-fallback": 6.011976077978034,
+      "d-decryption-set-member-drops-refix": 3.4901762299705297
+    },
+    "failed_release_attempt_seconds_max": 1.3481238210224546,
+    "holder_response_timeout_seconds": 300,
+    "overhead_vs_a_seconds_median": {
+      "b-upload-dropout-proper-subset": -0.6141987920273095,
+      "c-tag-dropout-fallback": 3.779945835005492,
+      "d-decryption-set-member-drops-refix": 1.1825596468988806
+    },
+    "round_latency_seconds_median": {
+      "a-no-dropout-fast-path": 2.130195494100917,
+      "b-upload-dropout-proper-subset": 1.510462831996847,
+      "c-tag-dropout-fallback": 5.823094384046271,
+      "d-decryption-set-member-drops-refix": 3.3551434739492834
+    },
+    "tag_deadline_seconds_waited": 0.0,
+    "update_dimension": 44426
+  }
+}

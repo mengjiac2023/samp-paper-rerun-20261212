@@ -1,0 +1,457 @@
+
+===== attempt 1 started 2026-12-13T01:31:19.767470+00:00 =====
+["/home/chenmengjia/.venv-real/bin/python", "-m", "real_threshold.g1_bfv_smoke", "--runs", "5", "--dimension", "44426", "--base-port", "44400", "--output-dir", "/home/chenmengjia/samp-paper-rerun-20261212/g1/g1_mnist_d44426_runs5/run-output"]
+run 0 a-no-dropout-fast-path: fast M_e=6 S=[['c0', 'c1']] round 2.23s end-to-end 2.43s wall 23.27s
+run 0 b-upload-dropout-proper-subset: fast M_e=4 S=[['c0', 'c1']] round 1.83s end-to-end 2.37s wall 23.62s
+run 0 c-tag-dropout-fallback: fallback M_e=6 S=[['c0', 'c1']] round 5.76s end-to-end 6.01s wall 26.91s
+run 0 d-decryption-set-member-drops-refix: fast M_e=6 S=[['c0', 'c1'], ['c0', 'c2']] round 3.36s end-to-end 3.49s wall 24.50s
+run 1 a-no-dropout-fast-path: fast M_e=6 S=[['c0', 'c1']] round 2.08s end-to-end 2.27s wall 23.18s
+run 1 b-upload-dropout-proper-subset: fast M_e=4 S=[['c0', 'c1']] round 1.51s end-to-end 1.65s wall 22.39s
+run 1 c-tag-dropout-fallback: fallback M_e=6 S=[['c0', 'c1']] round 5.88s end-to-end 6.05s wall 26.87s
+run 1 d-decryption-set-member-drops-refix: fast M_e=6 S=[['c0', 'c1'], ['c0', 'c2']] round 3.46s end-to-end 3.61s wall 24.58s
+run 2 a-no-dropout-fast-path: fast M_e=6 S=[['c0', 'c1']] round 2.13s end-to-end 2.28s wall 23.29s
+run 2 b-upload-dropout-proper-subset: fast M_e=4 S=[['c0', 'c1']] round 1.48s end-to-end 1.62s wall 22.88s
+run 2 c-tag-dropout-fallback: fallback M_e=6 S=[['c0', 'c1']] round 5.86s end-to-end 6.12s wall 26.96s
+run 2 d-decryption-set-member-drops-refix: fast M_e=6 S=[['c0', 'c1'], ['c0', 'c2']] round 3.32s end-to-end 3.46s wall 24.45s
+run 3 a-no-dropout-fast-path: fast M_e=6 S=[['c0', 'c1']] round 2.19s end-to-end 2.34s wall 23.30s
+run 3 b-upload-dropout-proper-subset: fast M_e=4 S=[['c0', 'c1']] round 1.52s end-to-end 1.69s wall 22.50s
+run 3 c-tag-dropout-fallback: fallback M_e=6 S=[['c0', 'c1']] round 5.82s end-to-end 5.99s wall 26.84s
+run 3 d-decryption-set-member-drops-refix: fast M_e=6 S=[['c0', 'c1'], ['c0', 'c2']] round 3.26s end-to-end 3.48s wall 24.45s
+run 4 a-no-dropout-fast-path: fast M_e=6 S=[['c0', 'c1']] round 1.95s end-to-end 2.13s wall 23.09s
+run 4 b-upload-dropout-proper-subset: fast M_e=4 S=[['c0', 'c1']] round 1.45s end-to-end 1.58s wall 22.49s
+run 4 c-tag-dropout-fallback: fallback M_e=6 S=[['c0', 'c1']] round 5.73s end-to-end 5.96s wall 26.86s
+run 4 d-decryption-set-member-drops-refix: fast M_e=6 S=[['c0', 'c1'], ['c0', 'c2']] round 3.39s end-to-end 3.53s wall 24.52s
+{
+  "configuration": {
+    "bfv_batch_size": 8192,
+    "bfv_ciphertexts_per_client": 6,
+    "bfv_plaintext_modulus": 1032193,
+    "bfv_ring_dimension": 8192,
+    "clients": 6,
+    "clients_transport": "in-process (simulated clients)",
+    "dropout_detection": {
+      "c-tag-dropout-fallback": "the harness withholds c3's tag; the coordinator proceeds to the fallback as soon as the remaining tags are in, so no tag deadline elapses. In a deployment the fallback starts when the tag deadline expires: add the deadline to the round latency as a configuration parameter",
+      "d-decryption-set-member-drops-refix": "the harness SIGKILLs holder c1 (holder_kill_seconds, outside every phase) before the release request; the TLS connection is refused at once (aiohttp ClientConnectionError -> HolderUnavailable), so the holder response timeout is never reached. rounds[*].release_attempts[*].seconds times each attempt. A holder that hangs instead would be detected only after the response timeout, a configuration parameter",
+      "holder_response_timeout_seconds": 300,
+      "tag_deadline_seconds_waited": 0.0
+    },
+    "holder_transport": "separate processes, mutual TLS 1.3",
+    "key_holders": 3,
+    "max_decryption_set_refixes": 2,
+    "max_faulty_witnesses": 1,
+    "min_honest": 2,
+    "n_min": 3,
+    "projections": 9,
+    "threshold": 2,
+    "update_dimension": 44426,
+    "verification_modulus": 2147483647,
+    "verification_profile": "P1",
+    "witnesses": 4
+  },
+  "overhead_vs_a": {
+    "b-upload-dropout-proper-subset": {
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": -0.06262793811038136,
+        "median": -0.6141987920273095,
+        "min": -0.6585533069446683
+      },
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": -0.0020281949546188116,
+        "roster_and_commitments_seconds": -2.2011983674019575e-05,
+        "threshold_decryption_seconds": -0.4640964949503541,
+        "uploads_seconds": -0.10344953008461744,
+        "verification_and_accept_seconds": -0.000334668904542923
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": -0.4001869850908406,
+        "median": -0.5741780429380015,
+        "min": -0.6622950710589066
+      }
+    },
+    "c-tag-dropout-fallback": {
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 3.8370365639566444,
+        "median": 3.779945835005492,
+        "min": 3.5829234199482016
+      },
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": -0.0006527428049594164,
+        "roster_and_commitments_seconds": 1.3922981452196836e-05,
+        "threshold_decryption_seconds": -0.06446836196118966,
+        "uploads_seconds": -0.0003129421384073794,
+        "verification_and_accept_seconds": 3.804137048777193
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 3.7909954530769028,
+        "median": 3.729815452010371,
+        "min": 3.5352673439774662
+      }
+    },
+    "d-decryption-set-member-drops-refix": {
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 1.3961775060743093,
+        "median": 1.1825596468988806,
+        "min": 1.0611235719406977
+      },
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": -0.0013338509015738964,
+        "roster_and_commitments_seconds": 2.708699321374297e-05,
+        "threshold_decryption_seconds": 1.2214649730594829,
+        "uploads_seconds": -0.0004947069683112204,
+        "verification_and_accept_seconds": -0.0001625209697522223
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 1.435334285022691,
+        "median": 1.1932899118983187,
+        "min": 1.068864316912368
+      }
+    }
+  },
+  "scenarios": {
+    "a-no-dropout-fast-path": {
+      "client_seconds": {
+        "commitment_seconds": {
+          "count": 30,
+          "max": 3.386551448958926,
+          "median": 3.340831641020486,
+          "min": 3.320437306945678
+        },
+        "encryption_seconds": {
+          "count": 30,
+          "max": 0.04243503604084253,
+          "median": 0.03605883999262005,
+          "min": 0.03567449504043907
+        },
+        "setup_seconds": {
+          "count": 30,
+          "max": 3.423975580953993,
+          "median": 3.378477379970718,
+          "min": 3.357890469022095
+        },
+        "share_sealing_seconds": {
+          "count": 30,
+          "max": 0.0012184919905848801,
+          "median": 0.0011445065028965473,
+          "min": 0.0010117310448549688
+        },
+        "tag_seconds": {
+          "count": 30,
+          "max": 0.15736020397162065,
+          "median": 0.09118965847301297,
+          "min": 0.08608657296281308
+        },
+        "upload_record_seconds": {
+          "count": 30,
+          "max": 0.002071730967145413,
+          "median": 0.0019772190134972334,
+          "min": 0.0019357209675945342
+        }
+      },
+      "contributors": 6,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 2.429052658029832,
+        "median": 2.2822051231050864,
+        "min": 2.133190061955247
+      },
+      "member_seconds": {
+        "offset_sum_seconds": {
+          "count": 30,
+          "max": 0.000979644013568759,
+          "median": 0.0005999005225021392,
+          "min": 0.0005624209879897535
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": 0.07935055420966819,
+        "roster_and_commitments_seconds": 0.004070103983394802,
+        "round_latency_seconds": 2.130195494100917,
+        "threshold_decryption_seconds": 1.7136830189847387,
+        "uploads_seconds": 0.3160065860138275,
+        "verification_and_accept_seconds": 0.0128846779698506
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 2.2283113850280643,
+        "median": 2.130195494100917,
+        "min": 1.9505030239815824
+      },
+      "runs": 5,
+      "wall_seconds_max": 23.298740365018602,
+      "wall_seconds_median": 23.272109971032478,
+      "wall_seconds_min": 23.094257454038598
+    },
+    "b-upload-dropout-proper-subset": {
+      "client_seconds": {
+        "commitment_seconds": {
+          "count": 30,
+          "max": 3.5747354250052013,
+          "median": 3.3504409809829667,
+          "min": 3.3206238049897365
+        },
+        "encryption_seconds": {
+          "count": 30,
+          "max": 0.03868650004733354,
+          "median": 0.036088471504626796,
+          "min": 0.03563960798783228
+        },
+        "setup_seconds": {
+          "count": 30,
+          "max": 3.6148824869887903,
+          "median": 3.3881739235075656,
+          "min": 3.3580308679956943
+        },
+        "share_sealing_seconds": {
+          "count": 30,
+          "max": 0.0012093189870938659,
+          "median": 0.001152271026512608,
+          "min": 0.0010933390003629029
+        },
+        "tag_seconds": {
+          "count": 20,
+          "max": 0.5016549549764022,
+          "median": 0.09678212201106362,
+          "min": 0.08632558799581602
+        },
+        "upload_record_seconds": {
+          "count": 20,
+          "max": 0.0021029229974374175,
+          "median": 0.0019905395165551454,
+          "min": 0.0019532740116119385
+        }
+      },
+      "contributors": 4,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 2.3664247199194506,
+        "median": 1.65438091091346,
+        "min": 1.584344083094038
+      },
+      "member_seconds": {
+        "offset_sum_seconds": {
+          "count": 20,
+          "max": 0.0007397090084850788,
+          "median": 0.0004204664728604257,
+          "min": 0.00040208001155406237
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": 0.07576351414900273,
+        "roster_and_commitments_seconds": 0.004048091999720782,
+        "round_latency_seconds": 1.510462831996847,
+        "threshold_decryption_seconds": 1.2043245230452158,
+        "uploads_seconds": 0.21256206993712112,
+        "verification_and_accept_seconds": 0.012550009065307677
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 1.8281243999372236,
+        "median": 1.510462831996847,
+        "min": 1.4459005780518055
+      },
+      "runs": 5,
+      "wall_seconds_max": 23.616339641041122,
+      "wall_seconds_median": 22.50412930099992,
+      "wall_seconds_min": 22.38760255201487
+    },
+    "c-tag-dropout-fallback": {
+      "client_seconds": {
+        "commitment_seconds": {
+          "count": 30,
+          "max": 3.3821699200198054,
+          "median": 3.3427062415285036,
+          "min": 3.3159013079712167
+        },
+        "encryption_seconds": {
+          "count": 30,
+          "max": 0.036425803031306714,
+          "median": 0.036026071989908814,
+          "min": 0.03563167597167194
+        },
+        "setup_seconds": {
+          "count": 30,
+          "max": 3.4195074230083264,
+          "median": 3.380208558519371,
+          "min": 3.3534200260182843
+        },
+        "share_sealing_seconds": {
+          "count": 30,
+          "max": 0.0012288109865039587,
+          "median": 0.0011445699783507735,
+          "min": 0.0010530679719522595
+        },
+        "tag_seconds": {
+          "count": 25,
+          "max": 0.1996026830165647,
+          "median": 0.09098649898078293,
+          "min": 0.08621195098385215
+        },
+        "upload_record_seconds": {
+          "count": 30,
+          "max": 0.0021235659951344132,
+          "median": 0.0019834039849229157,
+          "min": 0.0019155449699610472
+        }
+      },
+      "contributors": 6,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 6.119241687061731,
+        "median": 6.011976077978034,
+        "min": 5.956565773871262
+      },
+      "member_seconds": {
+        "fallback_opening_seconds": {
+          "count": 10,
+          "max": 0.04300174699164927,
+          "median": 0.004013448022305965,
+          "min": 0.0030414839857257903
+        },
+        "offset_sum_seconds": {
+          "count": 30,
+          "max": 0.0009220380452461541,
+          "median": 0.0005871930043213069,
+          "min": 0.0005591700319200754
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fallback",
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": 0.07655810605501756,
+        "roster_and_commitments_seconds": 0.0040732899797149,
+        "round_latency_seconds": 5.823094384046271,
+        "threshold_decryption_seconds": 1.610825730022043,
+        "uploads_seconds": 0.3155321049853228,
+        "verification_and_accept_seconds": 3.822927626024466
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 5.875636328011751,
+        "median": 5.823094384046271,
+        "min": 5.734447012888268
+      },
+      "runs": 5,
+      "wall_seconds_max": 26.959374695958104,
+      "wall_seconds_median": 26.868013771949336,
+      "wall_seconds_min": 26.836733376956545
+    },
+    "d-decryption-set-member-drops-refix": {
+      "client_seconds": {
+        "commitment_seconds": {
+          "count": 30,
+          "max": 3.4664536570198834,
+          "median": 3.3481576505000703,
+          "min": 3.3163125260034576
+        },
+        "encryption_seconds": {
+          "count": 30,
+          "max": 0.03646087000379339,
+          "median": 0.03611258551245555,
+          "min": 0.03592543996637687
+        },
+        "setup_seconds": {
+          "count": 30,
+          "max": 3.503872688044794,
+          "median": 3.385799482522998,
+          "min": 3.353891249978915
+        },
+        "share_sealing_seconds": {
+          "count": 30,
+          "max": 0.0012349809985607862,
+          "median": 0.001160061510745436,
+          "min": 0.001075375999789685
+        },
+        "tag_seconds": {
+          "count": 30,
+          "max": 0.19085992797045037,
+          "median": 0.08828744600759819,
+          "min": 0.08524063503136858
+        },
+        "upload_record_seconds": {
+          "count": 30,
+          "max": 0.0021082449820823967,
+          "median": 0.0019690394692588598,
+          "min": 0.0019453439745120704
+        }
+      },
+      "contributors": 6,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ],
+        [
+          "c0",
+          "c2"
+        ]
+      ],
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 3.6145494860829785,
+        "median": 3.4901762299705297,
+        "min": 3.464764770003967
+      },
+      "member_seconds": {
+        "offset_sum_seconds": {
+          "count": 30,
+          "max": 0.000933466013520956,
+          "median": 0.0005895899957977235,
+          "min": 0.0005612200475297868
+        }
+      },
+      "partial_decryptions_released": 3,
+      "path": "fast",
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": 0.07618924300186336,
+        "roster_and_commitments_seconds": 0.0040890430100262165,
+        "round_latency_seconds": 3.3551434739492834,
+        "threshold_decryption_seconds": 2.943559356033802,
+        "uploads_seconds": 0.3154447660781443,
+        "verification_and_accept_seconds": 0.012982341053429991
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 3.455867506971117,
+        "median": 3.3551434739492834,
+        "min": 3.256096926983446
+      },
+      "runs": 5,
+      "wall_seconds_max": 24.576448680018075,
+      "wall_seconds_median": 24.49935340200318,
+      "wall_seconds_min": 24.44685018999735
+    }
+  },
+  "setup_seconds": {
+    "keygen_seconds": 0.24243430397473276,
+    "reshare_seconds": 0.28609983599744737
+  },
+  "status": "PASS"
+}

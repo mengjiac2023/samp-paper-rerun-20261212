@@ -1,0 +1,240 @@
+{
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "generated_at_utc": "2026-12-12T23:08:54.764031+00:00",
+  "jobs": [
+    {
+      "name": "tag_check_s9_numpy",
+      "stage": "tag_s9"
+    },
+    {
+      "name": "tag_check_s9_python",
+      "stage": "tag_s9"
+    },
+    {
+      "name": "build",
+      "stage": "msm"
+    },
+    {
+      "name": "d472756_full_t1",
+      "stage": "msm"
+    },
+    {
+      "name": "d472756_full_t8",
+      "stage": "msm"
+    },
+    {
+      "name": "d472756_aggregate_t1",
+      "stage": "msm"
+    },
+    {
+      "name": "d472756_aggregate_t8",
+      "stage": "msm"
+    },
+    {
+      "name": "build",
+      "stage": "commit"
+    },
+    {
+      "name": "crosscheck_python_prototype",
+      "stage": "commit"
+    },
+    {
+      "name": "mnist_d44426_t1",
+      "stage": "commit"
+    },
+    {
+      "name": "mnist_d44426_t8",
+      "stage": "commit"
+    },
+    {
+      "name": "cifar10_d274063_t1",
+      "stage": "commit"
+    },
+    {
+      "name": "cifar10_d274063_t8",
+      "stage": "commit"
+    },
+    {
+      "name": "cifar100_d472756_t1",
+      "stage": "commit"
+    },
+    {
+      "name": "cifar100_d472756_t8",
+      "stage": "commit"
+    },
+    {
+      "name": "mnist_n8",
+      "stage": "attacks"
+    },
+    {
+      "name": "cifar10_n8",
+      "stage": "attacks"
+    },
+    {
+      "name": "mnist_n64",
+      "stage": "attacks"
+    },
+    {
+      "name": "protocol_regression_12seeds",
+      "stage": "attacks"
+    },
+    {
+      "name": "g1_mnist_d44426_runs5",
+      "stage": "g1"
+    },
+    {
+      "name": "g1_cifar10_d274063_runs5",
+      "stage": "g1"
+    },
+    {
+      "name": "g1_cifar100_d472756_runs5",
+      "stage": "g1"
+    },
+    {
+      "name": "bfv_bridge_mnist_n4",
+      "stage": "threshold"
+    },
+    {
+      "name": "paillier_dkg_3072_n4_drop1",
+      "stage": "threshold"
+    },
+    {
+      "name": "mnist_n4",
+      "stage": "fig4"
+    },
+    {
+      "name": "mnist_n8",
+      "stage": "fig4"
+    },
+    {
+      "name": "mnist_n16",
+      "stage": "fig4"
+    },
+    {
+      "name": "mnist_n32",
+      "stage": "fig4"
+    },
+    {
+      "name": "mnist_n64",
+      "stage": "fig4"
+    },
+    {
+      "name": "mnist_n128",
+      "stage": "fig4"
+    },
+    {
+      "name": "mnist_n256",
+      "stage": "fig4"
+    },
+    {
+      "name": "cifar10_n4",
+      "stage": "fig4"
+    },
+    {
+      "name": "cifar10_n8",
+      "stage": "fig4"
+    },
+    {
+      "name": "cifar10_n16",
+      "stage": "fig4"
+    },
+    {
+      "name": "cifar10_n32",
+      "stage": "fig4"
+    },
+    {
+      "name": "cifar10_n64",
+      "stage": "fig4"
+    },
+    {
+      "name": "cifar10_n128",
+      "stage": "fig4"
+    },
+    {
+      "name": "cifar10_n256",
+      "stage": "fig4"
+    },
+    {
+      "name": "cifar100_n8",
+      "stage": "fig4"
+    },
+    {
+      "name": "cifar100_samp_bfv_alpha_1_0_seed42",
+      "stage": "sensitivity"
+    },
+    {
+      "name": "cifar100_samp_bfv_alpha_2_5_seed42",
+      "stage": "sensitivity"
+    },
+    {
+      "name": "cifar100_samp_bfv_alpha_5_0_seed42",
+      "stage": "sensitivity"
+    },
+    {
+      "name": "cifar100_samp_bfv_alpha_20_0_seed42",
+      "stage": "sensitivity"
+    },
+    {
+      "name": "mnist_fedavg_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "mnist_batchcrypt_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "mnist_pefedavg_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "mnist_samp_paillier_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "mnist_samp_bfv_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar10_fedavg_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar10_batchcrypt_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar10_pefedavg_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar10_samp_paillier_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar10_samp_bfv_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar100_fedavg_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar100_batchcrypt_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar100_pefedavg_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar100_samp_paillier_seed42",
+      "stage": "fig3"
+    },
+    {
+      "name": "cifar100_samp_bfv_seed42",
+      "stage": "fig3"
+    }
+  ],
+  "only": null,
+  "stage": "all"
+}

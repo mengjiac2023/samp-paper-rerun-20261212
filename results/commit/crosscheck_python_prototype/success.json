@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-real/bin/python",
+    "benchmarks/msm_bls12_381/check_client_commit.py",
+    "--binary",
+    "/home/chenmengjia/samp-g1-dropout/benchmarks/msm_bls12_381/target/release/client_commit",
+    "--output",
+    "/home/chenmengjia/samp-paper-rerun-20261212/commit/crosscheck_python_prototype/result.json"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 0.7528543249936774,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-12T23:13:52.806424+00:00",
+  "job": "crosscheck_python_prototype",
+  "output_sha256": {
+    "attempt-1.json": "d5b6f25a73d53f884077ab59e003ffee544b40eaf6999d610492f5aeceaedd4c",
+    "console.log": "2125ea29bfb62ab22fc29fe10c2963ea78cbc6e4d4e633a71a6c7accfd82ab00",
+    "result.json": "6a543b7d6b86fdbd097f3d2421b81242684ed3df9ebabc5e9d923f02c94925f0"
+  },
+  "return_code": 0,
+  "stage": "commit",
+  "started_at_utc": "2026-12-12T23:13:52.051760+00:00",
+  "validation": {
+    "dimensions": [
+      1,
+      2,
+      17,
+      300
+    ]
+  }
+}

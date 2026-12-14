@@ -1,0 +1,3466 @@
+{
+  "configuration": {
+    "bfv_batch_size": 8192,
+    "bfv_ciphertexts_per_client": 6,
+    "bfv_plaintext_modulus": 1032193,
+    "bfv_ring_dimension": 8192,
+    "clients": 6,
+    "clients_transport": "in-process (simulated clients)",
+    "dropout_detection": {
+      "c-tag-dropout-fallback": "the harness withholds c3's tag; the coordinator proceeds to the fallback as soon as the remaining tags are in, so no tag deadline elapses. In a deployment the fallback starts when the tag deadline expires: add the deadline to the round latency as a configuration parameter",
+      "d-decryption-set-member-drops-refix": "the harness SIGKILLs holder c1 (holder_kill_seconds, outside every phase) before the release request; the TLS connection is refused at once (aiohttp ClientConnectionError -> HolderUnavailable), so the holder response timeout is never reached. rounds[*].release_attempts[*].seconds times each attempt. A holder that hangs instead would be detected only after the response timeout, a configuration parameter",
+      "holder_response_timeout_seconds": 300,
+      "tag_deadline_seconds_waited": 0.0
+    },
+    "holder_transport": "separate processes, mutual TLS 1.3",
+    "key_holders": 3,
+    "max_decryption_set_refixes": 2,
+    "max_faulty_witnesses": 1,
+    "min_honest": 2,
+    "n_min": 3,
+    "projections": 9,
+    "threshold": 2,
+    "update_dimension": 44426,
+    "verification_modulus": 2147483647,
+    "verification_profile": "P1",
+    "witnesses": 4
+  },
+  "environment": {
+    "machine": "x86_64",
+    "openfhe_python": null,
+    "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "holder_releases_per_round": {
+    "c0": {
+      "101": 1,
+      "102": 1,
+      "103": 1,
+      "104": 2,
+      "201": 1,
+      "202": 1,
+      "203": 1,
+      "204": 2,
+      "301": 1,
+      "302": 1,
+      "303": 1,
+      "304": 2,
+      "401": 1,
+      "402": 1,
+      "403": 1,
+      "404": 2,
+      "501": 1,
+      "502": 1,
+      "503": 1,
+      "504": 2
+    },
+    "c1": {
+      "101": 1,
+      "102": 1,
+      "103": 1,
+      "104": 0,
+      "201": 1,
+      "202": 1,
+      "203": 1,
+      "204": 0,
+      "301": 1,
+      "302": 1,
+      "303": 1,
+      "304": 0,
+      "401": 1,
+      "402": 1,
+      "403": 1,
+      "404": 0,
+      "501": 1,
+      "502": 1,
+      "503": 1,
+      "504": 0
+    },
+    "c2": {
+      "101": 0,
+      "102": 0,
+      "103": 0,
+      "104": 1,
+      "201": 0,
+      "202": 0,
+      "203": 0,
+      "204": 1,
+      "301": 0,
+      "302": 0,
+      "303": 0,
+      "304": 1,
+      "401": 0,
+      "402": 0,
+      "403": 0,
+      "404": 1,
+      "501": 0,
+      "502": 0,
+      "503": 0,
+      "504": 1
+    }
+  },
+  "overhead_vs_a": {
+    "b-upload-dropout-proper-subset": {
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": -0.06262793811038136,
+        "median": -0.6141987920273095,
+        "min": -0.6585533069446683
+      },
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": -0.0020281949546188116,
+        "roster_and_commitments_seconds": -2.2011983674019575e-05,
+        "threshold_decryption_seconds": -0.4640964949503541,
+        "uploads_seconds": -0.10344953008461744,
+        "verification_and_accept_seconds": -0.000334668904542923
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": -0.4001869850908406,
+        "median": -0.5741780429380015,
+        "min": -0.6622950710589066
+      }
+    },
+    "c-tag-dropout-fallback": {
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 3.8370365639566444,
+        "median": 3.779945835005492,
+        "min": 3.5829234199482016
+      },
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": -0.0006527428049594164,
+        "roster_and_commitments_seconds": 1.3922981452196836e-05,
+        "threshold_decryption_seconds": -0.06446836196118966,
+        "uploads_seconds": -0.0003129421384073794,
+        "verification_and_accept_seconds": 3.804137048777193
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 3.7909954530769028,
+        "median": 3.729815452010371,
+        "min": 3.5352673439774662
+      }
+    },
+    "d-decryption-set-member-drops-refix": {
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 1.3961775060743093,
+        "median": 1.1825596468988806,
+        "min": 1.0611235719406977
+      },
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": -0.0013338509015738964,
+        "roster_and_commitments_seconds": 2.708699321374297e-05,
+        "threshold_decryption_seconds": 1.2214649730594829,
+        "uploads_seconds": -0.0004947069683112204,
+        "verification_and_accept_seconds": -0.0001625209697522223
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 1.435334285022691,
+        "median": 1.1932899118983187,
+        "min": 1.068864316912368
+      }
+    }
+  },
+  "pedersen_generator_seconds": 80.71439571899828,
+  "proofs_assumed": [
+    "upload",
+    "offset",
+    "partial-decryption",
+    "tag",
+    "final"
+  ],
+  "real_components": [
+    "OpenFHE BFV encryption, homomorphic sum over M_e, t-of-n threshold decryption (n-of-n keygen + Shamir resharing, lambda_j^S-scaled lead/main partials)",
+    "Ed25519 record signatures and quorum stage certificates",
+    "split Pedersen commitments over BLS12-381, AES-GCM sealed share bundles",
+    "aggregate offsets, pairwise-masked tags, projection check (fast path)",
+    "fallback check prod D^x_i = Com(x*; W)",
+    "holder release log: one sum per round, one release per (round, S)"
+  ],
+  "rounds": [
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.3277140139834955,
+          "encryption_seconds": 0.04243503604084253,
+          "setup_seconds": 3.3716900960425846,
+          "share_sealing_seconds": 0.0012184919905848801,
+          "tag_seconds": 0.10314681200543419,
+          "upload_record_seconds": 0.00207034801132977
+        },
+        "c1": {
+          "commitment_seconds": 3.3236948340199888,
+          "encryption_seconds": 0.038848783005960286,
+          "setup_seconds": 3.363955948036164,
+          "share_sealing_seconds": 0.0010899120243266225,
+          "tag_seconds": 0.15736020397162065,
+          "upload_record_seconds": 0.002011585980653763
+        },
+        "c2": {
+          "commitment_seconds": 3.3255258229910396,
+          "encryption_seconds": 0.037961504014674574,
+          "setup_seconds": 3.3648958999547176,
+          "share_sealing_seconds": 0.0010899259941652417,
+          "tag_seconds": 0.08912463596789166,
+          "upload_record_seconds": 0.0019723920268006623
+        },
+        "c3": {
+          "commitment_seconds": 3.3245773619855754,
+          "encryption_seconds": 0.03672262001782656,
+          "setup_seconds": 3.36269674601499,
+          "share_sealing_seconds": 0.0010691839852370322,
+          "tag_seconds": 0.08750199899077415,
+          "upload_record_seconds": 0.001975852996110916
+        },
+        "c4": {
+          "commitment_seconds": 3.327347944956273,
+          "encryption_seconds": 0.03669412899762392,
+          "setup_seconds": 3.365456786006689,
+          "share_sealing_seconds": 0.00110504002077505,
+          "tag_seconds": 0.08768822898855433,
+          "upload_record_seconds": 0.0019583000103011727
+        },
+        "c5": {
+          "commitment_seconds": 3.325752244971227,
+          "encryption_seconds": 0.03660581196891144,
+          "setup_seconds": 3.3636950610089116,
+          "share_sealing_seconds": 0.0010117310448549688,
+          "tag_seconds": 0.10937366302823648,
+          "upload_record_seconds": 0.0019622149993665516
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "1198d04ee4b9e1e064c298f2397bda18dceb64403bb484265827e16454e2bdf6",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0009460329893045127
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0006025800248607993
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005851509631611407
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0006016450352035463
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005712879938073456
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005919570103287697
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.5097355030011386,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 101,
+      "run": 0,
+      "scenario": "a-no-dropout-fast-path",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.04243503604084253,
+        "client_tag_max_seconds": 0.15736020397162065,
+        "end_to_end_round_seconds": 2.429052658029832,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.0009460329893045127,
+        "offsets_candidate_beacon_seconds": 0.0815678809885867,
+        "roster_and_commitments_seconds": 0.004197009024210274,
+        "round_latency_seconds": 2.2283113850280643,
+        "threshold_decryption_seconds": 1.7220943829743192,
+        "total_seconds": 23.2652695979923,
+        "uploads_seconds": 0.32055779598886147,
+        "verification_and_accept_seconds": 0.09989431605208665
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 23.272109971032478
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.3813126599998213,
+          "encryption_seconds": 0.03563960798783228,
+          "setup_seconds": 3.4184493540087715,
+          "share_sealing_seconds": 0.0011673850240185857,
+          "tag_seconds": 0.22019046399509534,
+          "upload_record_seconds": 0.0020229420042596757
+        },
+        "c1": {
+          "commitment_seconds": 3.3300820770091377,
+          "encryption_seconds": 0.035816963005345315,
+          "setup_seconds": 3.3673481319565326,
+          "share_sealing_seconds": 0.001124928006902337,
+          "tag_seconds": 0.26232977700419724,
+          "upload_record_seconds": 0.001986379036679864
+        },
+        "c2": {
+          "commitment_seconds": 3.3299730049911886,
+          "encryption_seconds": 0.03592438803752884,
+          "setup_seconds": 3.367325217986945,
+          "share_sealing_seconds": 0.0011120010167360306,
+          "tag_seconds": 0.5016549549764022,
+          "upload_record_seconds": 0.001980108965653926
+        },
+        "c3": {
+          "commitment_seconds": 3.3208013839903288,
+          "encryption_seconds": 0.03576084802625701,
+          "setup_seconds": 3.3580308679956943,
+          "share_sealing_seconds": 0.0011316330055706203,
+          "tag_seconds": 0.3387319929897785,
+          "upload_record_seconds": 0.0019542580121196806
+        },
+        "c4": {
+          "commitment_seconds": 3.3317796930205077,
+          "encryption_seconds": 0.03609083697665483,
+          "setup_seconds": 3.369314675044734,
+          "share_sealing_seconds": 0.0011151660000905395
+        },
+        "c5": {
+          "commitment_seconds": 3.330252336047124,
+          "encryption_seconds": 0.03586556203663349,
+          "setup_seconds": 3.367568155983463,
+          "share_sealing_seconds": 0.0011215299600735307
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "799154b5f0c53eaa6774e14b41febebe392eb51e0b28bed4c31d1fb66ec348db",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0007209769682958722
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0004631710471585393
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0004076060140505433
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0004255759995430708
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.3040658049867488,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 102,
+      "run": 0,
+      "scenario": "b-upload-dropout-proper-subset",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.03592438803752884,
+        "client_tag_max_seconds": 0.5016549549764022,
+        "end_to_end_round_seconds": 2.3664247199194506,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.0007209769682958722,
+        "offsets_candidate_beacon_seconds": 0.08904040500055999,
+        "roster_and_commitments_seconds": 0.004103601968381554,
+        "round_latency_seconds": 1.8281243999372236,
+        "threshold_decryption_seconds": 1.5096226229798049,
+        "total_seconds": 23.610862727975473,
+        "uploads_seconds": 0.2125176090048626,
+        "verification_and_accept_seconds": 0.012840160983614624
+      },
+      "upload_dropouts": [
+        "c4",
+        "c5"
+      ],
+      "wall_seconds": 23.616339641041122
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.361470656003803,
+          "encryption_seconds": 0.03579679998802021,
+          "setup_seconds": 3.398732082976494,
+          "share_sealing_seconds": 0.0011398429633118212,
+          "tag_seconds": 0.09958555997582152,
+          "upload_record_seconds": 0.0020662349998019636
+        },
+        "c1": {
+          "commitment_seconds": 3.3506142999976873,
+          "encryption_seconds": 0.03618031897349283,
+          "setup_seconds": 3.388229030009825,
+          "share_sealing_seconds": 0.001126190007198602,
+          "tag_seconds": 0.08894210297148675,
+          "upload_record_seconds": 0.0019984759856015444
+        },
+        "c2": {
+          "commitment_seconds": 3.3821699200198054,
+          "encryption_seconds": 0.03588996798498556,
+          "setup_seconds": 3.4195074230083264,
+          "share_sealing_seconds": 0.001122260990086943,
+          "tag_seconds": 0.08864411397371441,
+          "upload_record_seconds": 0.0020006910199299455
+        },
+        "c3": {
+          "commitment_seconds": 3.369386701961048,
+          "encryption_seconds": 0.03563167597167194,
+          "setup_seconds": 3.406413388031069,
+          "share_sealing_seconds": 0.0010845130309462547,
+          "upload_record_seconds": 0.0019786240300163627
+        },
+        "c4": {
+          "commitment_seconds": 3.3282592609757558,
+          "encryption_seconds": 0.03597493999404833,
+          "setup_seconds": 3.3656545089907013,
+          "share_sealing_seconds": 0.0010940500069409609,
+          "tag_seconds": 0.08851972798584029,
+          "upload_record_seconds": 0.001962470996659249
+        },
+        "c5": {
+          "commitment_seconds": 3.3259377240319736,
+          "encryption_seconds": 0.0359701809938997,
+          "setup_seconds": 3.3632885639672168,
+          "share_sealing_seconds": 0.0010725859901867807,
+          "tag_seconds": 0.1996026830165647,
+          "upload_record_seconds": 0.0019505400559864938
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "335f1015ffaf524abedf96186dbd00663a3660ff63dc46e6a4ef5b090898224d",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "fallback-openings-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "fallback_opening_seconds": 0.0030414839857257903,
+          "offset_sum_seconds": 0.000905848981346935
+        },
+        "c1": {
+          "fallback_opening_seconds": 0.011708498001098633,
+          "offset_sum_seconds": 0.0005837689968757331
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005992510123178363
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005913149798288941
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005688740056939423
+        },
+        "c5": {
+          "offset_sum_seconds": 0.000589889008551836
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fallback",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.327729505021125,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 103,
+      "run": 0,
+      "scenario": "c-tag-dropout-fallback",
+      "stage": "accepted",
+      "tag_dropouts": [
+        "c3"
+      ],
+      "timings": {
+        "client_encryption_max_seconds": 0.03618031897349283,
+        "client_tag_max_seconds": 0.1996026830165647,
+        "end_to_end_round_seconds": 6.011976077978034,
+        "fallback_opening_max_seconds": 0.011708498001098633,
+        "member_offset_sum_max_seconds": 0.000905848981346935,
+        "offsets_candidate_beacon_seconds": 0.08093043003464118,
+        "roster_and_commitments_seconds": 0.004077769001014531,
+        "round_latency_seconds": 5.7635787290055305,
+        "threshold_decryption_seconds": 1.5305180099676363,
+        "total_seconds": 26.904768161009997,
+        "uploads_seconds": 0.31507895892718807,
+        "verification_and_accept_seconds": 3.8329735610750504
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 26.910055785032455
+    },
+    {
+      "certified_stages": 12,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.4664536570198834,
+          "encryption_seconds": 0.03600726998411119,
+          "setup_seconds": 3.503872688044794,
+          "share_sealing_seconds": 0.0011041690013371408,
+          "tag_seconds": 0.09791887900792062,
+          "upload_record_seconds": 0.002033899014350027
+        },
+        "c1": {
+          "commitment_seconds": 3.355632329999935,
+          "encryption_seconds": 0.03618624800583348,
+          "setup_seconds": 3.393290292995516,
+          "share_sealing_seconds": 0.0011621220037341118,
+          "tag_seconds": 0.08848286099964753,
+          "upload_record_seconds": 0.0019813940161839128
+        },
+        "c2": {
+          "commitment_seconds": 3.3163125260034576,
+          "encryption_seconds": 0.036108468018937856,
+          "setup_seconds": 3.353891249978915,
+          "share_sealing_seconds": 0.0011587690096348524,
+          "tag_seconds": 0.08795719797490165,
+          "upload_record_seconds": 0.0019488970283418894
+        },
+        "c3": {
+          "commitment_seconds": 3.3191723540076055,
+          "encryption_seconds": 0.0359802630264312,
+          "setup_seconds": 3.356543816975318,
+          "share_sealing_seconds": 0.001075375999789685,
+          "tag_seconds": 0.08796980098122731,
+          "upload_record_seconds": 0.0019546219846233726
+        },
+        "c4": {
+          "commitment_seconds": 3.363715637999121,
+          "encryption_seconds": 0.035950558027252555,
+          "setup_seconds": 3.401138285000343,
+          "share_sealing_seconds": 0.0011460569803602993,
+          "tag_seconds": 0.08799095498397946,
+          "upload_record_seconds": 0.001956187014002353
+        },
+        "c5": {
+          "commitment_seconds": 3.323340442031622,
+          "encryption_seconds": 0.03592543996637687,
+          "setup_seconds": 3.360692214977462,
+          "share_sealing_seconds": 0.0011144040036015213,
+          "tag_seconds": 0.08925712300697342,
+          "upload_record_seconds": 0.0019484020303934813
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 1,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ],
+        [
+          "c0",
+          "c2"
+        ]
+      ],
+      "head": "43ba38cff87aae08eb5fad6fdad39fa176b3a5b7b2a00b7361ac1f06c3acd84a",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-set-refixed-1",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [
+        "c1"
+      ],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0009276290074922144
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0006202480290085077
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005754110170528293
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005970319616608322
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005894320202060044
+        },
+        "c5": {
+          "offset_sum_seconds": 0.000572100980207324
+        }
+      },
+      "partial_decryptions_released": 3,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0"
+          ],
+          "seconds": 1.2831872209790163,
+          "unavailable": [
+            "c1"
+          ]
+        },
+        {
+          "decryption_set": [
+            "c0",
+            "c2"
+          ],
+          "released_by": [
+            "c0",
+            "c2"
+          ],
+          "seconds": 1.4406753999646753,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 104,
+      "run": 0,
+      "scenario": "d-decryption-set-member-drops-refix",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.03618624800583348,
+        "client_tag_max_seconds": 0.09791887900792062,
+        "end_to_end_round_seconds": 3.4901762299705297,
+        "fallback_opening_max_seconds": 0.0,
+        "holder_kill_seconds": 0.01532661699457094,
+        "member_offset_sum_max_seconds": 0.0009276290074922144,
+        "offsets_candidate_beacon_seconds": 0.07933766796486452,
+        "roster_and_commitments_seconds": 0.0040890430100262165,
+        "round_latency_seconds": 3.3551434739492834,
+        "threshold_decryption_seconds": 2.943559356033802,
+        "total_seconds": 24.494014526018873,
+        "uploads_seconds": 0.3151750658871606,
+        "verification_and_accept_seconds": 0.012982341053429991
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 24.49935340200318
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.3361565769882873,
+          "encryption_seconds": 0.03603232395835221,
+          "setup_seconds": 3.3736331700347364,
+          "share_sealing_seconds": 0.0011371670407243073,
+          "tag_seconds": 0.1469340060139075,
+          "upload_record_seconds": 0.0020708480151370168
+        },
+        "c1": {
+          "commitment_seconds": 3.3363391470047645,
+          "encryption_seconds": 0.0360806779935956,
+          "setup_seconds": 3.3738387370249256,
+          "share_sealing_seconds": 0.0011072199558839202,
+          "tag_seconds": 0.08887985104229301,
+          "upload_record_seconds": 0.001998273015487939
+        },
+        "c2": {
+          "commitment_seconds": 3.366526198980864,
+          "encryption_seconds": 0.03592630196362734,
+          "setup_seconds": 3.4038866559858434,
+          "share_sealing_seconds": 0.0011221570312045515,
+          "tag_seconds": 0.08789538498967886,
+          "upload_record_seconds": 0.0019443710334599018
+        },
+        "c3": {
+          "commitment_seconds": 3.3220031620003283,
+          "encryption_seconds": 0.036014966026414186,
+          "setup_seconds": 3.359449092007708,
+          "share_sealing_seconds": 0.0011112579959444702,
+          "tag_seconds": 0.08763759204884991,
+          "upload_record_seconds": 0.0019691400229930878
+        },
+        "c4": {
+          "commitment_seconds": 3.3313341769971885,
+          "encryption_seconds": 0.03567449504043907,
+          "setup_seconds": 3.3684403559891507,
+          "share_sealing_seconds": 0.0011035279603675008,
+          "tag_seconds": 0.08814417198300362,
+          "upload_record_seconds": 0.0019474700093269348
+        },
+        "c5": {
+          "commitment_seconds": 3.3704567609820515,
+          "encryption_seconds": 0.0357925720163621,
+          "setup_seconds": 3.407595639990177,
+          "share_sealing_seconds": 0.0010332890087738633,
+          "tag_seconds": 0.0887880310183391,
+          "upload_record_seconds": 0.0019505280070006847
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "4119af4497a66ca95635110cc92fa394e2963e2de90dba68ef07584f69d038f8",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0009241439984180033
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0005858499789610505
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005946859600953758
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005697449669241905
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005887579754926264
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005838829674758017
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.458292060997337,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 201,
+      "run": 1,
+      "scenario": "a-no-dropout-fast-path",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.0360806779935956,
+        "client_tag_max_seconds": 0.1469340060139075,
+        "end_to_end_round_seconds": 2.2685797029407695,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.0009241439984180033,
+        "offsets_candidate_beacon_seconds": 0.07935055420966819,
+        "roster_and_commitments_seconds": 0.004037239006720483,
+        "round_latency_seconds": 2.0846408749348484,
+        "threshold_decryption_seconds": 1.6684210179955699,
+        "total_seconds": 23.17479177605128,
+        "uploads_seconds": 0.32006016885861754,
+        "verification_and_accept_seconds": 0.012771894864272326
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 23.180042074003723
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.33970735501498,
+          "encryption_seconds": 0.03629107098095119,
+          "setup_seconds": 3.377409298031125,
+          "share_sealing_seconds": 0.001099059998523444,
+          "tag_seconds": 0.10689789894968271,
+          "upload_record_seconds": 0.0020735980360768735
+        },
+        "c1": {
+          "commitment_seconds": 3.3206238049897365,
+          "encryption_seconds": 0.03612552804406732,
+          "setup_seconds": 3.358291996002663,
+          "share_sealing_seconds": 0.00118066999129951,
+          "tag_seconds": 0.08876002399483696,
+          "upload_record_seconds": 0.0019924140069633722
+        },
+        "c2": {
+          "commitment_seconds": 3.3825878729694523,
+          "encryption_seconds": 0.035828525957185775,
+          "setup_seconds": 3.419899572036229,
+          "share_sealing_seconds": 0.0011526440503075719,
+          "tag_seconds": 0.08745840302435681,
+          "upload_record_seconds": 0.0019677680102176964
+        },
+        "c3": {
+          "commitment_seconds": 3.3209021569928154,
+          "encryption_seconds": 0.03599631297402084,
+          "setup_seconds": 3.3583325729705393,
+          "share_sealing_seconds": 0.0011231920216232538,
+          "tag_seconds": 0.08805346896406263,
+          "upload_record_seconds": 0.0019532740116119385
+        },
+        "c4": {
+          "commitment_seconds": 3.3600065269856714,
+          "encryption_seconds": 0.03595863399095833,
+          "setup_seconds": 3.397409804048948,
+          "share_sealing_seconds": 0.001116361003369093
+        },
+        "c5": {
+          "commitment_seconds": 3.3407290130271576,
+          "encryption_seconds": 0.03606854495592415,
+          "setup_seconds": 3.3782070130109787,
+          "share_sealing_seconds": 0.0010933390003629029
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "a6bbc9f4c66d096bf90cc9d48a4f3f9e606a730b7b6ad7376228313c1577a932",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.00072910898597911
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0004150469903834164
+        },
+        "c2": {
+          "offset_sum_seconds": 0.00041346700163558125
+        },
+        "c3": {
+          "offset_sum_seconds": 0.00041019002674147487
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.008372630982194,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 202,
+      "run": 1,
+      "scenario": "b-upload-dropout-proper-subset",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.03629107098095119,
+        "client_tag_max_seconds": 0.10689789894968271,
+        "end_to_end_round_seconds": 1.65438091091346,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.00072910898597911,
+        "offsets_candidate_beacon_seconds": 0.07701098296092823,
+        "roster_and_commitments_seconds": 0.004048027971293777,
+        "round_latency_seconds": 1.510462831996847,
+        "threshold_decryption_seconds": 1.2043245230452158,
+        "total_seconds": 22.382261193008162,
+        "uploads_seconds": 0.21256206993712112,
+        "verification_and_accept_seconds": 0.012517228082288057
+      },
+      "upload_dropouts": [
+        "c4",
+        "c5"
+      ],
+      "wall_seconds": 22.38760255201487
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.3680648480076343,
+          "encryption_seconds": 0.03607658401597291,
+          "setup_seconds": 3.4055964080034755,
+          "share_sealing_seconds": 0.0011447009746916592,
+          "tag_seconds": 0.1040112409973517,
+          "upload_record_seconds": 0.00206216104561463
+        },
+        "c1": {
+          "commitment_seconds": 3.3418114510132,
+          "encryption_seconds": 0.03600143897347152,
+          "setup_seconds": 3.3792876259540208,
+          "share_sealing_seconds": 0.001156040991190821,
+          "tag_seconds": 0.08920058497460559,
+          "upload_record_seconds": 0.002029825991485268
+        },
+        "c2": {
+          "commitment_seconds": 3.328064405999612,
+          "encryption_seconds": 0.035992153047118336,
+          "setup_seconds": 3.3655088180094026,
+          "share_sealing_seconds": 0.0011392239830456674,
+          "tag_seconds": 0.08792706101667136,
+          "upload_record_seconds": 0.00197086000116542
+        },
+        "c3": {
+          "commitment_seconds": 3.356134230038151,
+          "encryption_seconds": 0.035889491031412035,
+          "setup_seconds": 3.3934969939873554,
+          "share_sealing_seconds": 0.0011367399711161852,
+          "upload_record_seconds": 0.001961256959475577
+        },
+        "c4": {
+          "commitment_seconds": 3.3271413049660623,
+          "encryption_seconds": 0.03610798699082807,
+          "setup_seconds": 3.3646683910046704,
+          "share_sealing_seconds": 0.0011096580419689417,
+          "tag_seconds": 0.08829352102475241,
+          "upload_record_seconds": 0.001949722005520016
+        },
+        "c5": {
+          "commitment_seconds": 3.3159013079712167,
+          "encryption_seconds": 0.03601638600230217,
+          "setup_seconds": 3.3534200260182843,
+          "share_sealing_seconds": 0.0011735300067812204,
+          "tag_seconds": 0.10509405995253474,
+          "upload_record_seconds": 0.0019155449699610472
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "c102093e98dc4c534bab60995304bbc0590a1a330622a01f91301b1710c89ef1",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "fallback-openings-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "fallback_opening_seconds": 0.0040080290054902434,
+          "offset_sum_seconds": 0.0008780770003795624
+        },
+        "c1": {
+          "fallback_opening_seconds": 0.030809085990767926,
+          "offset_sum_seconds": 0.000610891031101346
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005833189934492111
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005842369864694774
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005874459748156369
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005591700319200754
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fallback",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.4526285770116374,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 203,
+      "run": 1,
+      "scenario": "c-tag-dropout-fallback",
+      "stage": "accepted",
+      "tag_dropouts": [
+        "c3"
+      ],
+      "timings": {
+        "client_encryption_max_seconds": 0.03610798699082807,
+        "client_tag_max_seconds": 0.10509405995253474,
+        "end_to_end_round_seconds": 6.0485255379462615,
+        "fallback_opening_max_seconds": 0.030809085990767926,
+        "member_offset_sum_max_seconds": 0.0008780770003795624,
+        "offsets_candidate_beacon_seconds": 0.07810954295564443,
+        "roster_and_commitments_seconds": 0.004061918996740133,
+        "round_latency_seconds": 5.875636328011751,
+        "threshold_decryption_seconds": 1.6556694690370932,
+        "total_seconds": 26.862603850022424,
+        "uploads_seconds": 0.3148677709978074,
+        "verification_and_accept_seconds": 3.822927626024466
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 26.868013771949336
+    },
+    {
+      "certified_stages": 12,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.3554419010179117,
+          "encryption_seconds": 0.03602737496839836,
+          "setup_seconds": 3.3929068550351076,
+          "share_sealing_seconds": 0.0011278350139036775,
+          "tag_seconds": 0.09850089595420286,
+          "upload_record_seconds": 0.0020780410268343985
+        },
+        "c1": {
+          "commitment_seconds": 3.350059879012406,
+          "encryption_seconds": 0.036167890997603536,
+          "setup_seconds": 3.387702945037745,
+          "share_sealing_seconds": 0.001164819987025112,
+          "tag_seconds": 0.1215620810398832,
+          "upload_record_seconds": 0.0020154750091023743
+        },
+        "c2": {
+          "commitment_seconds": 3.3473659069859423,
+          "encryption_seconds": 0.03610033600125462,
+          "setup_seconds": 3.384941921045538,
+          "share_sealing_seconds": 0.001102793961763382,
+          "tag_seconds": 0.08785129099851474,
+          "upload_record_seconds": 0.0020006740232929587
+        },
+        "c3": {
+          "commitment_seconds": 3.369179332978092,
+          "encryption_seconds": 0.03621971805114299,
+          "setup_seconds": 3.4068467210163362,
+          "share_sealing_seconds": 0.0011199769796803594,
+          "tag_seconds": 0.08809203101554886,
+          "upload_record_seconds": 0.0019613420008681715
+        },
+        "c4": {
+          "commitment_seconds": 3.3244809299940243,
+          "encryption_seconds": 0.03614446398569271,
+          "setup_seconds": 3.362060963001568,
+          "share_sealing_seconds": 0.0011073650093749166,
+          "tag_seconds": 0.08690673398086801,
+          "upload_record_seconds": 0.0019541759975254536
+        },
+        "c5": {
+          "commitment_seconds": 3.341646573971957,
+          "encryption_seconds": 0.03610209299949929,
+          "setup_seconds": 3.379199043964036,
+          "share_sealing_seconds": 0.0011190810473635793,
+          "tag_seconds": 0.08711021800991148,
+          "upload_record_seconds": 0.0019453439745120704
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 1,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ],
+        [
+          "c0",
+          "c2"
+        ]
+      ],
+      "head": "0769d0d1aa0213cbb177cfab1b9f21f30fce9964a20511d329e679ba83951387",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-set-refixed-1",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [
+        "c1"
+      ],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0009001800208352506
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0006113789859227836
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005733009893447161
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005827620043419302
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005741940112784505
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005710810073651373
+        }
+      },
+      "partial_decryptions_released": 3,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0"
+          ],
+          "seconds": 1.2711826320155524,
+          "unavailable": [
+            "c1"
+          ]
+        },
+        {
+          "decryption_set": [
+            "c0",
+            "c2"
+          ],
+          "released_by": [
+            "c0",
+            "c2"
+          ],
+          "seconds": 1.5504326609661803,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 204,
+      "run": 1,
+      "scenario": "d-decryption-set-member-drops-refix",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.03621971805114299,
+        "client_tag_max_seconds": 0.1215620810398832,
+        "end_to_end_round_seconds": 3.6145494860829785,
+        "fallback_opening_max_seconds": 0.0,
+        "holder_kill_seconds": 0.015312446979805827,
+        "member_offset_sum_max_seconds": 0.0009001800208352506,
+        "offsets_candidate_beacon_seconds": 0.07814784400397912,
+        "roster_and_commitments_seconds": 0.004064325999934226,
+        "round_latency_seconds": 3.455867506971117,
+        "threshold_decryption_seconds": 3.0419717369950376,
+        "total_seconds": 24.571410837001167,
+        "uploads_seconds": 0.3154246109770611,
+        "verification_and_accept_seconds": 0.016258988995105028
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 24.576448680018075
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.3403311560396105,
+          "encryption_seconds": 0.03596055199159309,
+          "setup_seconds": 3.377754356013611,
+          "share_sealing_seconds": 0.0011399469804018736,
+          "tag_seconds": 0.11487049399875104,
+          "upload_record_seconds": 0.0020490969764068723
+        },
+        "c1": {
+          "commitment_seconds": 3.3439041260280646,
+          "encryption_seconds": 0.03615949099184945,
+          "setup_seconds": 3.3815404379856773,
+          "share_sealing_seconds": 0.0011592709925025702,
+          "tag_seconds": 0.10516002401709557,
+          "upload_record_seconds": 0.002005892980378121
+        },
+        "c2": {
+          "commitment_seconds": 3.368361980014015,
+          "encryption_seconds": 0.03596591000678018,
+          "setup_seconds": 3.405800968001131,
+          "share_sealing_seconds": 0.0011597519624046981,
+          "tag_seconds": 0.09325468097813427,
+          "upload_record_seconds": 0.001962933980394155
+        },
+        "c3": {
+          "commitment_seconds": 3.386551448958926,
+          "encryption_seconds": 0.03600614197785035,
+          "setup_seconds": 3.423975580953993,
+          "share_sealing_seconds": 0.001080867019481957,
+          "tag_seconds": 0.09377851599128917,
+          "upload_record_seconds": 0.0019563970272429287
+        },
+        "c4": {
+          "commitment_seconds": 3.356993576977402,
+          "encryption_seconds": 0.03602502302965149,
+          "setup_seconds": 3.394424287020229,
+          "share_sealing_seconds": 0.0010929899872280657,
+          "tag_seconds": 0.09385385795030743,
+          "upload_record_seconds": 0.001943217997904867
+        },
+        "c5": {
+          "commitment_seconds": 3.328501725976821,
+          "encryption_seconds": 0.03589618799742311,
+          "setup_seconds": 3.3657983610173687,
+          "share_sealing_seconds": 0.0010936239850707352,
+          "tag_seconds": 0.09330961899831891,
+          "upload_record_seconds": 0.0019357209675945342
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "181c0a2d1416e70bee5d95902740e460fe6c50f884c4e336548515bd4fdf1680",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.000979644013568759
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0006666990229859948
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0006258420180529356
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0006933090044185519
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0007837190059944987
+        },
+        "c5": {
+          "offset_sum_seconds": 0.000677581992931664
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.4981468630139716,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 301,
+      "run": 2,
+      "scenario": "a-no-dropout-fast-path",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.03615949099184945,
+        "client_tag_max_seconds": 0.11487049399875104,
+        "end_to_end_round_seconds": 2.2822051231050864,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.000979644013568759,
+        "offsets_candidate_beacon_seconds": 0.08254863991169259,
+        "roster_and_commitments_seconds": 0.004070103983394802,
+        "round_latency_seconds": 2.130195494100917,
+        "threshold_decryption_seconds": 1.7136830189847387,
+        "total_seconds": 23.2895058139693,
+        "uploads_seconds": 0.3158450471237302,
+        "verification_and_accept_seconds": 0.01404868409736082
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 23.29490104399156
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.5747354250052013,
+          "encryption_seconds": 0.03868650004733354,
+          "setup_seconds": 3.6148824869887903,
+          "share_sealing_seconds": 0.0011517329839989543,
+          "tag_seconds": 0.10272483201697469,
+          "upload_record_seconds": 0.0020515439682640135
+        },
+        "c1": {
+          "commitment_seconds": 3.4289539139717817,
+          "encryption_seconds": 0.03612321999389678,
+          "setup_seconds": 3.466540066001471,
+          "share_sealing_seconds": 0.001144164998549968,
+          "tag_seconds": 0.08691833401098847,
+          "upload_record_seconds": 0.001989224983844906
+        },
+        "c2": {
+          "commitment_seconds": 3.536432477994822,
+          "encryption_seconds": 0.036145560967270285,
+          "setup_seconds": 3.574024495028425,
+          "share_sealing_seconds": 0.001136730017606169,
+          "tag_seconds": 0.09679390903329477,
+          "upload_record_seconds": 0.001997951010707766
+        },
+        "c3": {
+          "commitment_seconds": 3.324050324037671,
+          "encryption_seconds": 0.036011966003570706,
+          "setup_seconds": 3.3615305490093306,
+          "share_sealing_seconds": 0.001151898002717644,
+          "tag_seconds": 0.1005512640113011,
+          "upload_record_seconds": 0.001982319983653724
+        },
+        "c4": {
+          "commitment_seconds": 3.3543719869921915,
+          "encryption_seconds": 0.036151986045297235,
+          "setup_seconds": 3.3920644570025615,
+          "share_sealing_seconds": 0.0011649999651126564
+        },
+        "c5": {
+          "commitment_seconds": 3.335035664960742,
+          "encryption_seconds": 0.03592884895624593,
+          "setup_seconds": 3.3724536260124296,
+          "share_sealing_seconds": 0.0011565990280359983
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "170100464ef1b93e7c633e084f72347f8ff094b2acdc523bc7987cf7180adc24",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0007234799559228122
+        },
+        "c1": {
+          "offset_sum_seconds": 0.00042253296123817563
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0004355869605205953
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0004054759629070759
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 0.9807719599921256,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 302,
+      "run": 2,
+      "scenario": "b-upload-dropout-proper-subset",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.03868650004733354,
+        "client_tag_max_seconds": 0.10272483201697469,
+        "end_to_end_round_seconds": 1.623651816160418,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.0007234799559228122,
+        "offsets_candidate_beacon_seconds": 0.07576351414900273,
+        "roster_and_commitments_seconds": 0.004048091999720782,
+        "round_latency_seconds": 1.481517004140187,
+        "threshold_decryption_seconds": 1.1768726109876297,
+        "total_seconds": 22.876308134989813,
+        "uploads_seconds": 0.21239551703911275,
+        "verification_and_accept_seconds": 0.012437269964721054
+      },
+      "upload_dropouts": [
+        "c4",
+        "c5"
+      ],
+      "wall_seconds": 22.88171714899363
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.324962468992453,
+          "encryption_seconds": 0.03618552995612845,
+          "setup_seconds": 3.3626601899741217,
+          "share_sealing_seconds": 0.0012003390002064407,
+          "tag_seconds": 0.10362477600574493,
+          "upload_record_seconds": 0.002068431000225246
+        },
+        "c1": {
+          "commitment_seconds": 3.354450896033086,
+          "encryption_seconds": 0.036425803031306714,
+          "setup_seconds": 3.3923351989942603,
+          "share_sealing_seconds": 0.0011444389820098877,
+          "tag_seconds": 0.09542045695707202,
+          "upload_record_seconds": 0.002010887023061514
+        },
+        "c2": {
+          "commitment_seconds": 3.344330637017265,
+          "encryption_seconds": 0.035940462024882436,
+          "setup_seconds": 3.3818445060169324,
+          "share_sealing_seconds": 0.0011757619795389473,
+          "tag_seconds": 0.08726238796953112,
+          "upload_record_seconds": 0.0019816929707303643
+        },
+        "c3": {
+          "commitment_seconds": 3.3428936430136673,
+          "encryption_seconds": 0.03615591302514076,
+          "setup_seconds": 3.380479423038196,
+          "share_sealing_seconds": 0.0011178679997101426,
+          "upload_record_seconds": 0.001973689009901136
+        },
+        "c4": {
+          "commitment_seconds": 3.34251884004334,
+          "encryption_seconds": 0.03596565098268911,
+          "setup_seconds": 3.379937694000546,
+          "share_sealing_seconds": 0.0010530679719522595,
+          "tag_seconds": 0.17890106898266822,
+          "upload_record_seconds": 0.0019685339648276567
+        },
+        "c5": {
+          "commitment_seconds": 3.340383987990208,
+          "encryption_seconds": 0.03614333999576047,
+          "setup_seconds": 3.3780257019679993,
+          "share_sealing_seconds": 0.0011701310286298394,
+          "tag_seconds": 0.09098649898078293,
+          "upload_record_seconds": 0.0019201970426365733
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "088e781b17e52ef9ef4f8519abb40ec34b45d038f51660776bf8fb0134daf519",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "fallback-openings-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "fallback_opening_seconds": 0.0031439000158570707,
+          "offset_sum_seconds": 0.0009021219448186457
+        },
+        "c1": {
+          "fallback_opening_seconds": 0.04300174699164927,
+          "offset_sum_seconds": 0.0006119059980846941
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005726239760406315
+        },
+        "c3": {
+          "offset_sum_seconds": 0.000586940033826977
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005608510109595954
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005783200031146407
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fallback",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.4462555299978703,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 303,
+      "run": 2,
+      "scenario": "c-tag-dropout-fallback",
+      "stage": "accepted",
+      "tag_dropouts": [
+        "c3"
+      ],
+      "timings": {
+        "client_encryption_max_seconds": 0.036425803031306714,
+        "client_tag_max_seconds": 0.17890106898266822,
+        "end_to_end_round_seconds": 6.119241687061731,
+        "fallback_opening_max_seconds": 0.04300174699164927,
+        "member_offset_sum_max_seconds": 0.0009021219448186457,
+        "offsets_candidate_beacon_seconds": 0.07655810605501756,
+        "roster_and_commitments_seconds": 0.0040840269648469985,
+        "round_latency_seconds": 5.860010946111288,
+        "threshold_decryption_seconds": 1.649214657023549,
+        "total_seconds": 26.953891062992625,
+        "uploads_seconds": 0.3155321049853228,
+        "verification_and_accept_seconds": 3.8146220510825515
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 26.959374695958104
+    },
+    {
+      "certified_stages": 12,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.391504096041899,
+          "encryption_seconds": 0.036207399039994925,
+          "setup_seconds": 3.42915143200662,
+          "share_sealing_seconds": 0.001125137961935252,
+          "tag_seconds": 0.10410886898171157,
+          "upload_record_seconds": 0.002100837999023497
+        },
+        "c1": {
+          "commitment_seconds": 3.3350590089685284,
+          "encryption_seconds": 0.03625527903204784,
+          "setup_seconds": 3.3727904339903034,
+          "share_sealing_seconds": 0.001159225997980684,
+          "tag_seconds": 0.08692675101337954,
+          "upload_record_seconds": 0.0020273400004953146
+        },
+        "c2": {
+          "commitment_seconds": 3.3537629529600963,
+          "encryption_seconds": 0.03605063701979816,
+          "setup_seconds": 3.391312467982061,
+          "share_sealing_seconds": 0.0011714340071193874,
+          "tag_seconds": 0.09397541999351233,
+          "upload_record_seconds": 0.0019874059944413602
+        },
+        "c3": {
+          "commitment_seconds": 3.354847633978352,
+          "encryption_seconds": 0.03609080100432038,
+          "setup_seconds": 3.3923969460302033,
+          "share_sealing_seconds": 0.0011539480183273554,
+          "tag_seconds": 0.0873718720395118,
+          "upload_record_seconds": 0.001969700970221311
+        },
+        "c4": {
+          "commitment_seconds": 3.3403962000156753,
+          "encryption_seconds": 0.035979767970275134,
+          "setup_seconds": 3.3778756959945895,
+          "share_sealing_seconds": 0.0011858789948746562,
+          "tag_seconds": 0.08789768401766196,
+          "upload_record_seconds": 0.0019739659619517624
+        },
+        "c5": {
+          "commitment_seconds": 3.3304032500018366,
+          "encryption_seconds": 0.03615341300610453,
+          "setup_seconds": 3.368049732001964,
+          "share_sealing_seconds": 0.001179512997623533,
+          "tag_seconds": 0.09216685796855018,
+          "upload_record_seconds": 0.0019587420392781496
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 1,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ],
+        [
+          "c0",
+          "c2"
+        ]
+      ],
+      "head": "eeb726e30b640e807a23d589720c29ac0ab1edecfcffd1f6410e42c5197c3476",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-set-refixed-1",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [
+        "c1"
+      ],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0009152159909717739
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0006221510120667517
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005615850095637143
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005969709600321949
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005612200475297868
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005760369822382927
+        }
+      },
+      "partial_decryptions_released": 3,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0"
+          ],
+          "seconds": 1.3444623270188458,
+          "unavailable": [
+            "c1"
+          ]
+        },
+        {
+          "decryption_set": [
+            "c0",
+            "c2"
+          ],
+          "released_by": [
+            "c0",
+            "c2"
+          ],
+          "seconds": 1.3399143949500285,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 304,
+      "run": 2,
+      "scenario": "d-decryption-set-member-drops-refix",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.03625527903204784,
+        "client_tag_max_seconds": 0.10410886898171157,
+        "end_to_end_round_seconds": 3.464764770003967,
+        "fallback_opening_max_seconds": 0.0,
+        "holder_kill_seconds": 0.016905004042200744,
+        "member_offset_sum_max_seconds": 0.0009152159909717739,
+        "offsets_candidate_beacon_seconds": 0.07618924300186336,
+        "roster_and_commitments_seconds": 0.004097739001736045,
+        "round_latency_seconds": 3.323485405999236,
+        "threshold_decryption_seconds": 2.9115576379699633,
+        "total_seconds": 24.44148881000001,
+        "uploads_seconds": 0.3187004920328036,
+        "verification_and_accept_seconds": 0.012940293992869556
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 24.44690914300736
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.34881288401084,
+          "encryption_seconds": 0.036197438021190464,
+          "setup_seconds": 3.3865369600243866,
+          "share_sealing_seconds": 0.00119890394853428,
+          "tag_seconds": 0.09785391495097429,
+          "upload_record_seconds": 0.002071730967145413
+        },
+        "c1": {
+          "commitment_seconds": 3.370544206001796,
+          "encryption_seconds": 0.036165127996355295,
+          "setup_seconds": 3.4082702709711157,
+          "share_sealing_seconds": 0.0011826739646494389,
+          "tag_seconds": 0.11480002297321334,
+          "upload_record_seconds": 0.0020071479957550764
+        },
+        "c2": {
+          "commitment_seconds": 3.345310750999488,
+          "encryption_seconds": 0.0360370019916445,
+          "setup_seconds": 3.3828868929995224,
+          "share_sealing_seconds": 0.0011857409845106304,
+          "tag_seconds": 0.08859431196469814,
+          "upload_record_seconds": 0.001976453000679612
+        },
+        "c3": {
+          "commitment_seconds": 3.3521903240471147,
+          "encryption_seconds": 0.036212048958987,
+          "setup_seconds": 3.389900779002346,
+          "share_sealing_seconds": 0.0011762609938159585,
+          "tag_seconds": 0.08731305797118694,
+          "upload_record_seconds": 0.001978798012714833
+        },
+        "c4": {
+          "commitment_seconds": 3.3408254359965213,
+          "encryption_seconds": 0.03620094800135121,
+          "setup_seconds": 3.3785059239598922,
+          "share_sealing_seconds": 0.001163862005341798,
+          "tag_seconds": 0.11099842499243096,
+          "upload_record_seconds": 0.001973167003598064
+        },
+        "c5": {
+          "commitment_seconds": 3.320437306945678,
+          "encryption_seconds": 0.035966944007668644,
+          "setup_seconds": 3.357890469022095,
+          "share_sealing_seconds": 0.001149066025391221,
+          "tag_seconds": 0.08608657296281308,
+          "upload_record_seconds": 0.001959473011083901
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "bff590a81d55638ca394d26e035ee6646221b9180aa8dca8ab8dfe0e20ed9c18",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0008934030192904174
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0005968240438960493
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0006095770513638854
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005819940124638379
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0006023590103723109
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005780339706689119
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.5752423760131933,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 401,
+      "run": 3,
+      "scenario": "a-no-dropout-fast-path",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.036212048958987,
+        "client_tag_max_seconds": 0.11480002297321334,
+        "end_to_end_round_seconds": 2.3391380850225687,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.0008934030192904174,
+        "offsets_candidate_beacon_seconds": 0.07614357286365703,
+        "roster_and_commitments_seconds": 0.004048144968692213,
+        "round_latency_seconds": 2.187232610071078,
+        "threshold_decryption_seconds": 1.7783574520144612,
+        "total_seconds": 23.293346538965125,
+        "uploads_seconds": 0.3160065860138275,
+        "verification_and_accept_seconds": 0.01267685421044007
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 23.298740365018602
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.347784554993268,
+          "encryption_seconds": 0.03628030599793419,
+          "setup_seconds": 3.385571899008937,
+          "share_sealing_seconds": 0.0011794160236604512,
+          "tag_seconds": 0.09677033498883247,
+          "upload_record_seconds": 0.0021029229974374175
+        },
+        "c1": {
+          "commitment_seconds": 3.3866246229736134,
+          "encryption_seconds": 0.03619316598633304,
+          "setup_seconds": 3.424341825011652,
+          "share_sealing_seconds": 0.0012093189870938659,
+          "tag_seconds": 0.08711374597623944,
+          "upload_record_seconds": 0.0020293809939175844
+        },
+        "c2": {
+          "commitment_seconds": 3.3542287279851735,
+          "encryption_seconds": 0.0363108420278877,
+          "setup_seconds": 3.3920329629909247,
+          "share_sealing_seconds": 0.0011666250065900385,
+          "tag_seconds": 0.0875445109559223,
+          "upload_record_seconds": 0.0019804490148089826
+        },
+        "c3": {
+          "commitment_seconds": 3.3388656940078363,
+          "encryption_seconds": 0.036370625952258706,
+          "setup_seconds": 3.376734421006404,
+          "share_sealing_seconds": 0.0011681450414471328,
+          "tag_seconds": 0.13186150696128607,
+          "upload_record_seconds": 0.001989326032344252
+        },
+        "c4": {
+          "commitment_seconds": 3.3606097560259514,
+          "encryption_seconds": 0.0362353659584187,
+          "setup_seconds": 3.3983152349828742,
+          "share_sealing_seconds": 0.0011477789958007634
+        },
+        "c5": {
+          "commitment_seconds": 3.34354950604029,
+          "encryption_seconds": 0.036281946988310665,
+          "setup_seconds": 3.381350638985168,
+          "share_sealing_seconds": 0.0011740619665943086
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "09d53a5317215f3435f3012f4c079d40981659290dffa1fb7fa02b7e1550aa19",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0007388440426439047
+        },
+        "c1": {
+          "offset_sum_seconds": 0.00041631603380665183
+        },
+        "c2": {
+          "offset_sum_seconds": 0.00041399302426725626
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0004183999844826758
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.024613197951112,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 402,
+      "run": 3,
+      "scenario": "b-upload-dropout-proper-subset",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.036370625952258706,
+        "client_tag_max_seconds": 0.13186150696128607,
+        "end_to_end_round_seconds": 1.69390851596836,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.0007388440426439047,
+        "offsets_candidate_beacon_seconds": 0.07411537790903822,
+        "roster_and_commitments_seconds": 0.004058466991409659,
+        "round_latency_seconds": 1.5249375390121713,
+        "threshold_decryption_seconds": 1.2209067770163529,
+        "total_seconds": 22.498648244014475,
+        "uploads_seconds": 0.2131555649684742,
+        "verification_and_accept_seconds": 0.012701352126896381
+      },
+      "upload_dropouts": [
+        "c4",
+        "c5"
+      ],
+      "wall_seconds": 22.50412930099992
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.3429609229788184,
+          "encryption_seconds": 0.03620803100056946,
+          "setup_seconds": 3.3805971910478547,
+          "share_sealing_seconds": 0.0011151430080644786,
+          "tag_seconds": 0.10477210802491754,
+          "upload_record_seconds": 0.0020595549722202122
+        },
+        "c1": {
+          "commitment_seconds": 3.3503050139988773,
+          "encryption_seconds": 0.03623943397542462,
+          "setup_seconds": 3.388042118982412,
+          "share_sealing_seconds": 0.0011858789948746562,
+          "tag_seconds": 0.1011350670014508,
+          "upload_record_seconds": 0.002010251977480948
+        },
+        "c2": {
+          "commitment_seconds": 3.3577400840003975,
+          "encryption_seconds": 0.03608263796195388,
+          "setup_seconds": 3.3953343980247155,
+          "share_sealing_seconds": 0.0011992460349574685,
+          "tag_seconds": 0.08781220798846334,
+          "upload_record_seconds": 0.001995011989492923
+        },
+        "c3": {
+          "commitment_seconds": 3.3403844069689512,
+          "encryption_seconds": 0.036068135988898575,
+          "setup_seconds": 3.377912030031439,
+          "share_sealing_seconds": 0.0011298760073259473,
+          "upload_record_seconds": 0.0019765080069191754
+        },
+        "c4": {
+          "commitment_seconds": 3.3263471020036377,
+          "encryption_seconds": 0.03617880999809131,
+          "setup_seconds": 3.364022649009712,
+          "share_sealing_seconds": 0.001180791005026549,
+          "tag_seconds": 0.12486263399478048,
+          "upload_record_seconds": 0.0019753160304389894
+        },
+        "c5": {
+          "commitment_seconds": 3.336774137977045,
+          "encryption_seconds": 0.03598909097490832,
+          "setup_seconds": 3.3742529390146956,
+          "share_sealing_seconds": 0.001163593027740717,
+          "tag_seconds": 0.08647358196321875,
+          "upload_record_seconds": 0.001969214004930109
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "6b2021439a27cca622bbe9a61477e3e91b2323530a3c9a8f13704a4daf9f0eeb",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "fallback-openings-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "fallback_opening_seconds": 0.003213792049791664,
+          "offset_sum_seconds": 0.0009179830085486174
+        },
+        "c1": {
+          "fallback_opening_seconds": 0.0034945299848914146,
+          "offset_sum_seconds": 0.000579838000703603
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0006034349789842963
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005827029817737639
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005648559890687466
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005888610030524433
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fallback",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.407792650978081,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 403,
+      "run": 3,
+      "scenario": "c-tag-dropout-fallback",
+      "stage": "accepted",
+      "tag_dropouts": [
+        "c3"
+      ],
+      "timings": {
+        "client_encryption_max_seconds": 0.03623943397542462,
+        "client_tag_max_seconds": 0.12486263399478048,
+        "end_to_end_round_seconds": 5.988608965009917,
+        "fallback_opening_max_seconds": 0.0034945299848914146,
+        "member_offset_sum_max_seconds": 0.0009179830085486174,
+        "offsets_candidate_beacon_seconds": 0.07549083005869761,
+        "roster_and_commitments_seconds": 0.0040732899797149,
+        "round_latency_seconds": 5.823094384046271,
+        "threshold_decryption_seconds": 1.610825730022043,
+        "total_seconds": 26.83125922700856,
+        "uploads_seconds": 0.31589063099818304,
+        "verification_and_accept_seconds": 3.816813902987633
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 26.836733376956545
+    },
+    {
+      "certified_stages": 12,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.3347638529958203,
+          "encryption_seconds": 0.03646087000379339,
+          "setup_seconds": 3.3726986550027505,
+          "share_sealing_seconds": 0.0011608970235101879,
+          "tag_seconds": 0.09716000902699307,
+          "upload_record_seconds": 0.0020949409808963537
+        },
+        "c1": {
+          "commitment_seconds": 3.3527908039977774,
+          "encryption_seconds": 0.03603434801334515,
+          "setup_seconds": 3.39034320297651,
+          "share_sealing_seconds": 0.0012030409998260438,
+          "tag_seconds": 0.19085992797045037,
+          "upload_record_seconds": 0.0019934370066039264
+        },
+        "c2": {
+          "commitment_seconds": 3.34827153099468,
+          "encryption_seconds": 0.03611670300597325,
+          "setup_seconds": 3.3858444400248118,
+          "share_sealing_seconds": 0.001143153989687562,
+          "tag_seconds": 0.08638330898247659,
+          "upload_record_seconds": 0.001959735993295908
+        },
+        "c3": {
+          "commitment_seconds": 3.34334913600469,
+          "encryption_seconds": 0.03612412803340703,
+          "setup_seconds": 3.3809536529588513,
+          "share_sealing_seconds": 0.0011655979906208813,
+          "tag_seconds": 0.08670692599844187,
+          "upload_record_seconds": 0.0019505560048855841
+        },
+        "c4": {
+          "commitment_seconds": 3.361506050976459,
+          "encryption_seconds": 0.03597156400792301,
+          "setup_seconds": 3.3989304559654556,
+          "share_sealing_seconds": 0.0011421850067563355,
+          "tag_seconds": 0.08645021100528538,
+          "upload_record_seconds": 0.0019622149993665516
+        },
+        "c5": {
+          "commitment_seconds": 3.347103160980623,
+          "encryption_seconds": 0.03624019701965153,
+          "setup_seconds": 3.3848474440164864,
+          "share_sealing_seconds": 0.0011918300297111273,
+          "tag_seconds": 0.09059517597779632,
+          "upload_record_seconds": 0.00195482699200511
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 1,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ],
+        [
+          "c0",
+          "c2"
+        ]
+      ],
+      "head": "6e9e4b1e1ee17345722a7e412862be5f5a25a2b40a4d0ccc7c65a16df4c87a19",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-set-refixed-1",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [
+        "c1"
+      ],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0009226910187862813
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0005897479713894427
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005929660401307046
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005957899847999215
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005630130181089044
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005901450058445334
+        }
+      },
+      "partial_decryptions_released": 3,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0"
+          ],
+          "seconds": 1.2928963009617291,
+          "unavailable": [
+            "c1"
+          ]
+        },
+        {
+          "decryption_set": [
+            "c0",
+            "c2"
+          ],
+          "released_by": [
+            "c0",
+            "c2"
+          ],
+          "seconds": 1.3361653220490552,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 404,
+      "run": 3,
+      "scenario": "d-decryption-set-member-drops-refix",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.03646087000379339,
+        "client_tag_max_seconds": 0.19085992797045037,
+        "end_to_end_round_seconds": 3.484340415976476,
+        "fallback_opening_max_seconds": 0.0,
+        "holder_kill_seconds": 0.015305304026696831,
+        "member_offset_sum_max_seconds": 0.0009226910187862813,
+        "offsets_candidate_beacon_seconds": 0.07480972196208313,
+        "roster_and_commitments_seconds": 0.004088094981852919,
+        "round_latency_seconds": 3.256096926983446,
+        "threshold_decryption_seconds": 2.8486597919254564,
+        "total_seconds": 24.44146797497524,
+        "uploads_seconds": 0.31551187904551625,
+        "verification_and_accept_seconds": 0.013027439068537205
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 24.44685018999735
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.332467883010395,
+          "encryption_seconds": 0.03609592700377107,
+          "setup_seconds": 3.3700391269521788,
+          "share_sealing_seconds": 0.0011606659973040223,
+          "tag_seconds": 0.10934123100014403,
+          "upload_record_seconds": 0.002067839028313756
+        },
+        "c1": {
+          "commitment_seconds": 3.366639534011483,
+          "encryption_seconds": 0.0359843079932034,
+          "setup_seconds": 3.4041468939976767,
+          "share_sealing_seconds": 0.0012063870090059936,
+          "tag_seconds": 0.14568645099643618,
+          "upload_record_seconds": 0.0020282689947634935
+        },
+        "c2": {
+          "commitment_seconds": 3.3493714299984276,
+          "encryption_seconds": 0.03609683399554342,
+          "setup_seconds": 3.386974224995356,
+          "share_sealing_seconds": 0.0011900710524059832,
+          "tag_seconds": 0.08692186197731644,
+          "upload_record_seconds": 0.0019879169994965196
+        },
+        "c3": {
+          "commitment_seconds": 3.3461737830075435,
+          "encryption_seconds": 0.035843396035488695,
+          "setup_seconds": 3.383508911996614,
+          "share_sealing_seconds": 0.0011774029699154198,
+          "tag_seconds": 0.08622818702133372,
+          "upload_record_seconds": 0.001983213995117694
+        },
+        "c4": {
+          "commitment_seconds": 3.340837846044451,
+          "encryption_seconds": 0.036112045985646546,
+          "setup_seconds": 3.378448835981544,
+          "share_sealing_seconds": 0.001172330987174064,
+          "tag_seconds": 0.08675114100333303,
+          "upload_record_seconds": 0.001997191982809454
+        },
+        "c5": {
+          "commitment_seconds": 3.359886803023983,
+          "encryption_seconds": 0.035928288009017706,
+          "setup_seconds": 3.3972979999962263,
+          "share_sealing_seconds": 0.001165865978691727,
+          "tag_seconds": 0.08707536500878632,
+          "upload_record_seconds": 0.0019779850263148546
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "e009b8d0c373d3f6578140c8a84d4a60e1364c69f1f909028d9c9d4ed353901c",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0008885409915819764
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0005969949997961521
+        },
+        "c2": {
+          "offset_sum_seconds": 0.000606696994509548
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005624209879897535
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005981560098007321
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005737859755754471
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.339589982002508,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 501,
+      "run": 4,
+      "scenario": "a-no-dropout-fast-path",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.036112045985646546,
+        "client_tag_max_seconds": 0.14568645099643618,
+        "end_to_end_round_seconds": 2.133190061955247,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.0008885409915819764,
+        "offsets_candidate_beacon_seconds": 0.07524072704836726,
+        "roster_and_commitments_seconds": 0.004076198965776712,
+        "round_latency_seconds": 1.9505030239815824,
+        "threshold_decryption_seconds": 1.5431104529998265,
+        "total_seconds": 23.088903673982713,
+        "uploads_seconds": 0.3151909669977613,
+        "verification_and_accept_seconds": 0.0128846779698506
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 23.094257454038598
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.4453400079510175,
+          "encryption_seconds": 0.036086106032598764,
+          "setup_seconds": 3.482934175990522,
+          "share_sealing_seconds": 0.0011935160146094859,
+          "tag_seconds": 0.10153980599716306,
+          "upload_record_seconds": 0.0020795019809156656
+        },
+        "c1": {
+          "commitment_seconds": 3.376665833988227,
+          "encryption_seconds": 0.036161166965030134,
+          "setup_seconds": 3.414342006028164,
+          "share_sealing_seconds": 0.0011870090384036303,
+          "tag_seconds": 0.08632558799581602,
+          "upload_record_seconds": 0.0020066520082764328
+        },
+        "c2": {
+          "commitment_seconds": 3.3530974069726653,
+          "encryption_seconds": 0.03616399003658444,
+          "setup_seconds": 3.390775948006194,
+          "share_sealing_seconds": 0.001185145985800773,
+          "tag_seconds": 0.09673910797573626,
+          "upload_record_seconds": 0.0019783979514613748
+        },
+        "c3": {
+          "commitment_seconds": 3.3375593399978243,
+          "encryption_seconds": 0.03594678302761167,
+          "setup_seconds": 3.3749549569911323,
+          "share_sealing_seconds": 0.0011274089920334518,
+          "tag_seconds": 0.08724545600125566,
+          "upload_record_seconds": 0.001991753000766039
+        },
+        "c4": {
+          "commitment_seconds": 3.3573893519933335,
+          "encryption_seconds": 0.03605574899120256,
+          "setup_seconds": 3.3950136470375583,
+          "share_sealing_seconds": 0.001196542987599969
+        },
+        "c5": {
+          "commitment_seconds": 3.364575857995078,
+          "encryption_seconds": 0.035917430999688804,
+          "setup_seconds": 3.4020132360165007,
+          "share_sealing_seconds": 0.0012090299860574305
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "a9f0d99dfb62aa10147b7e45f686b73316157201f4baa9da9fc34eec9d15371f",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.0007397090084850788
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0004098570207133889
+        },
+        "c2": {
+          "offset_sum_seconds": 0.00043241900857537985
+        },
+        "c3": {
+          "offset_sum_seconds": 0.00040208001155406237
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 0.9466362780076452,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 502,
+      "run": 4,
+      "scenario": "b-upload-dropout-proper-subset",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.03616399003658444,
+        "client_tag_max_seconds": 0.10153980599716306,
+        "end_to_end_round_seconds": 1.584344083094038,
+        "fallback_opening_max_seconds": 0.0,
+        "member_offset_sum_max_seconds": 0.0007397090084850788,
+        "offsets_candidate_beacon_seconds": 0.07441140193259344,
+        "roster_and_commitments_seconds": 0.004041413019876927,
+        "round_latency_seconds": 1.4459005780518055,
+        "threshold_decryption_seconds": 1.1420347219682299,
+        "total_seconds": 22.487879128020722,
+        "uploads_seconds": 0.2128630320657976,
+        "verification_and_accept_seconds": 0.012550009065307677
+      },
+      "upload_dropouts": [
+        "c4",
+        "c5"
+      ],
+      "wall_seconds": 22.493319926958065
+    },
+    {
+      "certified_stages": 11,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.378913360007573,
+          "encryption_seconds": 0.03617365495301783,
+          "setup_seconds": 3.41662254196126,
+          "share_sealing_seconds": 0.0012033010134473443,
+          "tag_seconds": 0.10885846900055185,
+          "upload_record_seconds": 0.0021235659951344132
+        },
+        "c1": {
+          "commitment_seconds": 3.373259649029933,
+          "encryption_seconds": 0.03596603503683582,
+          "setup_seconds": 3.4107271670363843,
+          "share_sealing_seconds": 0.0011812219745479524,
+          "tag_seconds": 0.08621195098385215,
+          "upload_record_seconds": 0.0020081630209460855
+        },
+        "c2": {
+          "commitment_seconds": 3.357504454033915,
+          "encryption_seconds": 0.036100130004342645,
+          "setup_seconds": 3.395144267997239,
+          "share_sealing_seconds": 0.0012288109865039587,
+          "tag_seconds": 0.1805737719987519,
+          "upload_record_seconds": 0.001985114999115467
+        },
+        "c3": {
+          "commitment_seconds": 3.3378106300369836,
+          "encryption_seconds": 0.03588464297354221,
+          "setup_seconds": 3.3752198059810326,
+          "share_sealing_seconds": 0.0012058279826305807,
+          "upload_record_seconds": 0.0019897650345228612
+        },
+        "c4": {
+          "commitment_seconds": 3.3319861789932474,
+          "encryption_seconds": 0.03603575797751546,
+          "setup_seconds": 3.369545935012866,
+          "share_sealing_seconds": 0.0012119350139982998,
+          "tag_seconds": 0.09015523904236034,
+          "upload_record_seconds": 0.001992208999581635
+        },
+        "c5": {
+          "commitment_seconds": 3.340283699973952,
+          "encryption_seconds": 0.03596696304157376,
+          "setup_seconds": 3.377703514008317,
+          "share_sealing_seconds": 0.001137665007263422,
+          "tag_seconds": 0.08622671500779688,
+          "upload_record_seconds": 0.001974301994778216
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 0,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "head": "f7bc3a81ccb63fbaf61cd719fcf52182b03360ed962339a1189db9eb5aa4a81f",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "fallback-openings-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [],
+      "member_timings": {
+        "c0": {
+          "fallback_opening_seconds": 0.004018867039121687,
+          "offset_sum_seconds": 0.0009220380452461541
+        },
+        "c1": {
+          "fallback_opening_seconds": 0.004449295985978097,
+          "offset_sum_seconds": 0.0006163780344650149
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005714129656553268
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005907799932174385
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005862899706698954
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005706920055672526
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fallback",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0",
+            "c1"
+          ],
+          "seconds": 1.3090012149768881,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 503,
+      "run": 4,
+      "scenario": "c-tag-dropout-fallback",
+      "stage": "accepted",
+      "tag_dropouts": [
+        "c3"
+      ],
+      "timings": {
+        "client_encryption_max_seconds": 0.03617365495301783,
+        "client_tag_max_seconds": 0.1805737719987519,
+        "end_to_end_round_seconds": 5.956565773871262,
+        "fallback_opening_max_seconds": 0.004449295985978097,
+        "member_offset_sum_max_seconds": 0.0009220380452461541,
+        "offsets_candidate_beacon_seconds": 0.07470470893895254,
+        "roster_and_commitments_seconds": 0.004063025000505149,
+        "round_latency_seconds": 5.734447012888268,
+        "threshold_decryption_seconds": 1.5122162050101906,
+        "total_seconds": 26.855750840972178,
+        "uploads_seconds": 0.31563854595879093,
+        "verification_and_accept_seconds": 3.8278245279798284
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 26.8613517289632
+    },
+    {
+      "certified_stages": 12,
+      "client_timings": {
+        "c0": {
+          "commitment_seconds": 3.37178311299067,
+          "encryption_seconds": 0.036245669005438685,
+          "setup_seconds": 3.4095791110303253,
+          "share_sealing_seconds": 0.0012287799618206918,
+          "tag_seconds": 0.09810355998342857,
+          "upload_record_seconds": 0.0021082449820823967
+        },
+        "c1": {
+          "commitment_seconds": 3.3459448140347376,
+          "encryption_seconds": 0.03603586700046435,
+          "setup_seconds": 3.3835179699817672,
+          "share_sealing_seconds": 0.0012265719706192613,
+          "tag_seconds": 0.08620293700369075,
+          "upload_record_seconds": 0.0019994209869764745
+        },
+        "c2": {
+          "commitment_seconds": 3.351046144030988,
+          "encryption_seconds": 0.03614011296303943,
+          "setup_seconds": 3.388732917024754,
+          "share_sealing_seconds": 0.0012349809985607862,
+          "tag_seconds": 0.09550285199657083,
+          "upload_record_seconds": 0.001966550014913082
+        },
+        "c3": {
+          "commitment_seconds": 3.338670107012149,
+          "encryption_seconds": 0.03601038095075637,
+          "setup_seconds": 3.376183456974104,
+          "share_sealing_seconds": 0.001186911016702652,
+          "tag_seconds": 0.08524063503136858,
+          "upload_record_seconds": 0.0019683779682964087
+        },
+        "c4": {
+          "commitment_seconds": 3.348043770005461,
+          "encryption_seconds": 0.03618863201700151,
+          "setup_seconds": 3.3857545250211842,
+          "share_sealing_seconds": 0.001204180996865034,
+          "tag_seconds": 0.09007543098414317,
+          "upload_record_seconds": 0.0019738759729079902
+        },
+        "c5": {
+          "commitment_seconds": 3.3494951109751128,
+          "encryption_seconds": 0.03613158903317526,
+          "setup_seconds": 3.387148089008406,
+          "share_sealing_seconds": 0.0012034829705953598,
+          "tag_seconds": 0.10635112400632352,
+          "upload_record_seconds": 0.001959401008207351
+        }
+      },
+      "committed": 6,
+      "contributors": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "decryption_set_refixes": 1,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ],
+        [
+          "c0",
+          "c2"
+        ]
+      ],
+      "head": "bdba91db6c9ae68b374335d284c6f93cc79db253aeb80a757f92904f343b7cec",
+      "history": [
+        "epoch-setup",
+        "readiness-open",
+        "roster-fixed",
+        "commitments-fixed",
+        "uploads-fixed",
+        "decryption-set-refixed-1",
+        "decryption-authorized",
+        "aggregate-offsets-fixed",
+        "candidate-fixed",
+        "beacon-fixed",
+        "tags-fixed",
+        "accepted"
+      ],
+      "holder_dropouts": [
+        "c1"
+      ],
+      "member_timings": {
+        "c0": {
+          "offset_sum_seconds": 0.000933466013520956
+        },
+        "c1": {
+          "offset_sum_seconds": 0.0005798549973405898
+        },
+        "c2": {
+          "offset_sum_seconds": 0.0005963710136711597
+        },
+        "c3": {
+          "offset_sum_seconds": 0.0005726800300180912
+        },
+        "c4": {
+          "offset_sum_seconds": 0.0005858130170963705
+        },
+        "c5": {
+          "offset_sum_seconds": 0.0005861890385858715
+        }
+      },
+      "partial_decryptions_released": 3,
+      "path": "fast",
+      "recovered_sum_matches_plaintext": true,
+      "release_attempts": [
+        {
+          "decryption_set": [
+            "c0",
+            "c1"
+          ],
+          "released_by": [
+            "c0"
+          ],
+          "seconds": 1.3481238210224546,
+          "unavailable": [
+            "c1"
+          ]
+        },
+        {
+          "decryption_set": [
+            "c0",
+            "c2"
+          ],
+          "released_by": [
+            "c0",
+            "c2"
+          ],
+          "seconds": 1.410808238957543,
+          "unavailable": []
+        }
+      ],
+      "roster": 6,
+      "round_id": 504,
+      "run": 4,
+      "scenario": "d-decryption-set-member-drops-refix",
+      "stage": "accepted",
+      "tag_dropouts": [],
+      "timings": {
+        "client_encryption_max_seconds": 0.036245669005438685,
+        "client_tag_max_seconds": 0.10635112400632352,
+        "end_to_end_round_seconds": 3.5293675680295564,
+        "fallback_opening_max_seconds": 0.0,
+        "holder_kill_seconds": 0.01531238597817719,
+        "member_offset_sum_max_seconds": 0.000933466013520956,
+        "offsets_candidate_beacon_seconds": 0.07458186487201601,
+        "roster_and_commitments_seconds": 0.0041029370040632784,
+        "round_latency_seconds": 3.3858373090042733,
+        "threshold_decryption_seconds": 2.9789855840499513,
+        "total_seconds": 24.50957938702777,
+        "uploads_seconds": 0.3154447660781443,
+        "verification_and_accept_seconds": 0.012722157000098377
+      },
+      "upload_dropouts": [],
+      "wall_seconds": 24.515051981958095
+    }
+  ],
+  "scenarios": {
+    "a-no-dropout-fast-path": {
+      "client_seconds": {
+        "commitment_seconds": {
+          "count": 30,
+          "max": 3.386551448958926,
+          "median": 3.340831641020486,
+          "min": 3.320437306945678
+        },
+        "encryption_seconds": {
+          "count": 30,
+          "max": 0.04243503604084253,
+          "median": 0.03605883999262005,
+          "min": 0.03567449504043907
+        },
+        "setup_seconds": {
+          "count": 30,
+          "max": 3.423975580953993,
+          "median": 3.378477379970718,
+          "min": 3.357890469022095
+        },
+        "share_sealing_seconds": {
+          "count": 30,
+          "max": 0.0012184919905848801,
+          "median": 0.0011445065028965473,
+          "min": 0.0010117310448549688
+        },
+        "tag_seconds": {
+          "count": 30,
+          "max": 0.15736020397162065,
+          "median": 0.09118965847301297,
+          "min": 0.08608657296281308
+        },
+        "upload_record_seconds": {
+          "count": 30,
+          "max": 0.002071730967145413,
+          "median": 0.0019772190134972334,
+          "min": 0.0019357209675945342
+        }
+      },
+      "contributors": 6,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 2.429052658029832,
+        "median": 2.2822051231050864,
+        "min": 2.133190061955247
+      },
+      "member_seconds": {
+        "offset_sum_seconds": {
+          "count": 30,
+          "max": 0.000979644013568759,
+          "median": 0.0005999005225021392,
+          "min": 0.0005624209879897535
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": 0.07935055420966819,
+        "roster_and_commitments_seconds": 0.004070103983394802,
+        "round_latency_seconds": 2.130195494100917,
+        "threshold_decryption_seconds": 1.7136830189847387,
+        "uploads_seconds": 0.3160065860138275,
+        "verification_and_accept_seconds": 0.0128846779698506
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 2.2283113850280643,
+        "median": 2.130195494100917,
+        "min": 1.9505030239815824
+      },
+      "runs": 5,
+      "wall_seconds_max": 23.298740365018602,
+      "wall_seconds_median": 23.272109971032478,
+      "wall_seconds_min": 23.094257454038598
+    },
+    "b-upload-dropout-proper-subset": {
+      "client_seconds": {
+        "commitment_seconds": {
+          "count": 30,
+          "max": 3.5747354250052013,
+          "median": 3.3504409809829667,
+          "min": 3.3206238049897365
+        },
+        "encryption_seconds": {
+          "count": 30,
+          "max": 0.03868650004733354,
+          "median": 0.036088471504626796,
+          "min": 0.03563960798783228
+        },
+        "setup_seconds": {
+          "count": 30,
+          "max": 3.6148824869887903,
+          "median": 3.3881739235075656,
+          "min": 3.3580308679956943
+        },
+        "share_sealing_seconds": {
+          "count": 30,
+          "max": 0.0012093189870938659,
+          "median": 0.001152271026512608,
+          "min": 0.0010933390003629029
+        },
+        "tag_seconds": {
+          "count": 20,
+          "max": 0.5016549549764022,
+          "median": 0.09678212201106362,
+          "min": 0.08632558799581602
+        },
+        "upload_record_seconds": {
+          "count": 20,
+          "max": 0.0021029229974374175,
+          "median": 0.0019905395165551454,
+          "min": 0.0019532740116119385
+        }
+      },
+      "contributors": 4,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 2.3664247199194506,
+        "median": 1.65438091091346,
+        "min": 1.584344083094038
+      },
+      "member_seconds": {
+        "offset_sum_seconds": {
+          "count": 20,
+          "max": 0.0007397090084850788,
+          "median": 0.0004204664728604257,
+          "min": 0.00040208001155406237
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fast",
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": 0.07576351414900273,
+        "roster_and_commitments_seconds": 0.004048091999720782,
+        "round_latency_seconds": 1.510462831996847,
+        "threshold_decryption_seconds": 1.2043245230452158,
+        "uploads_seconds": 0.21256206993712112,
+        "verification_and_accept_seconds": 0.012550009065307677
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 1.8281243999372236,
+        "median": 1.510462831996847,
+        "min": 1.4459005780518055
+      },
+      "runs": 5,
+      "wall_seconds_max": 23.616339641041122,
+      "wall_seconds_median": 22.50412930099992,
+      "wall_seconds_min": 22.38760255201487
+    },
+    "c-tag-dropout-fallback": {
+      "client_seconds": {
+        "commitment_seconds": {
+          "count": 30,
+          "max": 3.3821699200198054,
+          "median": 3.3427062415285036,
+          "min": 3.3159013079712167
+        },
+        "encryption_seconds": {
+          "count": 30,
+          "max": 0.036425803031306714,
+          "median": 0.036026071989908814,
+          "min": 0.03563167597167194
+        },
+        "setup_seconds": {
+          "count": 30,
+          "max": 3.4195074230083264,
+          "median": 3.380208558519371,
+          "min": 3.3534200260182843
+        },
+        "share_sealing_seconds": {
+          "count": 30,
+          "max": 0.0012288109865039587,
+          "median": 0.0011445699783507735,
+          "min": 0.0010530679719522595
+        },
+        "tag_seconds": {
+          "count": 25,
+          "max": 0.1996026830165647,
+          "median": 0.09098649898078293,
+          "min": 0.08621195098385215
+        },
+        "upload_record_seconds": {
+          "count": 30,
+          "max": 0.0021235659951344132,
+          "median": 0.0019834039849229157,
+          "min": 0.0019155449699610472
+        }
+      },
+      "contributors": 6,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ]
+      ],
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 6.119241687061731,
+        "median": 6.011976077978034,
+        "min": 5.956565773871262
+      },
+      "member_seconds": {
+        "fallback_opening_seconds": {
+          "count": 10,
+          "max": 0.04300174699164927,
+          "median": 0.004013448022305965,
+          "min": 0.0030414839857257903
+        },
+        "offset_sum_seconds": {
+          "count": 30,
+          "max": 0.0009220380452461541,
+          "median": 0.0005871930043213069,
+          "min": 0.0005591700319200754
+        }
+      },
+      "partial_decryptions_released": 2,
+      "path": "fallback",
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": 0.07655810605501756,
+        "roster_and_commitments_seconds": 0.0040732899797149,
+        "round_latency_seconds": 5.823094384046271,
+        "threshold_decryption_seconds": 1.610825730022043,
+        "uploads_seconds": 0.3155321049853228,
+        "verification_and_accept_seconds": 3.822927626024466
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 5.875636328011751,
+        "median": 5.823094384046271,
+        "min": 5.734447012888268
+      },
+      "runs": 5,
+      "wall_seconds_max": 26.959374695958104,
+      "wall_seconds_median": 26.868013771949336,
+      "wall_seconds_min": 26.836733376956545
+    },
+    "d-decryption-set-member-drops-refix": {
+      "client_seconds": {
+        "commitment_seconds": {
+          "count": 30,
+          "max": 3.4664536570198834,
+          "median": 3.3481576505000703,
+          "min": 3.3163125260034576
+        },
+        "encryption_seconds": {
+          "count": 30,
+          "max": 0.03646087000379339,
+          "median": 0.03611258551245555,
+          "min": 0.03592543996637687
+        },
+        "setup_seconds": {
+          "count": 30,
+          "max": 3.503872688044794,
+          "median": 3.385799482522998,
+          "min": 3.353891249978915
+        },
+        "share_sealing_seconds": {
+          "count": 30,
+          "max": 0.0012349809985607862,
+          "median": 0.001160061510745436,
+          "min": 0.001075375999789685
+        },
+        "tag_seconds": {
+          "count": 30,
+          "max": 0.19085992797045037,
+          "median": 0.08828744600759819,
+          "min": 0.08524063503136858
+        },
+        "upload_record_seconds": {
+          "count": 30,
+          "max": 0.0021082449820823967,
+          "median": 0.0019690394692588598,
+          "min": 0.0019453439745120704
+        }
+      },
+      "contributors": 6,
+      "decryption_sets": [
+        [
+          "c0",
+          "c1"
+        ],
+        [
+          "c0",
+          "c2"
+        ]
+      ],
+      "end_to_end_round_seconds": {
+        "count": 5,
+        "max": 3.6145494860829785,
+        "median": 3.4901762299705297,
+        "min": 3.464764770003967
+      },
+      "member_seconds": {
+        "offset_sum_seconds": {
+          "count": 30,
+          "max": 0.000933466013520956,
+          "median": 0.0005895899957977235,
+          "min": 0.0005612200475297868
+        }
+      },
+      "partial_decryptions_released": 3,
+      "path": "fast",
+      "phase_seconds_median": {
+        "offsets_candidate_beacon_seconds": 0.07618924300186336,
+        "roster_and_commitments_seconds": 0.0040890430100262165,
+        "round_latency_seconds": 3.3551434739492834,
+        "threshold_decryption_seconds": 2.943559356033802,
+        "uploads_seconds": 0.3154447660781443,
+        "verification_and_accept_seconds": 0.012982341053429991
+      },
+      "round_latency_seconds": {
+        "count": 5,
+        "max": 3.455867506971117,
+        "median": 3.3551434739492834,
+        "min": 3.256096926983446
+      },
+      "runs": 5,
+      "wall_seconds_max": 24.576448680018075,
+      "wall_seconds_median": 24.49935340200318,
+      "wall_seconds_min": 24.44685018999735
+    }
+  },
+  "setup_seconds": {
+    "keygen_seconds": 0.24243430397473276,
+    "reshare_seconds": 0.28609983599744737
+  },
+  "source": {
+    "commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+    "dirty": false
+  },
+  "status": "PASS",
+  "timing_scope": "round_latency_seconds: sum of the round phases (ROUND_PHASES in g1_round), without any participant's own work; client setup, upload record and tag times are per client (client_seconds, over all runs and clients), and roster members' offset sums and fallback openings are per member (member_seconds); none of them is added into the round latency. end_to_end_round_seconds: the per-round latency used in the paper, round_latency_seconds + the slowest contributor's encryption + the slowest client tag + the slowest member offset sum + (fallback path) the slowest fallback opening; maxima, never sums; the fallback check itself is in verification_and_accept. Client commitments and share sealing are not in it: they are pure Python here and would dominate at real dimensions; the paper's commitment cost is the arkworks client_commit benchmark, and share sealing is reported per client (client_seconds.share_sealing_seconds). Waiting to detect a dropout is not measured: see configuration.dropout_detection. overhead_vs_a: per run, the scenario's value minus scenario (a)'s value in the same run. wall_seconds is the unadjusted coordinator wall time, with the six clients run one after another."
+}

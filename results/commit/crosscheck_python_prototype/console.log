@@ -1,0 +1,40 @@
+
+===== attempt 1 started 2026-12-12T23:13:52.051760+00:00 =====
+["/home/chenmengjia/.venv-real/bin/python", "benchmarks/msm_bls12_381/check_client_commit.py", "--binary", "/home/chenmengjia/samp-g1-dropout/benchmarks/msm_bls12_381/target/release/client_commit", "--output", "/home/chenmengjia/samp-paper-rerun-20261212/commit/crosscheck_python_prototype/result.json"]
+{
+  "all_match": true,
+  "checks": [
+    {
+      "d": 1,
+      "seed": 20261212,
+      "x_in_input_range": true,
+      "x_has_negative_values": false,
+      "generators_match": true,
+      "commitment_matches": true
+    },
+    {
+      "d": 2,
+      "seed": 20261213,
+      "x_in_input_range": true,
+      "x_has_negative_values": false,
+      "generators_match": true,
+      "commitment_matches": true
+    },
+    {
+      "d": 17,
+      "seed": 20261228,
+      "x_in_input_range": true,
+      "x_has_negative_values": true,
+      "generators_match": true,
+      "commitment_matches": true
+    },
+    {
+      "d": 300,
+      "seed": 20261511,
+      "x_in_input_range": true,
+      "x_has_negative_values": true,
+      "generators_match": true,
+      "commitment_matches": true
+    }
+  ]
+}

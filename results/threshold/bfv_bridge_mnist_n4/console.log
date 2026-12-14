@@ -1,0 +1,57 @@
+
+===== attempt 1 started 2026-12-13T04:18:29.317052+00:00 =====
+["/home/chenmengjia/.venv-real/bin/python", "main.py", "--dataset", "MNIST", "--n_clients", "4", "--epochs", "1", "--batch-size", "64", "--seed", "42", "--enc", "True", "--algorithm", "bfv", "--use_threshold", "True", "--threshold", "3", "--real_threshold_services", "True", "--quan_bits", "16", "--quan_alpha", "5", "--isBatch", "True", "--cipher_count", "True", "--cuda", "False", "--dataset_dir", "/home/chenmengjia/samp-datasets", "--data_dir", "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/crypto", "--log_dir", "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/logs", "--real_threshold_run_dir", "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime", "--real_threshold_base_port", "44500"]
+2026-12-13 04:18:53 | Real threshold mode: three OpenFHE key-holder processes and four witness processes on one physical host.
+2026-12-13 04:18:53 | Crypto setup/key generation time: 1.270261s
+2026-12-13 04:18:53 | Basic information: device cpu, learning rate 0.001, num clients 4, epochs 1,noniid_method dirichlet,            isEnc True,HE_algo bfv,isBatch True,sparsification full, client selection False,topk 0.2, enc_batch_size 4096
+Generate new files!
+2026-12-13 04:18:54 | training weights: [np.float64(0.25), np.float64(0.25), np.float64(0.25), np.float64(0.25)]
+2026-12-13 04:18:54 | testing weights:[np.float64(0.25), np.float64(0.25), np.float64(0.25), np.float64(0.25)]
+2026-12-13 04:18:54 | client0, train samples 15000,test samples 2500
+2026-12-13 04:18:54 | client1, train samples 15000,test samples 2500
+2026-12-13 04:18:54 | client2, train samples 15000,test samples 2500
+2026-12-13 04:18:54 | client3, train samples 15000,test samples 2500
+2026-12-13 04:18:54 | data split finished!
+2026-12-13 04:18:54 | Batch num:11
+--------------------------
+=======
+=======
+=======
+=======
+2026-12-13 04:19:08 | id:2,train time:1.5345149040222168
+id:2,train time:1.5345149040222168 Namespace(dataset='MNIST', batch_size=64, epochs=1, lr=0.001, weighted=False, n_clients=4, momentum=0.9, n_shards=5, alpha=1, sgm=0.3, split='iid', noniid_method='dirichlet', enc=True, isSelection=False, isSpars='full', topk=0.2, isBatch=True, cipher_count=True, algorithm='bfv', quan_bits=16, quan_alpha=5.0, quant_diagnostics=False, threshold=3, use_threshold=True, real_threshold_services=True, real_threshold_base_port=44500, real_threshold_run_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime', enc_batch_size=4096, sim_len=200, cuda=False, mps=False, log_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/logs', data_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/crypto', seed=42, randk_seed=12, dataset_dir='/home/chenmengjia/samp-datasets', checkpoint_dir='', resume=None, sequential_clients=False, sequential_client_threads=4, log_file_path='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/logs/MNIST_T-BFV_20261213_041852.log', crypto_setup_seconds=1.2702612850116566, start_epoch=0, quant_weight_scale=0.25)
+2026-12-13 04:19:09 | id:2, real OpenFHE BFV encryption time:0.060235422977712005
+2026-12-13 04:19:13 | id:2, real BFV service receive/decode time:0.002330401970539242
+2026-12-13 04:19:13 | client 2 finished!
+2026-12-13 04:19:11 | id:3,train time:1.4352772235870361
+id:3,train time:1.4352772235870361 Namespace(dataset='MNIST', batch_size=64, epochs=1, lr=0.001, weighted=False, n_clients=4, momentum=0.9, n_shards=5, alpha=1, sgm=0.3, split='iid', noniid_method='dirichlet', enc=True, isSelection=False, isSpars='full', topk=0.2, isBatch=True, cipher_count=True, algorithm='bfv', quan_bits=16, quan_alpha=5.0, quant_diagnostics=False, threshold=3, use_threshold=True, real_threshold_services=True, real_threshold_base_port=44500, real_threshold_run_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime', enc_batch_size=4096, sim_len=200, cuda=False, mps=False, log_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/logs', data_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/crypto', seed=42, randk_seed=12, dataset_dir='/home/chenmengjia/samp-datasets', checkpoint_dir='', resume=None, sequential_clients=False, sequential_client_threads=4, log_file_path='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/logs/MNIST_T-BFV_20261213_041852.log', crypto_setup_seconds=1.2702612850116566, start_epoch=0, quant_weight_scale=0.25)
+2026-12-13 04:19:11 | id:3, real OpenFHE BFV encryption time:0.06040841696085408
+2026-12-13 04:19:13 | id:3, real BFV service receive/decode time:0.002384816005360335
+2026-12-13 04:19:13 | client 3 finished!
+2026-12-13 04:19:04 | id:0,train time:3.0591235160827637
+id:0,train time:3.0591235160827637 Namespace(dataset='MNIST', batch_size=64, epochs=1, lr=0.001, weighted=False, n_clients=4, momentum=0.9, n_shards=5, alpha=1, sgm=0.3, split='iid', noniid_method='dirichlet', enc=True, isSelection=False, isSpars='full', topk=0.2, isBatch=True, cipher_count=True, algorithm='bfv', quan_bits=16, quan_alpha=5.0, quant_diagnostics=False, threshold=3, use_threshold=True, real_threshold_services=True, real_threshold_base_port=44500, real_threshold_run_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime', enc_batch_size=4096, sim_len=200, cuda=False, mps=False, log_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/logs', data_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/crypto', seed=42, randk_seed=12, dataset_dir='/home/chenmengjia/samp-datasets', checkpoint_dir='', resume=None, sequential_clients=False, sequential_client_threads=4, log_file_path='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/logs/MNIST_T-BFV_20261213_041852.log', crypto_setup_seconds=1.2702612850116566, start_epoch=0, quant_weight_scale=0.25)
+2026-12-13 04:19:05 | id:0, real OpenFHE BFV encryption time:0.06169468001462519
+2026-12-13 04:19:13 | id:0, real BFV service receive/decode time:0.002345882006920874
+2026-12-13 04:19:13 | client 0 finished!
+2026-12-13 04:19:06 | id:1,train time:1.5228443145751953
+id:1,train time:1.5228443145751953 Namespace(dataset='MNIST', batch_size=64, epochs=1, lr=0.001, weighted=False, n_clients=4, momentum=0.9, n_shards=5, alpha=1, sgm=0.3, split='iid', noniid_method='dirichlet', enc=True, isSelection=False, isSpars='full', topk=0.2, isBatch=True, cipher_count=True, algorithm='bfv', quan_bits=16, quan_alpha=5.0, quant_diagnostics=False, threshold=3, use_threshold=True, real_threshold_services=True, real_threshold_base_port=44500, real_threshold_run_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime', enc_batch_size=4096, sim_len=200, cuda=False, mps=False, log_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/logs', data_dir='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/crypto', seed=42, randk_seed=12, dataset_dir='/home/chenmengjia/samp-datasets', checkpoint_dir='', resume=None, sequential_clients=False, sequential_client_threads=4, log_file_path='/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/logs/MNIST_T-BFV_20261213_041852.log', crypto_setup_seconds=1.2702612850116566, start_epoch=0, quant_weight_scale=0.25)
+2026-12-13 04:19:06 | id:1, real OpenFHE BFV encryption time:0.0653686510049738
+2026-12-13 04:19:13 | id:1, real BFV service receive/decode time:0.002575676015112549
+2026-12-13 04:19:13 | client 1 finished!
+server_peocess
+2026-12-13 04:19:13 | [Epoch 0] real BFV threshold path: 1.2723s (client encryption max: 0.0654s, certified aggregation/partial/fusion: 1.2070s)
+2026-12-13 04:19:13 | [Epoch 0] real BFV ciphertext uplink: 9473448 bytes; released parties: 3
+2026-12-13 04:19:13 | [Epoch 0] Aggregation time: 1.2297s
+2026-12-13 04:19:13 | server agg: epoch 0.
+2026-12-13 04:19:13 | ***********Server epoch 0, Clients accuracy:96.47%***********
+
+2026-12-13 04:19:13 | time:14.6s
+2026-12-13 04:19:13 | server end!
+2026-12-13 04:19:13 | Total ciphertext size: 9473448 bytes, size list: [9473448].
+2026-12-13 04:19:13 | Accuracy list: [96.47]%.
+2026-12-13 04:19:13 | Loss list:[0.113]
+2026-12-13 04:19:13 | time list:[14.6]s
+2026-12-13 04:19:13 | Participate list: [1, 1, 1, 1].
+2026-12-13 04:19:13 | tmp_len_clusters:[]
+Final end
+2026-12-13 04:19:14 | Final End

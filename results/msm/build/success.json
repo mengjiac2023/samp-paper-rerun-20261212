@@ -1,0 +1,25 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.cargo/bin/cargo",
+    "build",
+    "--release",
+    "--locked"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout/benchmarks/msm_bls12_381",
+  "elapsed_seconds": 22.3658785999869,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-12T23:09:42.238915+00:00",
+  "job": "build",
+  "output_sha256": {
+    "attempt-1.json": "269f699de25d146cc1765cf1ad5c7cf9f4bcba3c8d90ca2718559202379737fa",
+    "console.log": "8851133c441120ee8532d5eed6d556c78d4c5b648038e54773335a271e440f19"
+  },
+  "return_code": 0,
+  "stage": "msm",
+  "started_at_utc": "2026-12-12T23:09:19.871447+00:00",
+  "validation": {
+    "process_exit": "zero"
+  }
+}

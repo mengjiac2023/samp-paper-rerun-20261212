@@ -1,0 +1,41 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-training/bin/python",
+    "paper_scalability.py",
+    "--n",
+    "16",
+    "--runs",
+    "6",
+    "--quan-bits",
+    "16",
+    "--quan-alpha",
+    "20.0",
+    "--seed",
+    "42",
+    "--model",
+    "cifar10",
+    "--workers",
+    "1",
+    "--output",
+    "/home/chenmengjia/samp-paper-rerun-20261212/fig4/cifar10_n16/result.json"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 764.3349941549823,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-13T08:08:01.049085+00:00",
+  "job": "cifar10_n16",
+  "output_sha256": {
+    "attempt-1.json": "5eeda8feaa31997b6f0315760715f206754ad81acf162ec92467504aef3a5fac",
+    "console.log": "840258448c5f2a153065397f68ad47955f66f5063902b2064f9595be74e7cf43",
+    "result.json": "bcb3fc25ced61e28a5da06f1a59b0b171aa737a2a09842b3232ddd2d4163fee3"
+  },
+  "return_code": 0,
+  "stage": "fig4",
+  "started_at_utc": "2026-12-13T07:55:16.712592+00:00",
+  "validation": {
+    "json": "result.json",
+    "top_level_type": "list"
+  }
+}

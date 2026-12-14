@@ -1,0 +1,4 @@
+
+===== attempt 1 started 2026-12-12T23:11:55.674387+00:00 =====
+["/home/chenmengjia/samp-g1-dropout/benchmarks/msm_bls12_381/target/release/samp-msm-bls12-381", "--scalars", "full", "--reps", "20", "--warmup", "5"]
+d=472756 scalars=full threads=8: 0.896 ± 0.008 s (mean ± sample std, n=20)

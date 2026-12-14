@@ -1,0 +1,4 @@
+
+===== attempt 1 started 2026-12-12T23:16:07.309194+00:00 =====
+["/home/chenmengjia/samp-g1-dropout/benchmarks/msm_bls12_381/target/release/client_commit", "--d", "472756", "--bits", "16", "--reps", "20", "--warmup", "5"]
+d=472756 threads=8: commit 0.357 ± 0.010 s (mean ± sample std, n=20); generators 7.8 s (one-time)

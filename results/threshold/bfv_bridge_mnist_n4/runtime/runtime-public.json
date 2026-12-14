@@ -1,0 +1,40 @@
+{
+  "mode": "single-host-multiprocess-openfhe-bfv",
+  "context_file": "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime/public/context.bin",
+  "public_key_file": "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime/public/joined-public-key.bin",
+  "client_registry_file": "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime/client-registry.json",
+  "witness_registry_file": "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime/witness-registry.json",
+  "witness_urls": [
+    "https://127.0.0.1:44500",
+    "https://127.0.0.1:44501",
+    "https://127.0.0.1:44502",
+    "https://127.0.0.1:44503"
+  ],
+  "key_holder_urls": [
+    "https://127.0.0.1:44504",
+    "https://127.0.0.1:44505",
+    "https://127.0.0.1:44506"
+  ],
+  "key_holder_names": [
+    "bfv0",
+    "bfv1",
+    "bfv2"
+  ],
+  "decryption_set": [
+    "bfv0",
+    "bfv1",
+    "bfv2"
+  ],
+  "threshold": 2,
+  "tls": {
+    "ca": "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime/tls/ca.pem",
+    "client_cert": "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime/tls/coordinator.cert.pem",
+    "client_key": "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime/tls/coordinator.key.pem"
+  },
+  "batch_size": 8192,
+  "plaintext_modulus": 1032193,
+  "key_holder_processes": 3,
+  "witness_processes": 4,
+  "max_faulty_witnesses": 1,
+  "run_dir": "/home/chenmengjia/samp-paper-rerun-20261212/threshold/bfv_bridge_mnist_n4/runtime"
+}

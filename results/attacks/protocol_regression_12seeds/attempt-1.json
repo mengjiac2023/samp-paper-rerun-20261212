@@ -1,0 +1,19 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-real/bin/python",
+    "-m",
+    "real_threshold.run_protocol_regression",
+    "--output",
+    "/home/chenmengjia/samp-paper-rerun-20261212/attacks/protocol_regression_12seeds/result.json"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 3.751486840948928,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-13T01:31:19.766474+00:00",
+  "job": "protocol_regression_12seeds",
+  "return_code": 0,
+  "stage": "attacks",
+  "started_at_utc": "2026-12-13T01:31:16.013506+00:00"
+}

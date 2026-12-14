@@ -1,0 +1,969 @@
+2026-12-13 13:47:15 | Crypto setup/key generation time: 0.014457s
+2026-12-13 13:47:15 | Basic information: device cpu, learning rate 0.001, num clients 8, epochs 50,noniid_method dirichlet,            isEnc True,HE_algo paillier,isBatch True,sparsification full, client selection False,topk 0.2, enc_batch_size 4096
+2026-12-13 13:47:16 | training weights: [np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125)]
+2026-12-13 13:47:16 | testing weights:[np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125), np.float64(0.125)]
+2026-12-13 13:47:16 | client0, train samples 7500,test samples 1250
+2026-12-13 13:47:16 | client1, train samples 7500,test samples 1250
+2026-12-13 13:47:16 | client2, train samples 7500,test samples 1250
+2026-12-13 13:47:16 | client3, train samples 7500,test samples 1250
+2026-12-13 13:47:16 | client4, train samples 7500,test samples 1250
+2026-12-13 13:47:16 | client5, train samples 7500,test samples 1250
+2026-12-13 13:47:16 | client6, train samples 7500,test samples 1250
+2026-12-13 13:47:16 | client7, train samples 7500,test samples 1250
+2026-12-13 13:47:16 | data split finished!
+2026-12-13 13:47:16 | Batch num:11
+2026-12-13 13:47:16 | Execution mode: sequential clients (maximum resident clients: 1)
+2026-12-13 13:48:08 | client 0 sequential train time: 0.8211s
+2026-12-13 13:48:08 | client 1 sequential train time: 0.7976s
+2026-12-13 13:48:08 | client 2 sequential train time: 0.8104s
+2026-12-13 13:48:08 | client 3 sequential train time: 0.8323s
+2026-12-13 13:48:08 | client 4 sequential train time: 0.8592s
+2026-12-13 13:48:09 | client 5 sequential train time: 0.8082s
+2026-12-13 13:48:09 | client 6 sequential train time: 0.8445s
+2026-12-13 13:48:09 | client 7 sequential train time: 0.8518s
+2026-12-13 13:48:14 | [Epoch 0] Server homomorphic aggregation time: 0.1327s
+2026-12-13 13:48:14 | [Epoch 0] Server decrypt/combine time: 4.2716s (standard_decrypt)
+2026-12-13 13:48:14 | [Epoch 0] Decode time: 0.0193s; verification time: 0.0000s
+2026-12-13 13:48:14 | [Epoch 0] Paper Agg Time: 5.4482s
+2026-12-13 13:48:14 | [Epoch 0] Sequential resident clients: 1/8
+2026-12-13 13:48:14 | [Epoch 0] Client encryption max: 5.2947s
+2026-12-13 13:48:14 | ***********Server epoch 0, Clients accuracy:86.57000000000001, loss:0.492%***********
+
+2026-12-13 13:48:14 | [Epoch 0] Total sequential round time: 57.7295s
+2026-12-13 13:48:14 | Checkpoint committed for completed epoch 0: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:48:14 | [Epoch 0] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 0, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.014457453042268753, 'local_train_sum_seconds': 6.6250926641514525, 'local_train_max_seconds': 0.8591662660473958, 'client_encode_sum_seconds': 0.16766192589420825, 'client_encode_max_seconds': 0.0211597450543195, 'client_encrypt_sum_seconds': 40.92499054723885, 'client_encrypt_max_seconds': 5.294653038028628, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0024046340258792043, 'client_serialize_max_seconds': 0.0004147059516981244, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 41.09265247313306, 'client_crypto_max_seconds': 5.315492555964738, 'uplink_bytes': 2043690, 'server_homomorphic_aggregate_seconds': 0.13274468132294714, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.271583977038972, 'verification_seconds': '', 'decode_seconds': 0.019337131991051137, 'model_update_seconds': 0.0048082510475069284, 'evaluation_seconds': 0.20195537991821766, 'checkpoint_seconds': 0.18782889691647142, 'paper_agg_time_seconds': 5.448237237287685, 'online_compute_seconds': 45.523531148559414, 'online_protocol_seconds': 45.523531148559414, 'network_seconds': 'not_measured', 'round_wall_seconds': 57.79592711490113, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 86.57000000000001, 'loss': 0.492}
+2026-12-13 13:49:01 | client 0 sequential train time: 0.7858s
+2026-12-13 13:49:01 | client 1 sequential train time: 0.7077s
+2026-12-13 13:49:01 | client 2 sequential train time: 0.7070s
+2026-12-13 13:49:02 | client 3 sequential train time: 0.7219s
+2026-12-13 13:49:02 | client 4 sequential train time: 0.6957s
+2026-12-13 13:49:02 | client 5 sequential train time: 0.6869s
+2026-12-13 13:49:02 | client 6 sequential train time: 0.6877s
+2026-12-13 13:49:02 | client 7 sequential train time: 0.6969s
+2026-12-13 13:49:07 | [Epoch 1] Server homomorphic aggregation time: 0.1353s
+2026-12-13 13:49:07 | [Epoch 1] Server decrypt/combine time: 4.1841s (standard_decrypt)
+2026-12-13 13:49:07 | [Epoch 1] Decode time: 0.0188s; verification time: 0.0000s
+2026-12-13 13:49:07 | [Epoch 1] Paper Agg Time: 4.9036s
+2026-12-13 13:49:07 | [Epoch 1] Sequential resident clients: 1/8
+2026-12-13 13:49:07 | [Epoch 1] Client encryption max: 4.7475s
+2026-12-13 13:49:07 | ***********Server epoch 1, Clients accuracy:93.58999999999999, loss:0.228%***********
+
+2026-12-13 13:49:07 | [Epoch 1] Total sequential round time: 52.9795s
+2026-12-13 13:49:07 | Checkpoint committed for completed epoch 1: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:49:07 | [Epoch 1] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 1, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.689769565942697, 'local_train_max_seconds': 0.7857887760037556, 'client_encode_sum_seconds': 0.16381293907761574, 'client_encode_max_seconds': 0.020784282009117305, 'client_encrypt_sum_seconds': 37.48151828791015, 'client_encrypt_max_seconds': 4.747535221045837, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002500013797543943, 'client_serialize_max_seconds': 0.0004589229356497526, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.645331226987764, 'client_crypto_max_seconds': 4.768319503054954, 'uplink_bytes': 2043687, 'server_homomorphic_aggregate_seconds': 0.13525794609449804, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.184111435082741, 'verification_seconds': '', 'decode_seconds': 0.018824175000190735, 'model_update_seconds': 0.004437866969965398, 'evaluation_seconds': 0.17139125906396657, 'checkpoint_seconds': 0.12265554908663034, 'paper_agg_time_seconds': 4.903577449149452, 'online_compute_seconds': 41.9904626639327, 'online_protocol_seconds': 41.9904626639327, 'network_seconds': 'not_measured', 'round_wall_seconds': 52.98234635195695, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 93.58999999999999, 'loss': 0.228}
+2026-12-13 13:49:58 | client 0 sequential train time: 0.7588s
+2026-12-13 13:49:58 | client 1 sequential train time: 0.6964s
+2026-12-13 13:49:58 | client 2 sequential train time: 0.7015s
+2026-12-13 13:49:58 | client 3 sequential train time: 0.7046s
+2026-12-13 13:49:58 | client 4 sequential train time: 0.6966s
+2026-12-13 13:49:59 | client 5 sequential train time: 0.9739s
+2026-12-13 13:49:59 | client 6 sequential train time: 0.8963s
+2026-12-13 13:49:59 | client 7 sequential train time: 0.8847s
+2026-12-13 13:50:04 | [Epoch 2] Server homomorphic aggregation time: 0.1327s
+2026-12-13 13:50:04 | [Epoch 2] Server decrypt/combine time: 4.5745s (standard_decrypt)
+2026-12-13 13:50:04 | [Epoch 2] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 13:50:04 | [Epoch 2] Paper Agg Time: 5.4115s
+2026-12-13 13:50:04 | [Epoch 2] Sequential resident clients: 1/8
+2026-12-13 13:50:04 | [Epoch 2] Client encryption max: 5.2585s
+2026-12-13 13:50:04 | ***********Server epoch 2, Clients accuracy:95.02000000000001, loss:0.161%***********
+
+2026-12-13 13:50:04 | [Epoch 2] Total sequential round time: 57.0203s
+2026-12-13 13:50:04 | Checkpoint committed for completed epoch 2: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:50:04 | [Epoch 2] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 2, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.312803779263049, 'local_train_max_seconds': 0.9739049680065364, 'client_encode_sum_seconds': 0.1641151086660102, 'client_encode_max_seconds': 0.021002064924687147, 'client_encrypt_sum_seconds': 40.124254346010275, 'client_encrypt_max_seconds': 5.25849656003993, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002200123853981495, 'client_serialize_max_seconds': 0.0003387089818716049, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 40.288369454676285, 'client_crypto_max_seconds': 5.2788271880708635, 'uplink_bytes': 2043686, 'server_homomorphic_aggregate_seconds': 0.1327040329342708, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.574480673996732, 'verification_seconds': '', 'decode_seconds': 0.017475846922025084, 'model_update_seconds': 0.004301933920942247, 'evaluation_seconds': 0.1678557340055704, 'checkpoint_seconds': 0.12359166610985994, 'paper_agg_time_seconds': 5.411531221005134, 'online_compute_seconds': 45.01953206630424, 'online_protocol_seconds': 45.01953206630424, 'network_seconds': 'not_measured', 'round_wall_seconds': 57.02293979306705, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 95.02000000000001, 'loss': 0.161}
+2026-12-13 13:50:56 | client 0 sequential train time: 0.9032s
+2026-12-13 13:50:56 | client 1 sequential train time: 0.9101s
+2026-12-13 13:50:56 | client 2 sequential train time: 0.8912s
+2026-12-13 13:50:56 | client 3 sequential train time: 0.8943s
+2026-12-13 13:50:56 | client 4 sequential train time: 0.9029s
+2026-12-13 13:50:56 | client 5 sequential train time: 0.8493s
+2026-12-13 13:50:56 | client 6 sequential train time: 0.9087s
+2026-12-13 13:50:57 | client 7 sequential train time: 0.8904s
+2026-12-13 13:51:01 | [Epoch 3] Server homomorphic aggregation time: 0.1328s
+2026-12-13 13:51:01 | [Epoch 3] Server decrypt/combine time: 4.2125s (standard_decrypt)
+2026-12-13 13:51:01 | [Epoch 3] Decode time: 0.0176s; verification time: 0.0000s
+2026-12-13 13:51:01 | [Epoch 3] Paper Agg Time: 5.4333s
+2026-12-13 13:51:01 | [Epoch 3] Sequential resident clients: 1/8
+2026-12-13 13:51:01 | [Epoch 3] Client encryption max: 5.2795s
+2026-12-13 13:51:01 | ***********Server epoch 3, Clients accuracy:96.17, loss:0.122%***********
+
+2026-12-13 13:51:01 | [Epoch 3] Total sequential round time: 57.3631s
+2026-12-13 13:51:01 | Checkpoint committed for completed epoch 3: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:51:01 | [Epoch 3] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 3, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 7.1499379319138825, 'local_train_max_seconds': 0.9100603290135041, 'client_encode_sum_seconds': 0.16510448791086674, 'client_encode_max_seconds': 0.021018257015384734, 'client_encrypt_sum_seconds': 40.358190553146414, 'client_encrypt_max_seconds': 5.279541156021878, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002128763939253986, 'client_serialize_max_seconds': 0.0004078899510204792, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 40.52329504105728, 'client_crypto_max_seconds': 5.300559413037263, 'uplink_bytes': 2043684, 'server_homomorphic_aggregate_seconds': 0.13277165486942977, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.212494342005812, 'verification_seconds': '', 'decode_seconds': 0.017592486925423145, 'model_update_seconds': 0.004534685984253883, 'evaluation_seconds': 0.17240752407815307, 'checkpoint_seconds': 0.12992877897340804, 'paper_agg_time_seconds': 5.433331067906693, 'online_compute_seconds': 44.892816974781454, 'online_protocol_seconds': 44.892816974781454, 'network_seconds': 'not_measured', 'round_wall_seconds': 57.36564583599102, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 96.17, 'loss': 0.122}
+2026-12-13 13:51:50 | client 0 sequential train time: 0.9312s
+2026-12-13 13:51:50 | client 1 sequential train time: 0.8255s
+2026-12-13 13:51:51 | client 2 sequential train time: 0.8458s
+2026-12-13 13:51:51 | client 3 sequential train time: 0.8169s
+2026-12-13 13:51:51 | client 4 sequential train time: 0.8466s
+2026-12-13 13:51:51 | client 5 sequential train time: 0.8107s
+2026-12-13 13:51:51 | client 6 sequential train time: 0.8248s
+2026-12-13 13:51:51 | client 7 sequential train time: 0.8159s
+2026-12-13 13:51:56 | [Epoch 4] Server homomorphic aggregation time: 0.1326s
+2026-12-13 13:51:56 | [Epoch 4] Server decrypt/combine time: 4.1355s (standard_decrypt)
+2026-12-13 13:51:56 | [Epoch 4] Decode time: 0.0177s; verification time: 0.0000s
+2026-12-13 13:51:56 | [Epoch 4] Paper Agg Time: 4.9680s
+2026-12-13 13:51:56 | [Epoch 4] Sequential resident clients: 1/8
+2026-12-13 13:51:56 | [Epoch 4] Client encryption max: 4.8145s
+2026-12-13 13:51:56 | ***********Server epoch 4, Clients accuracy:96.94, loss:0.101%***********
+
+2026-12-13 13:51:56 | [Epoch 4] Total sequential round time: 54.3934s
+2026-12-13 13:51:56 | Checkpoint committed for completed epoch 4: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:51:56 | [Epoch 4] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 4, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.717264014063403, 'local_train_max_seconds': 0.9311668139416724, 'client_encode_sum_seconds': 0.16534980200231075, 'client_encode_max_seconds': 0.02090993896126747, 'client_encrypt_sum_seconds': 37.876687703304924, 'client_encrypt_max_seconds': 4.8145195610122755, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021457410184666514, 'client_serialize_max_seconds': 0.00038495706394314766, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.042037505307235, 'client_crypto_max_seconds': 4.835359173011966, 'uplink_bytes': 2043680, 'server_homomorphic_aggregate_seconds': 0.132611662033014, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.1355235850205645, 'verification_seconds': '', 'decode_seconds': 0.017717626062221825, 'model_update_seconds': 0.004292913945391774, 'evaluation_seconds': 0.17962276400066912, 'checkpoint_seconds': 0.12004406296182424, 'paper_agg_time_seconds': 4.96797083504498, 'online_compute_seconds': 42.334329033386894, 'online_protocol_seconds': 42.334329033386894, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.39589501603041, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 96.94, 'loss': 0.101}
+2026-12-13 13:52:44 | client 0 sequential train time: 0.8408s
+2026-12-13 13:52:44 | client 1 sequential train time: 0.7645s
+2026-12-13 13:52:45 | client 2 sequential train time: 0.8662s
+2026-12-13 13:52:45 | client 3 sequential train time: 0.7713s
+2026-12-13 13:52:45 | client 4 sequential train time: 0.7640s
+2026-12-13 13:52:45 | client 5 sequential train time: 0.8000s
+2026-12-13 13:52:45 | client 6 sequential train time: 0.7808s
+2026-12-13 13:52:45 | client 7 sequential train time: 0.7918s
+2026-12-13 13:52:50 | [Epoch 5] Server homomorphic aggregation time: 0.1328s
+2026-12-13 13:52:50 | [Epoch 5] Server decrypt/combine time: 4.2210s (standard_decrypt)
+2026-12-13 13:52:50 | [Epoch 5] Decode time: 0.0173s; verification time: 0.0000s
+2026-12-13 13:52:50 | [Epoch 5] Paper Agg Time: 5.0268s
+2026-12-13 13:52:50 | [Epoch 5] Sequential resident clients: 1/8
+2026-12-13 13:52:50 | [Epoch 5] Client encryption max: 4.8731s
+2026-12-13 13:52:50 | ***********Server epoch 5, Clients accuracy:97.22, loss:0.088%***********
+
+2026-12-13 13:52:50 | [Epoch 5] Total sequential round time: 53.9953s
+2026-12-13 13:52:50 | Checkpoint committed for completed epoch 5: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:52:50 | [Epoch 5] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 5, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.379499892005697, 'local_train_max_seconds': 0.8662351429229602, 'client_encode_sum_seconds': 0.1648962638573721, 'client_encode_max_seconds': 0.020989027922041714, 'client_encrypt_sum_seconds': 37.729837025050074, 'client_encrypt_max_seconds': 4.873102781013586, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.00259121204726398, 'client_serialize_max_seconds': 0.0004037260077893734, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.894733288907446, 'client_crypto_max_seconds': 4.8940450279042125, 'uplink_bytes': 2043686, 'server_homomorphic_aggregate_seconds': 0.13279622606933117, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.221016670926474, 'verification_seconds': '', 'decode_seconds': 0.017267880029976368, 'model_update_seconds': 0.00430917798075825, 'evaluation_seconds': 0.1797248050570488, 'checkpoint_seconds': 0.12373246904462576, 'paper_agg_time_seconds': 5.026841253973544, 'online_compute_seconds': 42.27271445596125, 'online_protocol_seconds': 42.27271445596125, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.9977381330682, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 97.22, 'loss': 0.088}
+2026-12-13 13:53:40 | client 0 sequential train time: 0.8811s
+2026-12-13 13:53:40 | client 1 sequential train time: 0.8115s
+2026-12-13 13:53:40 | client 2 sequential train time: 0.8338s
+2026-12-13 13:53:40 | client 3 sequential train time: 0.8222s
+2026-12-13 13:53:40 | client 4 sequential train time: 0.8180s
+2026-12-13 13:53:40 | client 5 sequential train time: 0.8431s
+2026-12-13 13:53:40 | client 6 sequential train time: 0.8457s
+2026-12-13 13:53:41 | client 7 sequential train time: 0.8614s
+2026-12-13 13:53:45 | [Epoch 6] Server homomorphic aggregation time: 0.1350s
+2026-12-13 13:53:45 | [Epoch 6] Server decrypt/combine time: 4.2210s (standard_decrypt)
+2026-12-13 13:53:45 | [Epoch 6] Decode time: 0.0173s; verification time: 0.0000s
+2026-12-13 13:53:45 | [Epoch 6] Paper Agg Time: 5.3685s
+2026-12-13 13:53:45 | [Epoch 6] Sequential resident clients: 1/8
+2026-12-13 13:53:45 | [Epoch 6] Client encryption max: 5.2124s
+2026-12-13 13:53:45 | ***********Server epoch 6, Clients accuracy:97.41, loss:0.078%***********
+
+2026-12-13 13:53:45 | [Epoch 6] Total sequential round time: 55.3731s
+2026-12-13 13:53:45 | Checkpoint committed for completed epoch 6: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:53:45 | [Epoch 6] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 6, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.71693832683377, 'local_train_max_seconds': 0.8810652809916064, 'client_encode_sum_seconds': 0.1679999039042741, 'client_encode_max_seconds': 0.0211869910126552, 'client_encrypt_sum_seconds': 38.6774268951267, 'client_encrypt_max_seconds': 5.212431881111115, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0026356260059401393, 'client_serialize_max_seconds': 0.00044317799620330334, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.845426799030975, 'client_crypto_max_seconds': 5.233535927138291, 'uplink_bytes': 2043681, 'server_homomorphic_aggregate_seconds': 0.13495916908141226, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.221021890989505, 'verification_seconds': '', 'decode_seconds': 0.017340078949928284, 'model_update_seconds': 0.004324640962295234, 'evaluation_seconds': 0.2082897420041263, 'checkpoint_seconds': 0.1254520860966295, 'paper_agg_time_seconds': 5.3684950962197036, 'online_compute_seconds': 43.225708205020055, 'online_protocol_seconds': 43.225708205020055, 'network_seconds': 'not_measured', 'round_wall_seconds': 55.37562649697065, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 97.41, 'loss': 0.078}
+2026-12-13 13:54:34 | client 0 sequential train time: 0.8073s
+2026-12-13 13:54:34 | client 1 sequential train time: 0.8159s
+2026-12-13 13:54:35 | client 2 sequential train time: 0.7743s
+2026-12-13 13:54:35 | client 3 sequential train time: 0.7153s
+2026-12-13 13:54:35 | client 4 sequential train time: 0.7081s
+2026-12-13 13:54:35 | client 5 sequential train time: 0.7793s
+2026-12-13 13:54:35 | client 6 sequential train time: 0.7532s
+2026-12-13 13:54:35 | client 7 sequential train time: 0.7722s
+2026-12-13 13:54:40 | [Epoch 7] Server homomorphic aggregation time: 0.1325s
+2026-12-13 13:54:40 | [Epoch 7] Server decrypt/combine time: 4.2283s (standard_decrypt)
+2026-12-13 13:54:40 | [Epoch 7] Decode time: 0.0172s; verification time: 0.0000s
+2026-12-13 13:54:40 | [Epoch 7] Paper Agg Time: 5.3624s
+2026-12-13 13:54:40 | [Epoch 7] Sequential resident clients: 1/8
+2026-12-13 13:54:40 | [Epoch 7] Client encryption max: 5.2095s
+2026-12-13 13:54:40 | ***********Server epoch 7, Clients accuracy:97.69, loss:0.071%***********
+
+2026-12-13 13:54:40 | [Epoch 7] Total sequential round time: 54.3824s
+2026-12-13 13:54:40 | Checkpoint committed for completed epoch 7: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:54:40 | [Epoch 7] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 7, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.12561104784254, 'local_train_max_seconds': 0.8158521599834785, 'client_encode_sum_seconds': 0.16308341082185507, 'client_encode_max_seconds': 0.020994808990508318, 'client_encrypt_sum_seconds': 38.422389118000865, 'client_encrypt_max_seconds': 5.209474618081003, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021471979562193155, 'client_serialize_max_seconds': 0.0004198789829388261, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.58547252882272, 'client_crypto_max_seconds': 5.229839470004663, 'uplink_bytes': 2043681, 'server_homomorphic_aggregate_seconds': 0.13253065012395382, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.2283428240334615, 'verification_seconds': '', 'decode_seconds': 0.01722333300858736, 'model_update_seconds': 0.004449722007848322, 'evaluation_seconds': 0.1793996300548315, 'checkpoint_seconds': 0.12532689701765776, 'paper_agg_time_seconds': 5.362370120128617, 'online_compute_seconds': 42.97016625595279, 'online_protocol_seconds': 42.97016625595279, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.38505694200285, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 97.69, 'loss': 0.071}
+2026-12-13 13:55:29 | client 0 sequential train time: 0.8094s
+2026-12-13 13:55:29 | client 1 sequential train time: 0.7555s
+2026-12-13 13:55:29 | client 2 sequential train time: 0.7523s
+2026-12-13 13:55:29 | client 3 sequential train time: 0.7584s
+2026-12-13 13:55:30 | client 4 sequential train time: 0.7085s
+2026-12-13 13:55:30 | client 5 sequential train time: 0.7056s
+2026-12-13 13:55:30 | client 6 sequential train time: 0.9262s
+2026-12-13 13:55:30 | client 7 sequential train time: 0.7641s
+2026-12-13 13:55:35 | [Epoch 8] Server homomorphic aggregation time: 0.1326s
+2026-12-13 13:55:35 | [Epoch 8] Server decrypt/combine time: 4.5752s (standard_decrypt)
+2026-12-13 13:55:35 | [Epoch 8] Decode time: 0.0172s; verification time: 0.0000s
+2026-12-13 13:55:35 | [Epoch 8] Paper Agg Time: 5.3912s
+2026-12-13 13:55:35 | [Epoch 8] Sequential resident clients: 1/8
+2026-12-13 13:55:35 | [Epoch 8] Client encryption max: 5.2382s
+2026-12-13 13:55:35 | ***********Server epoch 8, Clients accuracy:97.99, loss:0.064%***********
+
+2026-12-13 13:55:35 | [Epoch 8] Total sequential round time: 55.0649s
+2026-12-13 13:55:35 | Checkpoint committed for completed epoch 8: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:55:35 | [Epoch 8] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 8, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.180045754183084, 'local_train_max_seconds': 0.9261794490739703, 'client_encode_sum_seconds': 0.1619251831434667, 'client_encode_max_seconds': 0.020616300054825842, 'client_encrypt_sum_seconds': 38.30691519204993, 'client_encrypt_max_seconds': 5.238185366033576, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002340874052606523, 'client_serialize_max_seconds': 0.00039186503272503614, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.468840375193395, 'client_crypto_max_seconds': 5.258575798012316, 'uplink_bytes': 2043692, 'server_homomorphic_aggregate_seconds': 0.13260888401418924, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.575215167016722, 'verification_seconds': '', 'decode_seconds': 0.017213971936143935, 'model_update_seconds': 0.004481247044168413, 'evaluation_seconds': 0.1682426939951256, 'checkpoint_seconds': 0.1269599118968472, 'paper_agg_time_seconds': 5.3911846820265055, 'online_compute_seconds': 43.200700519257225, 'online_protocol_seconds': 43.200700519257225, 'network_seconds': 'not_measured', 'round_wall_seconds': 55.06750003295019, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 97.99, 'loss': 0.064}
+2026-12-13 13:56:23 | client 0 sequential train time: 0.7744s
+2026-12-13 13:56:23 | client 1 sequential train time: 0.7310s
+2026-12-13 13:56:24 | client 2 sequential train time: 0.7192s
+2026-12-13 13:56:24 | client 3 sequential train time: 0.7804s
+2026-12-13 13:56:24 | client 4 sequential train time: 0.7162s
+2026-12-13 13:56:24 | client 5 sequential train time: 0.7160s
+2026-12-13 13:56:24 | client 6 sequential train time: 0.7045s
+2026-12-13 13:56:24 | client 7 sequential train time: 0.7360s
+2026-12-13 13:56:29 | [Epoch 9] Server homomorphic aggregation time: 0.1320s
+2026-12-13 13:56:29 | [Epoch 9] Server decrypt/combine time: 4.0789s (standard_decrypt)
+2026-12-13 13:56:29 | [Epoch 9] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 13:56:29 | [Epoch 9] Paper Agg Time: 5.0955s
+2026-12-13 13:56:29 | [Epoch 9] Sequential resident clients: 1/8
+2026-12-13 13:56:29 | [Epoch 9] Client encryption max: 4.9427s
+2026-12-13 13:56:29 | ***********Server epoch 9, Clients accuracy:97.92, loss:0.06%***********
+
+2026-12-13 13:56:29 | [Epoch 9] Total sequential round time: 53.5831s
+2026-12-13 13:56:29 | Checkpoint committed for completed epoch 9: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:56:29 | [Epoch 9] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 9, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.877610643045045, 'local_train_max_seconds': 0.7803559780586511, 'client_encode_sum_seconds': 0.16338814503978938, 'client_encode_max_seconds': 0.020709007047116756, 'client_encrypt_sum_seconds': 37.98813283885829, 'client_encrypt_max_seconds': 4.942728557973169, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021577340085059404, 'client_serialize_max_seconds': 0.0003863140009343624, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.15152098389808, 'client_crypto_max_seconds': 4.9634375650202855, 'uplink_bytes': 2043681, 'server_homomorphic_aggregate_seconds': 0.13202457106672227, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.07891780405771, 'verification_seconds': '', 'decode_seconds': 0.017471701954491436, 'model_update_seconds': 0.004451325978152454, 'evaluation_seconds': 0.19218497595284134, 'checkpoint_seconds': 0.12867175601422787, 'paper_agg_time_seconds': 5.095462136087008, 'online_compute_seconds': 42.38654412096366, 'online_protocol_seconds': 42.38654412096366, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.58598341594916, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 97.92, 'loss': 0.06}
+2026-12-13 13:57:18 | client 0 sequential train time: 0.8291s
+2026-12-13 13:57:18 | client 1 sequential train time: 0.7724s
+2026-12-13 13:57:18 | client 2 sequential train time: 0.7718s
+2026-12-13 13:57:18 | client 3 sequential train time: 0.9078s
+2026-12-13 13:57:18 | client 4 sequential train time: 0.8519s
+2026-12-13 13:57:19 | client 5 sequential train time: 0.8081s
+2026-12-13 13:57:19 | client 6 sequential train time: 0.8492s
+2026-12-13 13:57:19 | client 7 sequential train time: 0.8141s
+2026-12-13 13:57:24 | [Epoch 10] Server homomorphic aggregation time: 0.1337s
+2026-12-13 13:57:24 | [Epoch 10] Server decrypt/combine time: 4.3521s (standard_decrypt)
+2026-12-13 13:57:24 | [Epoch 10] Decode time: 0.0180s; verification time: 0.0000s
+2026-12-13 13:57:24 | [Epoch 10] Paper Agg Time: 5.3611s
+2026-12-13 13:57:24 | [Epoch 10] Sequential resident clients: 1/8
+2026-12-13 13:57:24 | [Epoch 10] Client encryption max: 5.2056s
+2026-12-13 13:57:24 | ***********Server epoch 10, Clients accuracy:98.22999999999999, loss:0.056%***********
+
+2026-12-13 13:57:24 | [Epoch 10] Total sequential round time: 54.9570s
+2026-12-13 13:57:24 | Checkpoint committed for completed epoch 10: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:57:24 | [Epoch 10] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 10, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.6044321592198685, 'local_train_max_seconds': 0.9077850910834968, 'client_encode_sum_seconds': 0.16429950983729213, 'client_encode_max_seconds': 0.02179476898163557, 'client_encrypt_sum_seconds': 38.13254275615327, 'client_encrypt_max_seconds': 5.205611229990609, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002450627158395946, 'client_serialize_max_seconds': 0.00039061508141458035, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.29684226599056, 'client_crypto_max_seconds': 5.227405998972245, 'uplink_bytes': 2043684, 'server_homomorphic_aggregate_seconds': 0.13367128919344395, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.35207263904158, 'verification_seconds': '', 'decode_seconds': 0.017952847061678767, 'model_update_seconds': 0.005087982979603112, 'evaluation_seconds': 0.19671758194454014, 'checkpoint_seconds': 0.15856818098109215, 'paper_agg_time_seconds': 5.3610772881656885, 'online_compute_seconds': 42.808077651425265, 'online_protocol_seconds': 42.808077651425265, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.96036871604156, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.22999999999999, 'loss': 0.056}
+2026-12-13 13:58:18 | client 0 sequential train time: 1.1249s
+2026-12-13 13:58:18 | client 1 sequential train time: 1.0833s
+2026-12-13 13:58:18 | client 2 sequential train time: 1.0898s
+2026-12-13 13:58:18 | client 3 sequential train time: 0.8437s
+2026-12-13 13:58:18 | client 4 sequential train time: 1.0857s
+2026-12-13 13:58:18 | client 5 sequential train time: 1.0734s
+2026-12-13 13:58:18 | client 6 sequential train time: 0.8883s
+2026-12-13 13:58:19 | client 7 sequential train time: 0.8078s
+2026-12-13 13:58:23 | [Epoch 11] Server homomorphic aggregation time: 0.1315s
+2026-12-13 13:58:23 | [Epoch 11] Server decrypt/combine time: 4.1698s (standard_decrypt)
+2026-12-13 13:58:23 | [Epoch 11] Decode time: 0.0173s; verification time: 0.0000s
+2026-12-13 13:58:23 | [Epoch 11] Paper Agg Time: 5.5138s
+2026-12-13 13:58:23 | [Epoch 11] Sequential resident clients: 1/8
+2026-12-13 13:58:23 | [Epoch 11] Client encryption max: 5.3613s
+2026-12-13 13:58:23 | ***********Server epoch 11, Clients accuracy:98.2, loss:0.052%***********
+
+2026-12-13 13:58:23 | [Epoch 11] Total sequential round time: 59.3230s
+2026-12-13 13:58:23 | Checkpoint committed for completed epoch 11: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:58:23 | [Epoch 11] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 11, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 7.996797654894181, 'local_train_max_seconds': 1.124855569913052, 'client_encode_sum_seconds': 0.1680423419456929, 'client_encode_max_seconds': 0.021580044995062053, 'client_encrypt_sum_seconds': 40.99522870907094, 'client_encrypt_max_seconds': 5.361259313998744, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0030699109192937613, 'client_serialize_max_seconds': 0.0006059920415282249, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 41.163271051016636, 'client_crypto_max_seconds': 5.382251907954924, 'uplink_bytes': 2043686, 'server_homomorphic_aggregate_seconds': 0.13152063393499702, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.169799208990298, 'verification_seconds': '', 'decode_seconds': 0.017260324908420444, 'model_update_seconds': 0.004334207973442972, 'evaluation_seconds': 0.17762174003291875, 'checkpoint_seconds': 0.12750199192669243, 'paper_agg_time_seconds': 5.513772541889921, 'online_compute_seconds': 45.48925533774309, 'online_protocol_seconds': 45.48925533774309, 'network_seconds': 'not_measured', 'round_wall_seconds': 59.325471841031685, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.2, 'loss': 0.052}
+2026-12-13 13:59:13 | client 0 sequential train time: 0.9155s
+2026-12-13 13:59:13 | client 1 sequential train time: 0.8807s
+2026-12-13 13:59:13 | client 2 sequential train time: 0.9094s
+2026-12-13 13:59:13 | client 3 sequential train time: 0.8279s
+2026-12-13 13:59:13 | client 4 sequential train time: 0.7909s
+2026-12-13 13:59:13 | client 5 sequential train time: 0.8587s
+2026-12-13 13:59:13 | client 6 sequential train time: 0.8506s
+2026-12-13 13:59:13 | client 7 sequential train time: 0.8380s
+2026-12-13 13:59:18 | [Epoch 12] Server homomorphic aggregation time: 0.1315s
+2026-12-13 13:59:18 | [Epoch 12] Server decrypt/combine time: 4.1930s (standard_decrypt)
+2026-12-13 13:59:18 | [Epoch 12] Decode time: 0.0173s; verification time: 0.0000s
+2026-12-13 13:59:18 | [Epoch 12] Paper Agg Time: 5.0346s
+2026-12-13 13:59:18 | [Epoch 12] Sequential resident clients: 1/8
+2026-12-13 13:59:18 | [Epoch 12] Client encryption max: 4.8823s
+2026-12-13 13:59:18 | ***********Server epoch 12, Clients accuracy:98.22999999999999, loss:0.051%***********
+
+2026-12-13 13:59:18 | [Epoch 12] Total sequential round time: 54.7801s
+2026-12-13 13:59:18 | Checkpoint committed for completed epoch 12: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 13:59:18 | [Epoch 12] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 12, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.871693600900471, 'local_train_max_seconds': 0.9155243139248341, 'client_encode_sum_seconds': 0.165414868039079, 'client_encode_max_seconds': 0.020946126081980765, 'client_encrypt_sum_seconds': 37.945318860933185, 'client_encrypt_max_seconds': 4.8822735080029815, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002054855227470398, 'client_serialize_max_seconds': 0.00039391801692545414, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.110733728972264, 'client_crypto_max_seconds': 4.903114526998252, 'uplink_bytes': 2043689, 'server_homomorphic_aggregate_seconds': 0.13146680500358343, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.193035454023629, 'verification_seconds': '', 'decode_seconds': 0.017311964998953044, 'model_update_seconds': 0.0044858260080218315, 'evaluation_seconds': 0.19486475503072143, 'checkpoint_seconds': 0.12715026701334864, 'paper_agg_time_seconds': 5.034581332001835, 'online_compute_seconds': 42.45908863423392, 'online_protocol_seconds': 42.45908863423392, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.782629671972245, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.22999999999999, 'loss': 0.051}
+2026-12-13 14:00:06 | client 0 sequential train time: 0.7647s
+2026-12-13 14:00:06 | client 1 sequential train time: 0.7770s
+2026-12-13 14:00:06 | client 2 sequential train time: 0.7947s
+2026-12-13 14:00:07 | client 3 sequential train time: 0.7820s
+2026-12-13 14:00:07 | client 4 sequential train time: 0.8004s
+2026-12-13 14:00:07 | client 5 sequential train time: 0.8101s
+2026-12-13 14:00:07 | client 6 sequential train time: 0.7670s
+2026-12-13 14:00:07 | client 7 sequential train time: 0.7530s
+2026-12-13 14:00:12 | [Epoch 13] Server homomorphic aggregation time: 0.1469s
+2026-12-13 14:00:12 | [Epoch 13] Server decrypt/combine time: 4.1607s (standard_decrypt)
+2026-12-13 14:00:12 | [Epoch 13] Decode time: 0.0173s; verification time: 0.0000s
+2026-12-13 14:00:12 | [Epoch 13] Paper Agg Time: 4.9452s
+2026-12-13 14:00:12 | [Epoch 13] Sequential resident clients: 1/8
+2026-12-13 14:00:12 | [Epoch 13] Client encryption max: 4.7779s
+2026-12-13 14:00:12 | ***********Server epoch 13, Clients accuracy:98.38, loss:0.046%***********
+
+2026-12-13 14:00:12 | [Epoch 13] Total sequential round time: 53.4968s
+2026-12-13 14:00:12 | Checkpoint committed for completed epoch 13: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:00:12 | [Epoch 13] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 13, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.249003023724072, 'local_train_max_seconds': 0.8101247369777411, 'client_encode_sum_seconds': 0.16295732802245766, 'client_encode_max_seconds': 0.02088976895902306, 'client_encrypt_sum_seconds': 37.56210003700107, 'client_encrypt_max_seconds': 4.777869883924723, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0025327280163764954, 'client_serialize_max_seconds': 0.0004088720306754112, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.72505736502353, 'client_crypto_max_seconds': 4.7982829448301345, 'uplink_bytes': 2043683, 'server_homomorphic_aggregate_seconds': 0.1468776249093935, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.160670596989803, 'verification_seconds': '', 'decode_seconds': 0.017330461996607482, 'model_update_seconds': 0.004542825976386666, 'evaluation_seconds': 0.17007132293656468, 'checkpoint_seconds': 0.12726322596427053, 'paper_agg_time_seconds': 4.945160569739528, 'online_compute_seconds': 42.0570116029121, 'online_protocol_seconds': 42.0570116029121, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.49925005796831, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.38, 'loss': 0.046}
+2026-12-13 14:01:03 | client 0 sequential train time: 0.7520s
+2026-12-13 14:01:03 | client 1 sequential train time: 0.7218s
+2026-12-13 14:01:03 | client 2 sequential train time: 0.7038s
+2026-12-13 14:01:04 | client 3 sequential train time: 0.7110s
+2026-12-13 14:01:04 | client 4 sequential train time: 0.7444s
+2026-12-13 14:01:04 | client 5 sequential train time: 0.7244s
+2026-12-13 14:01:04 | client 6 sequential train time: 0.9654s
+2026-12-13 14:01:04 | client 7 sequential train time: 0.9694s
+2026-12-13 14:01:09 | [Epoch 14] Server homomorphic aggregation time: 0.1314s
+2026-12-13 14:01:09 | [Epoch 14] Server decrypt/combine time: 4.2219s (standard_decrypt)
+2026-12-13 14:01:09 | [Epoch 14] Decode time: 0.0173s; verification time: 0.0000s
+2026-12-13 14:01:09 | [Epoch 14] Paper Agg Time: 5.5110s
+2026-12-13 14:01:09 | [Epoch 14] Sequential resident clients: 1/8
+2026-12-13 14:01:09 | [Epoch 14] Client encryption max: 5.3583s
+2026-12-13 14:01:09 | ***********Server epoch 14, Clients accuracy:98.36, loss:0.046%***********
+
+2026-12-13 14:01:09 | [Epoch 14] Total sequential round time: 56.9616s
+2026-12-13 14:01:09 | Checkpoint committed for completed epoch 14: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:01:09 | [Epoch 14] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 14, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.292205813806504, 'local_train_max_seconds': 0.9693852589698508, 'client_encode_sum_seconds': 0.16241769795306027, 'client_encode_max_seconds': 0.021283969981595874, 'client_encrypt_sum_seconds': 40.70458469388541, 'client_encrypt_max_seconds': 5.3583157900720835, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002463444136083126, 'client_serialize_max_seconds': 0.0004162000259384513, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 40.86700239183847, 'client_crypto_max_seconds': 5.379599760053679, 'uplink_bytes': 2043691, 'server_homomorphic_aggregate_seconds': 0.13142149185296148, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.221868157037534, 'verification_seconds': '', 'decode_seconds': 0.017285709036514163, 'model_update_seconds': 0.004575098981149495, 'evaluation_seconds': 0.1852893040049821, 'checkpoint_seconds': 0.12437729688826948, 'paper_agg_time_seconds': 5.511021251906641, 'online_compute_seconds': 45.24461629288271, 'online_protocol_seconds': 45.24461629288271, 'network_seconds': 'not_measured', 'round_wall_seconds': 56.96402481000405, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.36, 'loss': 0.046}
+2026-12-13 14:01:57 | client 0 sequential train time: 0.7588s
+2026-12-13 14:01:57 | client 1 sequential train time: 0.7340s
+2026-12-13 14:01:57 | client 2 sequential train time: 0.7288s
+2026-12-13 14:01:58 | client 3 sequential train time: 0.7162s
+2026-12-13 14:01:58 | client 4 sequential train time: 0.6946s
+2026-12-13 14:01:58 | client 5 sequential train time: 0.7052s
+2026-12-13 14:01:58 | client 6 sequential train time: 0.7308s
+2026-12-13 14:01:58 | client 7 sequential train time: 0.7145s
+2026-12-13 14:02:03 | [Epoch 15] Server homomorphic aggregation time: 0.1317s
+2026-12-13 14:02:03 | [Epoch 15] Server decrypt/combine time: 4.5078s (standard_decrypt)
+2026-12-13 14:02:03 | [Epoch 15] Decode time: 0.0176s; verification time: 0.0000s
+2026-12-13 14:02:03 | [Epoch 15] Paper Agg Time: 5.1169s
+2026-12-13 14:02:03 | [Epoch 15] Sequential resident clients: 1/8
+2026-12-13 14:02:03 | [Epoch 15] Client encryption max: 4.9649s
+2026-12-13 14:02:03 | ***********Server epoch 15, Clients accuracy:98.50999999999999, loss:0.042%***********
+
+2026-12-13 14:02:03 | [Epoch 15] Total sequential round time: 54.1298s
+2026-12-13 14:02:03 | Checkpoint committed for completed epoch 15: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:02:03 | [Epoch 15] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 15, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.782989967148751, 'local_train_max_seconds': 0.7588164240587503, 'client_encode_sum_seconds': 0.16216495109256357, 'client_encode_max_seconds': 0.02068320009857416, 'client_encrypt_sum_seconds': 38.16112684283871, 'client_encrypt_max_seconds': 4.96486497996375, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002399277174845338, 'client_serialize_max_seconds': 0.0004206770099699497, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.323291793931276, 'client_crypto_max_seconds': 4.985257167951204, 'uplink_bytes': 2043681, 'server_homomorphic_aggregate_seconds': 0.13166008016560227, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.507833431940526, 'verification_seconds': '', 'decode_seconds': 0.01764070603530854, 'model_update_seconds': 0.004399436060339212, 'evaluation_seconds': 0.1701348499627784, 'checkpoint_seconds': 0.13010755996219814, 'paper_agg_time_seconds': 5.116917248116806, 'online_compute_seconds': 42.9872247253079, 'online_protocol_seconds': 42.9872247253079, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.132357135997154, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.50999999999999, 'loss': 0.042}
+2026-12-13 14:02:53 | client 0 sequential train time: 0.8703s
+2026-12-13 14:02:53 | client 1 sequential train time: 0.8501s
+2026-12-13 14:02:54 | client 2 sequential train time: 0.8575s
+2026-12-13 14:02:54 | client 3 sequential train time: 0.9025s
+2026-12-13 14:02:54 | client 4 sequential train time: 0.8593s
+2026-12-13 14:02:54 | client 5 sequential train time: 0.8583s
+2026-12-13 14:02:54 | client 6 sequential train time: 0.9021s
+2026-12-13 14:02:54 | client 7 sequential train time: 0.8511s
+2026-12-13 14:02:59 | [Epoch 16] Server homomorphic aggregation time: 0.1315s
+2026-12-13 14:02:59 | [Epoch 16] Server decrypt/combine time: 4.2596s (standard_decrypt)
+2026-12-13 14:02:59 | [Epoch 16] Decode time: 0.0178s; verification time: 0.0000s
+2026-12-13 14:02:59 | [Epoch 16] Paper Agg Time: 5.3675s
+2026-12-13 14:02:59 | [Epoch 16] Sequential resident clients: 1/8
+2026-12-13 14:02:59 | [Epoch 16] Client encryption max: 5.2152s
+2026-12-13 14:02:59 | ***********Server epoch 16, Clients accuracy:98.57000000000001, loss:0.041%***********
+
+2026-12-13 14:02:59 | [Epoch 16] Total sequential round time: 55.8154s
+2026-12-13 14:02:59 | Checkpoint committed for completed epoch 16: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:02:59 | [Epoch 16] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 16, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.951097576064058, 'local_train_max_seconds': 0.9024784349603578, 'client_encode_sum_seconds': 0.16802659700624645, 'client_encode_max_seconds': 0.021337743033654988, 'client_encrypt_sum_seconds': 38.98170154297259, 'client_encrypt_max_seconds': 5.215180348022841, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002127479063346982, 'client_serialize_max_seconds': 0.0003874159883707762, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 39.14972813997883, 'client_crypto_max_seconds': 5.2360004460206255, 'uplink_bytes': 2043687, 'server_homomorphic_aggregate_seconds': 0.13152433512732387, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.259572252980433, 'verification_seconds': '', 'decode_seconds': 0.017781359958462417, 'model_update_seconds': 0.004411250003613532, 'evaluation_seconds': 0.1770435409853235, 'checkpoint_seconds': 0.127721979864873, 'paper_agg_time_seconds': 5.367524781147949, 'online_compute_seconds': 43.565144817112014, 'online_protocol_seconds': 43.565144817112014, 'network_seconds': 'not_measured', 'round_wall_seconds': 55.81847541802563, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.57000000000001, 'loss': 0.041}
+2026-12-13 14:03:47 | client 0 sequential train time: 0.8034s
+2026-12-13 14:03:47 | client 1 sequential train time: 0.7676s
+2026-12-13 14:03:48 | client 2 sequential train time: 0.7185s
+2026-12-13 14:03:48 | client 3 sequential train time: 0.7167s
+2026-12-13 14:03:48 | client 4 sequential train time: 0.7167s
+2026-12-13 14:03:48 | client 5 sequential train time: 0.7150s
+2026-12-13 14:03:48 | client 6 sequential train time: 0.7083s
+2026-12-13 14:03:48 | client 7 sequential train time: 0.7134s
+2026-12-13 14:03:53 | [Epoch 17] Server homomorphic aggregation time: 0.1315s
+2026-12-13 14:03:53 | [Epoch 17] Server decrypt/combine time: 4.2662s (standard_decrypt)
+2026-12-13 14:03:53 | [Epoch 17] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:03:53 | [Epoch 17] Paper Agg Time: 5.0762s
+2026-12-13 14:03:53 | [Epoch 17] Sequential resident clients: 1/8
+2026-12-13 14:03:53 | [Epoch 17] Client encryption max: 4.9248s
+2026-12-13 14:03:53 | ***********Server epoch 17, Clients accuracy:98.72, loss:0.039%***********
+
+2026-12-13 14:03:53 | [Epoch 17] Total sequential round time: 53.9493s
+2026-12-13 14:03:53 | Checkpoint committed for completed epoch 17: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:03:53 | [Epoch 17] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 17, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.859558739932254, 'local_train_max_seconds': 0.8033640679204836, 'client_encode_sum_seconds': 0.15980056184343994, 'client_encode_max_seconds': 0.02040358493104577, 'client_encrypt_sum_seconds': 38.137352163903415, 'client_encrypt_max_seconds': 4.924781764973886, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002131192130036652, 'client_serialize_max_seconds': 0.0003631339641287923, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.297152725746855, 'client_crypto_max_seconds': 4.94468875892926, 'uplink_bytes': 2043682, 'server_homomorphic_aggregate_seconds': 0.13152045395690948, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.266161150997505, 'verification_seconds': '', 'decode_seconds': 0.01750628009904176, 'model_update_seconds': 0.0044208449544385076, 'evaluation_seconds': 0.18740095396060497, 'checkpoint_seconds': 0.1278170068981126, 'paper_agg_time_seconds': 5.0762092128861696, 'online_compute_seconds': 42.718892647884786, 'online_protocol_seconds': 42.718892647884786, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.951947762980126, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.72, 'loss': 0.039}
+2026-12-13 14:04:45 | client 0 sequential train time: 0.8286s
+2026-12-13 14:04:45 | client 1 sequential train time: 0.7561s
+2026-12-13 14:04:45 | client 2 sequential train time: 0.7674s
+2026-12-13 14:04:45 | client 3 sequential train time: 0.7744s
+2026-12-13 14:04:45 | client 4 sequential train time: 0.8182s
+2026-12-13 14:04:45 | client 5 sequential train time: 0.7636s
+2026-12-13 14:04:45 | client 6 sequential train time: 0.7649s
+2026-12-13 14:04:46 | client 7 sequential train time: 0.7855s
+2026-12-13 14:04:50 | [Epoch 18] Server homomorphic aggregation time: 0.1402s
+2026-12-13 14:04:50 | [Epoch 18] Server decrypt/combine time: 4.2056s (standard_decrypt)
+2026-12-13 14:04:50 | [Epoch 18] Decode time: 0.0209s; verification time: 0.0000s
+2026-12-13 14:04:50 | [Epoch 18] Paper Agg Time: 5.5202s
+2026-12-13 14:04:50 | [Epoch 18] Sequential resident clients: 1/8
+2026-12-13 14:04:50 | [Epoch 18] Client encryption max: 5.3594s
+2026-12-13 14:04:50 | ***********Server epoch 18, Clients accuracy:98.72, loss:0.038%***********
+
+2026-12-13 14:04:50 | [Epoch 18] Total sequential round time: 57.3064s
+2026-12-13 14:04:50 | Checkpoint committed for completed epoch 18: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:04:50 | [Epoch 18] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 18, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.258552989689633, 'local_train_max_seconds': 0.8285620609531179, 'client_encode_sum_seconds': 0.1637884380761534, 'client_encode_max_seconds': 0.0206952829612419, 'client_encrypt_sum_seconds': 40.94414378807414, 'client_encrypt_max_seconds': 5.359352612984367, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021746488055214286, 'client_serialize_max_seconds': 0.000406825914978981, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 41.1079322261503, 'client_crypto_max_seconds': 5.3799629809800535, 'uplink_bytes': 2043682, 'server_homomorphic_aggregate_seconds': 0.14022987009957433, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.205629245028831, 'verification_seconds': '', 'decode_seconds': 0.020895039080642164, 'model_update_seconds': 0.005976610002107918, 'evaluation_seconds': 0.18951004301197827, 'checkpoint_seconds': 0.1453580770175904, 'paper_agg_time_seconds': 5.520192851079628, 'online_compute_seconds': 45.48283763916697, 'online_protocol_seconds': 45.48283763916697, 'network_seconds': 'not_measured', 'round_wall_seconds': 57.30899260297883, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.72, 'loss': 0.038}
+2026-12-13 14:05:42 | client 0 sequential train time: 0.8710s
+2026-12-13 14:05:43 | client 1 sequential train time: 0.8115s
+2026-12-13 14:05:43 | client 2 sequential train time: 0.8339s
+2026-12-13 14:05:43 | client 3 sequential train time: 0.8125s
+2026-12-13 14:05:43 | client 4 sequential train time: 0.8194s
+2026-12-13 14:05:43 | client 5 sequential train time: 0.8154s
+2026-12-13 14:05:43 | client 6 sequential train time: 0.8682s
+2026-12-13 14:05:43 | client 7 sequential train time: 0.8844s
+2026-12-13 14:05:48 | [Epoch 19] Server homomorphic aggregation time: 0.1317s
+2026-12-13 14:05:48 | [Epoch 19] Server decrypt/combine time: 4.7424s (standard_decrypt)
+2026-12-13 14:05:48 | [Epoch 19] Decode time: 0.0173s; verification time: 0.0000s
+2026-12-13 14:05:48 | [Epoch 19] Paper Agg Time: 5.4069s
+2026-12-13 14:05:48 | [Epoch 19] Sequential resident clients: 1/8
+2026-12-13 14:05:48 | [Epoch 19] Client encryption max: 5.2542s
+2026-12-13 14:05:48 | ***********Server epoch 19, Clients accuracy:98.82, loss:0.036%***********
+
+2026-12-13 14:05:48 | [Epoch 19] Total sequential round time: 58.0314s
+2026-12-13 14:05:48 | Checkpoint committed for completed epoch 19: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:05:48 | [Epoch 19] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 19, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.716253574122675, 'local_train_max_seconds': 0.8844487799797207, 'client_encode_sum_seconds': 0.16624689707532525, 'client_encode_max_seconds': 0.02142274903599173, 'client_encrypt_sum_seconds': 40.8728063799208, 'client_encrypt_max_seconds': 5.254189708037302, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002057587029412389, 'client_serialize_max_seconds': 0.00035924208350479603, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 41.03905327699613, 'client_crypto_max_seconds': 5.27511778101325, 'uplink_bytes': 2043691, 'server_homomorphic_aggregate_seconds': 0.13174753705970943, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.742362722987309, 'verification_seconds': '', 'decode_seconds': 0.017329755006358027, 'model_update_seconds': 0.004401310929097235, 'evaluation_seconds': 0.18940586200915277, 'checkpoint_seconds': 0.12879796291235834, 'paper_agg_time_seconds': 5.40686531807296, 'online_compute_seconds': 45.936952190008014, 'online_protocol_seconds': 45.936952190008014, 'network_seconds': 'not_measured', 'round_wall_seconds': 58.03383103199303, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.82, 'loss': 0.036}
+2026-12-13 14:06:37 | client 0 sequential train time: 0.7562s
+2026-12-13 14:06:37 | client 1 sequential train time: 0.7258s
+2026-12-13 14:06:37 | client 2 sequential train time: 0.7123s
+2026-12-13 14:06:37 | client 3 sequential train time: 0.7228s
+2026-12-13 14:06:37 | client 4 sequential train time: 0.7220s
+2026-12-13 14:06:37 | client 5 sequential train time: 0.7088s
+2026-12-13 14:06:37 | client 6 sequential train time: 0.6957s
+2026-12-13 14:06:38 | client 7 sequential train time: 0.7036s
+2026-12-13 14:06:42 | [Epoch 20] Server homomorphic aggregation time: 0.1315s
+2026-12-13 14:06:42 | [Epoch 20] Server decrypt/combine time: 4.1060s (standard_decrypt)
+2026-12-13 14:06:42 | [Epoch 20] Decode time: 0.0176s; verification time: 0.0000s
+2026-12-13 14:06:42 | [Epoch 20] Paper Agg Time: 5.3830s
+2026-12-13 14:06:42 | [Epoch 20] Sequential resident clients: 1/8
+2026-12-13 14:06:42 | [Epoch 20] Client encryption max: 5.2312s
+2026-12-13 14:06:42 | ***********Server epoch 20, Clients accuracy:98.78, loss:0.037%***********
+
+2026-12-13 14:06:42 | [Epoch 20] Total sequential round time: 53.5498s
+2026-12-13 14:06:42 | Checkpoint committed for completed epoch 20: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:06:42 | [Epoch 20] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 20, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.7471561308484524, 'local_train_max_seconds': 0.7561651529977098, 'client_encode_sum_seconds': 0.16249381296802312, 'client_encode_max_seconds': 0.02048622304573655, 'client_encrypt_sum_seconds': 38.15560318005737, 'client_encrypt_max_seconds': 5.231235005077906, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0019915542798116803, 'client_serialize_max_seconds': 0.000266753020696342, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.31809699302539, 'client_crypto_max_seconds': 5.251531783142127, 'uplink_bytes': 2043678, 'server_homomorphic_aggregate_seconds': 0.13146320404484868, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.105973102967255, 'verification_seconds': '', 'decode_seconds': 0.01764807105064392, 'model_update_seconds': 0.004520741989836097, 'evaluation_seconds': 0.1662811569403857, 'checkpoint_seconds': 0.12420834298245609, 'paper_agg_time_seconds': 5.382994987186976, 'online_compute_seconds': 42.57969366735779, 'online_protocol_seconds': 42.57969366735779, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.552422906970605, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.78, 'loss': 0.037}
+2026-12-13 14:07:30 | client 0 sequential train time: 0.7419s
+2026-12-13 14:07:30 | client 1 sequential train time: 0.7130s
+2026-12-13 14:07:30 | client 2 sequential train time: 0.7033s
+2026-12-13 14:07:30 | client 3 sequential train time: 0.7065s
+2026-12-13 14:07:30 | client 4 sequential train time: 0.6949s
+2026-12-13 14:07:30 | client 5 sequential train time: 0.7007s
+2026-12-13 14:07:31 | client 6 sequential train time: 0.7115s
+2026-12-13 14:07:31 | client 7 sequential train time: 0.7343s
+2026-12-13 14:07:35 | [Epoch 21] Server homomorphic aggregation time: 0.1316s
+2026-12-13 14:07:35 | [Epoch 21] Server decrypt/combine time: 4.1008s (standard_decrypt)
+2026-12-13 14:07:35 | [Epoch 21] Decode time: 0.0186s; verification time: 0.0000s
+2026-12-13 14:07:35 | [Epoch 21] Paper Agg Time: 5.0133s
+2026-12-13 14:07:35 | [Epoch 21] Sequential resident clients: 1/8
+2026-12-13 14:07:35 | [Epoch 21] Client encryption max: 4.8615s
+2026-12-13 14:07:35 | ***********Server epoch 21, Clients accuracy:98.75, loss:0.035%***********
+
+2026-12-13 14:07:35 | [Epoch 21] Total sequential round time: 52.9690s
+2026-12-13 14:07:35 | Checkpoint committed for completed epoch 21: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:07:35 | [Epoch 21] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 21, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.705885237897746, 'local_train_max_seconds': 0.7418825649656355, 'client_encode_sum_seconds': 0.1621210619341582, 'client_encode_max_seconds': 0.020453809993341565, 'client_encrypt_sum_seconds': 37.68025775405113, 'client_encrypt_max_seconds': 4.86149696900975, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002013439079746604, 'client_serialize_max_seconds': 0.00027257995679974556, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.842378815985285, 'client_crypto_max_seconds': 4.881746349972673, 'uplink_bytes': 2043684, 'server_homomorphic_aggregate_seconds': 0.13155048189219087, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.1008304309798405, 'verification_seconds': '', 'decode_seconds': 0.018643295974470675, 'model_update_seconds': 0.00503338105045259, 'evaluation_seconds': 0.1668199880514294, 'checkpoint_seconds': 0.12148547195829451, 'paper_agg_time_seconds': 5.013296831864864, 'online_compute_seconds': 42.100449844961986, 'online_protocol_seconds': 42.100449844961986, 'network_seconds': 'not_measured', 'round_wall_seconds': 52.971631152089685, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.75, 'loss': 0.035}
+2026-12-13 14:08:23 | client 0 sequential train time: 0.7524s
+2026-12-13 14:08:23 | client 1 sequential train time: 0.7470s
+2026-12-13 14:08:23 | client 2 sequential train time: 0.7140s
+2026-12-13 14:08:23 | client 3 sequential train time: 0.7042s
+2026-12-13 14:08:23 | client 4 sequential train time: 0.7032s
+2026-12-13 14:08:24 | client 5 sequential train time: 0.7036s
+2026-12-13 14:08:24 | client 6 sequential train time: 0.7412s
+2026-12-13 14:08:24 | client 7 sequential train time: 0.7219s
+2026-12-13 14:08:28 | [Epoch 22] Server homomorphic aggregation time: 0.1314s
+2026-12-13 14:08:28 | [Epoch 22] Server decrypt/combine time: 4.1100s (standard_decrypt)
+2026-12-13 14:08:28 | [Epoch 22] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:08:28 | [Epoch 22] Paper Agg Time: 5.1018s
+2026-12-13 14:08:28 | [Epoch 22] Sequential resident clients: 1/8
+2026-12-13 14:08:28 | [Epoch 22] Client encryption max: 4.9505s
+2026-12-13 14:08:28 | ***********Server epoch 22, Clients accuracy:98.83999999999999, loss:0.033%***********
+
+2026-12-13 14:08:28 | [Epoch 22] Total sequential round time: 53.0433s
+2026-12-13 14:08:28 | Checkpoint committed for completed epoch 22: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:08:28 | [Epoch 22] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 22, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.787639933987521, 'local_train_max_seconds': 0.7523779519833624, 'client_encode_sum_seconds': 0.16155624389648438, 'client_encode_max_seconds': 0.020739356987178326, 'client_encrypt_sum_seconds': 37.67383692890871, 'client_encrypt_max_seconds': 4.950490509043448, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0023031632881611586, 'client_serialize_max_seconds': 0.0004068630514666438, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.8353931728052, 'client_crypto_max_seconds': 4.970416713971645, 'uplink_bytes': 2043686, 'server_homomorphic_aggregate_seconds': 0.13136011001188308, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.110032789059915, 'verification_seconds': '', 'decode_seconds': 0.017516999039798975, 'model_update_seconds': 0.0044997229706496, 'evaluation_seconds': 0.16676728101447225, 'checkpoint_seconds': 0.12416928994935006, 'paper_agg_time_seconds': 5.101776823983528, 'online_compute_seconds': 42.101105957175605, 'online_protocol_seconds': 42.101105957175605, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.04586995404679, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.83999999999999, 'loss': 0.033}
+2026-12-13 14:09:18 | client 0 sequential train time: 0.7572s
+2026-12-13 14:09:18 | client 1 sequential train time: 0.7440s
+2026-12-13 14:09:18 | client 2 sequential train time: 0.7037s
+2026-12-13 14:09:18 | client 3 sequential train time: 0.7033s
+2026-12-13 14:09:18 | client 4 sequential train time: 0.7093s
+2026-12-13 14:09:19 | client 5 sequential train time: 0.8809s
+2026-12-13 14:09:19 | client 6 sequential train time: 0.8614s
+2026-12-13 14:09:19 | client 7 sequential train time: 0.7042s
+2026-12-13 14:09:23 | [Epoch 23] Server homomorphic aggregation time: 0.1315s
+2026-12-13 14:09:23 | [Epoch 23] Server decrypt/combine time: 4.2566s (standard_decrypt)
+2026-12-13 14:09:23 | [Epoch 23] Decode time: 0.0173s; verification time: 0.0000s
+2026-12-13 14:09:23 | [Epoch 23] Paper Agg Time: 5.3227s
+2026-12-13 14:09:23 | [Epoch 23] Sequential resident clients: 1/8
+2026-12-13 14:09:23 | [Epoch 23] Client encryption max: 5.1709s
+2026-12-13 14:09:23 | ***********Server epoch 23, Clients accuracy:98.87, loss:0.033%***********
+
+2026-12-13 14:09:23 | [Epoch 23] Total sequential round time: 55.0718s
+2026-12-13 14:09:23 | Checkpoint committed for completed epoch 23: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:09:23 | [Epoch 23] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 23, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.063981568906456, 'local_train_max_seconds': 0.8809211440384388, 'client_encode_sum_seconds': 0.1625417546601966, 'client_encode_max_seconds': 0.020509968977421522, 'client_encrypt_sum_seconds': 38.86435794085264, 'client_encrypt_max_seconds': 5.1708500100066885, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021213138243183494, 'client_serialize_max_seconds': 0.0002890789182856679, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 39.02689969551284, 'client_crypto_max_seconds': 5.191253957920708, 'uplink_bytes': 2043680, 'server_homomorphic_aggregate_seconds': 0.13145829981658608, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.256568482029252, 'verification_seconds': '', 'decode_seconds': 0.017272554920054972, 'model_update_seconds': 0.004440979100763798, 'evaluation_seconds': 0.16624523396603763, 'checkpoint_seconds': 0.12355082097928971, 'paper_agg_time_seconds': 5.322712257737294, 'online_compute_seconds': 43.438761325203814, 'online_protocol_seconds': 43.438761325203814, 'network_seconds': 'not_measured', 'round_wall_seconds': 55.07432540797163, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.87, 'loss': 0.033}
+2026-12-13 14:10:11 | client 0 sequential train time: 0.7304s
+2026-12-13 14:10:11 | client 1 sequential train time: 0.6968s
+2026-12-13 14:10:11 | client 2 sequential train time: 0.6947s
+2026-12-13 14:10:12 | client 3 sequential train time: 0.6944s
+2026-12-13 14:10:12 | client 4 sequential train time: 0.6989s
+2026-12-13 14:10:12 | client 5 sequential train time: 0.7184s
+2026-12-13 14:10:12 | client 6 sequential train time: 0.7077s
+2026-12-13 14:10:12 | client 7 sequential train time: 0.7114s
+2026-12-13 14:10:17 | [Epoch 24] Server homomorphic aggregation time: 0.1316s
+2026-12-13 14:10:17 | [Epoch 24] Server decrypt/combine time: 4.1086s (standard_decrypt)
+2026-12-13 14:10:17 | [Epoch 24] Decode time: 0.0184s; verification time: 0.0000s
+2026-12-13 14:10:17 | [Epoch 24] Paper Agg Time: 5.1927s
+2026-12-13 14:10:17 | [Epoch 24] Sequential resident clients: 1/8
+2026-12-13 14:10:17 | [Epoch 24] Client encryption max: 5.0408s
+2026-12-13 14:10:17 | ***********Server epoch 24, Clients accuracy:98.92, loss:0.032%***********
+
+2026-12-13 14:10:17 | [Epoch 24] Total sequential round time: 53.0013s
+2026-12-13 14:10:17 | Checkpoint committed for completed epoch 24: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:10:17 | [Epoch 24] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 24, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.6527661241125315, 'local_train_max_seconds': 0.7304195309989154, 'client_encode_sum_seconds': 0.16285893693566322, 'client_encode_max_seconds': 0.020523109938949347, 'client_encrypt_sum_seconds': 37.70757163222879, 'client_encrypt_max_seconds': 5.0407951469533145, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002093915012665093, 'client_serialize_max_seconds': 0.000281966058537364, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.870430569164455, 'client_crypto_max_seconds': 5.061192276887596, 'uplink_bytes': 2043683, 'server_homomorphic_aggregate_seconds': 0.13155352394096553, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.108626731904224, 'verification_seconds': '', 'decode_seconds': 0.018380837980657816, 'model_update_seconds': 0.004503374919295311, 'evaluation_seconds': 0.16534781700465828, 'checkpoint_seconds': 0.1189962939824909, 'paper_agg_time_seconds': 5.192745800828561, 'online_compute_seconds': 42.13558895292226, 'online_protocol_seconds': 42.13558895292226, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.00391521595884, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.92, 'loss': 0.032}
+2026-12-13 14:11:05 | client 0 sequential train time: 0.8626s
+2026-12-13 14:11:05 | client 1 sequential train time: 0.7997s
+2026-12-13 14:11:05 | client 2 sequential train time: 0.8374s
+2026-12-13 14:11:05 | client 3 sequential train time: 0.8137s
+2026-12-13 14:11:05 | client 4 sequential train time: 0.8160s
+2026-12-13 14:11:06 | client 5 sequential train time: 0.8288s
+2026-12-13 14:11:06 | client 6 sequential train time: 0.8532s
+2026-12-13 14:11:06 | client 7 sequential train time: 0.8290s
+2026-12-13 14:11:10 | [Epoch 25] Server homomorphic aggregation time: 0.1316s
+2026-12-13 14:11:10 | [Epoch 25] Server decrypt/combine time: 4.1857s (standard_decrypt)
+2026-12-13 14:11:10 | [Epoch 25] Decode time: 0.0174s; verification time: 0.0000s
+2026-12-13 14:11:10 | [Epoch 25] Paper Agg Time: 4.8771s
+2026-12-13 14:11:10 | [Epoch 25] Sequential resident clients: 1/8
+2026-12-13 14:11:10 | [Epoch 25] Client encryption max: 4.7248s
+2026-12-13 14:11:10 | ***********Server epoch 25, Clients accuracy:98.97, loss:0.03%***********
+
+2026-12-13 14:11:10 | [Epoch 25] Total sequential round time: 53.8052s
+2026-12-13 14:11:10 | Checkpoint committed for completed epoch 25: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:11:10 | [Epoch 25] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 25, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.640316546196118, 'local_train_max_seconds': 0.8625817240681499, 'client_encode_sum_seconds': 0.16452483786270022, 'client_encode_max_seconds': 0.02100552699994296, 'client_encrypt_sum_seconds': 37.429545136983506, 'client_encrypt_max_seconds': 4.724781827069819, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0024960399605333805, 'client_serialize_max_seconds': 0.00044140906538814306, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.59406997484621, 'client_crypto_max_seconds': 4.745510772103444, 'uplink_bytes': 2043691, 'server_homomorphic_aggregate_seconds': 0.13156285299919546, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.185692106024362, 'verification_seconds': '', 'decode_seconds': 0.017440494033508003, 'model_update_seconds': 0.004361054045148194, 'evaluation_seconds': 0.16778963804244995, 'checkpoint_seconds': 0.12500651995651424, 'paper_agg_time_seconds': 4.877073625102639, 'online_compute_seconds': 41.935622521908954, 'online_protocol_seconds': 41.935622521908954, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.80803685996216, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.97, 'loss': 0.03}
+2026-12-13 14:11:58 | client 0 sequential train time: 0.7367s
+2026-12-13 14:11:58 | client 1 sequential train time: 0.6835s
+2026-12-13 14:11:58 | client 2 sequential train time: 0.6950s
+2026-12-13 14:11:58 | client 3 sequential train time: 0.6878s
+2026-12-13 14:11:58 | client 4 sequential train time: 0.6963s
+2026-12-13 14:11:58 | client 5 sequential train time: 0.6910s
+2026-12-13 14:11:58 | client 6 sequential train time: 0.6976s
+2026-12-13 14:11:59 | client 7 sequential train time: 0.6981s
+2026-12-13 14:12:03 | [Epoch 26] Server homomorphic aggregation time: 0.1314s
+2026-12-13 14:12:03 | [Epoch 26] Server decrypt/combine time: 4.0986s (standard_decrypt)
+2026-12-13 14:12:03 | [Epoch 26] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:12:03 | [Epoch 26] Paper Agg Time: 4.9238s
+2026-12-13 14:12:03 | [Epoch 26] Sequential resident clients: 1/8
+2026-12-13 14:12:03 | [Epoch 26] Client encryption max: 4.7721s
+2026-12-13 14:12:03 | ***********Server epoch 26, Clients accuracy:98.94, loss:0.03%***********
+
+2026-12-13 14:12:03 | [Epoch 26] Total sequential round time: 52.5688s
+2026-12-13 14:12:03 | Checkpoint committed for completed epoch 26: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:12:03 | [Epoch 26] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 26, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.586073314072564, 'local_train_max_seconds': 0.7366819779854268, 'client_encode_sum_seconds': 0.16221514716744423, 'client_encode_max_seconds': 0.020874371053650975, 'client_encrypt_sum_seconds': 37.35260273178574, 'client_encrypt_max_seconds': 4.772087374934927, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0020333139691501856, 'client_serialize_max_seconds': 0.00026698200963437557, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.51481787895318, 'client_crypto_max_seconds': 4.792414936935529, 'uplink_bytes': 2043688, 'server_homomorphic_aggregate_seconds': 0.1314038458513096, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.098622651072219, 'verification_seconds': '', 'decode_seconds': 0.01748150191269815, 'model_update_seconds': 0.004479705006815493, 'evaluation_seconds': 0.16687928489409387, 'checkpoint_seconds': 0.11720531794708222, 'paper_agg_time_seconds': 4.923818782786839, 'online_compute_seconds': 41.768838896765374, 'online_protocol_seconds': 41.768838896765374, 'network_seconds': 'not_measured', 'round_wall_seconds': 52.571468292037025, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.94, 'loss': 0.03}
+2026-12-13 14:12:51 | client 0 sequential train time: 0.8542s
+2026-12-13 14:12:51 | client 1 sequential train time: 0.8085s
+2026-12-13 14:12:52 | client 2 sequential train time: 0.8024s
+2026-12-13 14:12:52 | client 3 sequential train time: 0.8022s
+2026-12-13 14:12:52 | client 4 sequential train time: 0.7952s
+2026-12-13 14:12:52 | client 5 sequential train time: 0.8225s
+2026-12-13 14:12:52 | client 6 sequential train time: 0.8163s
+2026-12-13 14:12:52 | client 7 sequential train time: 0.8298s
+2026-12-13 14:12:57 | [Epoch 27] Server homomorphic aggregation time: 0.1325s
+2026-12-13 14:12:57 | [Epoch 27] Server decrypt/combine time: 4.1662s (standard_decrypt)
+2026-12-13 14:12:57 | [Epoch 27] Decode time: 0.0174s; verification time: 0.0000s
+2026-12-13 14:12:57 | [Epoch 27] Paper Agg Time: 4.8616s
+2026-12-13 14:12:57 | [Epoch 27] Sequential resident clients: 1/8
+2026-12-13 14:12:57 | [Epoch 27] Client encryption max: 4.7082s
+2026-12-13 14:12:57 | ***********Server epoch 27, Clients accuracy:98.88, loss:0.031%***********
+
+2026-12-13 14:12:57 | [Epoch 27] Total sequential round time: 53.4713s
+2026-12-13 14:12:57 | Checkpoint committed for completed epoch 27: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:12:57 | [Epoch 27] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 27, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.531030207988806, 'local_train_max_seconds': 0.8541567090433091, 'client_encode_sum_seconds': 0.16610758390743285, 'client_encode_max_seconds': 0.02088155597448349, 'client_encrypt_sum_seconds': 37.33521275979001, 'client_encrypt_max_seconds': 4.708226030925289, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021768140140920877, 'client_serialize_max_seconds': 0.0004200610565021634, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.501320343697444, 'client_crypto_max_seconds': 4.729107586899772, 'uplink_bytes': 2043687, 'server_homomorphic_aggregate_seconds': 0.1324989270651713, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.166213787975721, 'verification_seconds': '', 'decode_seconds': 0.017434888053685427, 'model_update_seconds': 0.0045548760099336505, 'evaluation_seconds': 0.168249616981484, 'checkpoint_seconds': 0.12509970308747143, 'paper_agg_time_seconds': 4.861606513964944, 'online_compute_seconds': 41.82419963681605, 'online_protocol_seconds': 41.82419963681605, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.47390329092741, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.88, 'loss': 0.031}
+2026-12-13 14:13:45 | client 0 sequential train time: 0.8586s
+2026-12-13 14:13:45 | client 1 sequential train time: 0.8527s
+2026-12-13 14:13:46 | client 2 sequential train time: 0.8110s
+2026-12-13 14:13:46 | client 3 sequential train time: 0.8322s
+2026-12-13 14:13:46 | client 4 sequential train time: 0.8587s
+2026-12-13 14:13:46 | client 5 sequential train time: 0.8050s
+2026-12-13 14:13:46 | client 6 sequential train time: 0.8278s
+2026-12-13 14:13:46 | client 7 sequential train time: 0.8313s
+2026-12-13 14:13:51 | [Epoch 28] Server homomorphic aggregation time: 0.1316s
+2026-12-13 14:13:51 | [Epoch 28] Server decrypt/combine time: 4.1517s (standard_decrypt)
+2026-12-13 14:13:51 | [Epoch 28] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:13:51 | [Epoch 28] Paper Agg Time: 4.9564s
+2026-12-13 14:13:51 | [Epoch 28] Sequential resident clients: 1/8
+2026-12-13 14:13:51 | [Epoch 28] Client encryption max: 4.8041s
+2026-12-13 14:13:51 | ***********Server epoch 28, Clients accuracy:99.03, loss:0.029%***********
+
+2026-12-13 14:13:51 | [Epoch 28] Total sequential round time: 53.9776s
+2026-12-13 14:13:51 | Checkpoint committed for completed epoch 28: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:13:51 | [Epoch 28] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 28, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.677288942039013, 'local_train_max_seconds': 0.858684394042939, 'client_encode_sum_seconds': 0.16534798499196768, 'client_encode_max_seconds': 0.020842826110310853, 'client_encrypt_sum_seconds': 37.64877431921195, 'client_encrypt_max_seconds': 4.804082565009594, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002159475814551115, 'client_serialize_max_seconds': 0.0004136270144954324, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.81412230420392, 'client_crypto_max_seconds': 4.824760742019862, 'uplink_bytes': 2043690, 'server_homomorphic_aggregate_seconds': 0.13160428684204817, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.151688518002629, 'verification_seconds': '', 'decode_seconds': 0.01748740393668413, 'model_update_seconds': 0.004440705990418792, 'evaluation_seconds': 0.16627306502778083, 'checkpoint_seconds': 0.12368504703044891, 'paper_agg_time_seconds': 4.95636502886191, 'online_compute_seconds': 42.12150269479025, 'online_protocol_seconds': 42.12150269479025, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.98019986099098, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.03, 'loss': 0.029}
+2026-12-13 14:14:39 | client 0 sequential train time: 0.7547s
+2026-12-13 14:14:39 | client 1 sequential train time: 0.7127s
+2026-12-13 14:14:39 | client 2 sequential train time: 0.7043s
+2026-12-13 14:14:39 | client 3 sequential train time: 0.7165s
+2026-12-13 14:14:39 | client 4 sequential train time: 0.7496s
+2026-12-13 14:14:39 | client 5 sequential train time: 0.7010s
+2026-12-13 14:14:39 | client 6 sequential train time: 0.7044s
+2026-12-13 14:14:39 | client 7 sequential train time: 0.7233s
+2026-12-13 14:14:44 | [Epoch 29] Server homomorphic aggregation time: 0.1318s
+2026-12-13 14:14:44 | [Epoch 29] Server decrypt/combine time: 4.1624s (standard_decrypt)
+2026-12-13 14:14:44 | [Epoch 29] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:14:44 | [Epoch 29] Paper Agg Time: 4.9036s
+2026-12-13 14:14:44 | [Epoch 29] Sequential resident clients: 1/8
+2026-12-13 14:14:44 | [Epoch 29] Client encryption max: 4.7513s
+2026-12-13 14:14:44 | ***********Server epoch 29, Clients accuracy:98.98, loss:0.03%***********
+
+2026-12-13 14:14:44 | [Epoch 29] Total sequential round time: 53.0869s
+2026-12-13 14:14:44 | Checkpoint committed for completed epoch 29: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:14:44 | [Epoch 29] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 29, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.766481928061694, 'local_train_max_seconds': 0.7546753030037507, 'client_encode_sum_seconds': 0.1610087777953595, 'client_encode_max_seconds': 0.020535105955787003, 'client_encrypt_sum_seconds': 37.609907269943506, 'client_encrypt_max_seconds': 4.751311542000622, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002177273971028626, 'client_serialize_max_seconds': 0.00043632404413074255, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.770916047738865, 'client_crypto_max_seconds': 4.771846647956409, 'uplink_bytes': 2043682, 'server_homomorphic_aggregate_seconds': 0.1317704888060689, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.162403249996714, 'verification_seconds': '', 'decode_seconds': 0.017499212990514934, 'model_update_seconds': 0.004472436034120619, 'evaluation_seconds': 0.16744937596376985, 'checkpoint_seconds': 0.12369343684986234, 'paper_agg_time_seconds': 4.9036171367624775, 'online_compute_seconds': 42.08923870953731, 'online_protocol_seconds': 42.08923870953731, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.0895997119369, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.98, 'loss': 0.03}
+2026-12-13 14:15:32 | client 0 sequential train time: 0.7930s
+2026-12-13 14:15:32 | client 1 sequential train time: 0.7973s
+2026-12-13 14:15:32 | client 2 sequential train time: 0.7741s
+2026-12-13 14:15:32 | client 3 sequential train time: 0.8092s
+2026-12-13 14:15:33 | client 4 sequential train time: 0.7908s
+2026-12-13 14:15:33 | client 5 sequential train time: 0.8172s
+2026-12-13 14:15:33 | client 6 sequential train time: 0.8125s
+2026-12-13 14:15:33 | client 7 sequential train time: 0.8368s
+2026-12-13 14:15:38 | [Epoch 30] Server homomorphic aggregation time: 0.1318s
+2026-12-13 14:15:38 | [Epoch 30] Server decrypt/combine time: 4.1950s (standard_decrypt)
+2026-12-13 14:15:38 | [Epoch 30] Decode time: 0.0174s; verification time: 0.0000s
+2026-12-13 14:15:38 | [Epoch 30] Paper Agg Time: 4.8588s
+2026-12-13 14:15:38 | [Epoch 30] Sequential resident clients: 1/8
+2026-12-13 14:15:38 | [Epoch 30] Client encryption max: 4.7064s
+2026-12-13 14:15:38 | ***********Server epoch 30, Clients accuracy:98.99, loss:0.03%***********
+
+2026-12-13 14:15:38 | [Epoch 30] Total sequential round time: 53.5148s
+2026-12-13 14:15:38 | Checkpoint committed for completed epoch 30: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:15:38 | [Epoch 30] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 30, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.430908083100803, 'local_train_max_seconds': 0.8368271690560505, 'client_encode_sum_seconds': 0.16340015712194145, 'client_encode_max_seconds': 0.0206091629806906, 'client_encrypt_sum_seconds': 37.35852163203526, 'client_encrypt_max_seconds': 4.706430303980596, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002025257213972509, 'client_serialize_max_seconds': 0.00026541599072515965, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.521921789157204, 'client_crypto_max_seconds': 4.726999387028627, 'uplink_bytes': 2043680, 'server_homomorphic_aggregate_seconds': 0.13183139509055763, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.195012109004892, 'verification_seconds': '', 'decode_seconds': 0.01743158500175923, 'model_update_seconds': 0.004427685053087771, 'evaluation_seconds': 0.1666136629646644, 'checkpoint_seconds': 0.12383211986161768, 'paper_agg_time_seconds': 4.858830782119185, 'online_compute_seconds': 41.872649820521474, 'online_protocol_seconds': 41.872649820521474, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.517353749950416, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 98.99, 'loss': 0.03}
+2026-12-13 14:16:26 | client 0 sequential train time: 0.8645s
+2026-12-13 14:16:26 | client 1 sequential train time: 0.8182s
+2026-12-13 14:16:27 | client 2 sequential train time: 0.8359s
+2026-12-13 14:16:27 | client 3 sequential train time: 0.8262s
+2026-12-13 14:16:27 | client 4 sequential train time: 0.8823s
+2026-12-13 14:16:27 | client 5 sequential train time: 0.8161s
+2026-12-13 14:16:27 | client 6 sequential train time: 0.8192s
+2026-12-13 14:16:27 | client 7 sequential train time: 0.8190s
+2026-12-13 14:16:32 | [Epoch 31] Server homomorphic aggregation time: 0.1314s
+2026-12-13 14:16:32 | [Epoch 31] Server decrypt/combine time: 4.1157s (standard_decrypt)
+2026-12-13 14:16:32 | [Epoch 31] Decode time: 0.0179s; verification time: 0.0000s
+2026-12-13 14:16:32 | [Epoch 31] Paper Agg Time: 5.0314s
+2026-12-13 14:16:32 | [Epoch 31] Sequential resident clients: 1/8
+2026-12-13 14:16:32 | [Epoch 31] Client encryption max: 4.8791s
+2026-12-13 14:16:32 | ***********Server epoch 31, Clients accuracy:99.03, loss:0.029%***********
+
+2026-12-13 14:16:32 | [Epoch 31] Total sequential round time: 53.9693s
+2026-12-13 14:16:32 | Checkpoint committed for completed epoch 31: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:16:32 | [Epoch 31] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 31, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.681403942988254, 'local_train_max_seconds': 0.8822557319654152, 'client_encode_sum_seconds': 0.16541012492962182, 'client_encode_max_seconds': 0.02099256997462362, 'client_encrypt_sum_seconds': 37.64507371012587, 'client_encrypt_max_seconds': 4.879124479019083, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0022139567881822586, 'client_serialize_max_seconds': 0.0003936910070478916, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.81048383505549, 'client_crypto_max_seconds': 4.89995192294009, 'uplink_bytes': 2043686, 'server_homomorphic_aggregate_seconds': 0.13144478294998407, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.115696289925836, 'verification_seconds': '', 'decode_seconds': 0.017883660970255733, 'model_update_seconds': 0.004725006991066039, 'evaluation_seconds': 0.16625839099287987, 'checkpoint_seconds': 0.12164603604469448, 'paper_agg_time_seconds': 5.031396705890074, 'online_compute_seconds': 42.08244753268082, 'online_protocol_seconds': 42.08244753268082, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.97187555907294, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.03, 'loss': 0.029}
+2026-12-13 14:17:19 | client 0 sequential train time: 0.7510s
+2026-12-13 14:17:19 | client 1 sequential train time: 0.7006s
+2026-12-13 14:17:19 | client 2 sequential train time: 0.7117s
+2026-12-13 14:17:19 | client 3 sequential train time: 0.7085s
+2026-12-13 14:17:19 | client 4 sequential train time: 0.6982s
+2026-12-13 14:17:19 | client 5 sequential train time: 0.7019s
+2026-12-13 14:17:20 | client 6 sequential train time: 0.7005s
+2026-12-13 14:17:20 | client 7 sequential train time: 0.6896s
+2026-12-13 14:17:24 | [Epoch 32] Server homomorphic aggregation time: 0.1316s
+2026-12-13 14:17:24 | [Epoch 32] Server decrypt/combine time: 4.0989s (standard_decrypt)
+2026-12-13 14:17:24 | [Epoch 32] Decode time: 0.0173s; verification time: 0.0000s
+2026-12-13 14:17:24 | [Epoch 32] Paper Agg Time: 4.8553s
+2026-12-13 14:17:24 | [Epoch 32] Sequential resident clients: 1/8
+2026-12-13 14:17:24 | [Epoch 32] Client encryption max: 4.7037s
+2026-12-13 14:17:24 | ***********Server epoch 32, Clients accuracy:99.03, loss:0.029%***********
+
+2026-12-13 14:17:24 | [Epoch 32] Total sequential round time: 52.4606s
+2026-12-13 14:17:24 | Checkpoint committed for completed epoch 32: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:17:24 | [Epoch 32] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 32, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.661980656906962, 'local_train_max_seconds': 0.7510116379708052, 'client_encode_sum_seconds': 0.16016753495205194, 'client_encode_max_seconds': 0.02035957295447588, 'client_encrypt_sum_seconds': 37.26193848787807, 'client_encrypt_max_seconds': 4.70366090501193, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002056302037090063, 'client_serialize_max_seconds': 0.00027666997630149126, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.42210602283012, 'client_crypto_max_seconds': 4.723681165953167, 'uplink_bytes': 2043693, 'server_homomorphic_aggregate_seconds': 0.13159539306070656, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.098850095993839, 'verification_seconds': '', 'decode_seconds': 0.017337067984044552, 'model_update_seconds': 0.004341382998973131, 'evaluation_seconds': 0.17518623999785632, 'checkpoint_seconds': 0.12320486898534, 'paper_agg_time_seconds': 4.855276559013873, 'online_compute_seconds': 41.676286264904775, 'online_protocol_seconds': 41.676286264904775, 'network_seconds': 'not_measured', 'round_wall_seconds': 52.463315377011895, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.03, 'loss': 0.029}
+2026-12-13 14:18:12 | client 0 sequential train time: 0.7421s
+2026-12-13 14:18:12 | client 1 sequential train time: 0.7099s
+2026-12-13 14:18:12 | client 2 sequential train time: 0.7030s
+2026-12-13 14:18:12 | client 3 sequential train time: 0.7086s
+2026-12-13 14:18:12 | client 4 sequential train time: 0.7213s
+2026-12-13 14:18:12 | client 5 sequential train time: 0.7033s
+2026-12-13 14:18:12 | client 6 sequential train time: 0.7029s
+2026-12-13 14:18:13 | client 7 sequential train time: 0.7267s
+2026-12-13 14:18:17 | [Epoch 33] Server homomorphic aggregation time: 0.1314s
+2026-12-13 14:18:17 | [Epoch 33] Server decrypt/combine time: 4.1278s (standard_decrypt)
+2026-12-13 14:18:17 | [Epoch 33] Decode time: 0.0178s; verification time: 0.0000s
+2026-12-13 14:18:17 | [Epoch 33] Paper Agg Time: 4.9358s
+2026-12-13 14:18:17 | [Epoch 33] Sequential resident clients: 1/8
+2026-12-13 14:18:17 | [Epoch 33] Client encryption max: 4.7844s
+2026-12-13 14:18:17 | ***********Server epoch 33, Clients accuracy:99.19, loss:0.027%***********
+
+2026-12-13 14:18:17 | [Epoch 33] Total sequential round time: 52.8178s
+2026-12-13 14:18:17 | Checkpoint committed for completed epoch 33: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:18:17 | [Epoch 33] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 33, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.717878622119315, 'local_train_max_seconds': 0.742138031986542, 'client_encode_sum_seconds': 0.16168705699965358, 'client_encode_max_seconds': 0.02077989198733121, 'client_encrypt_sum_seconds': 37.46949729206972, 'client_encrypt_max_seconds': 4.784446922014467, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0022097270702943206, 'client_serialize_max_seconds': 0.0004009050317108631, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.63118434906937, 'client_crypto_max_seconds': 4.8043586070416495, 'uplink_bytes': 2043688, 'server_homomorphic_aggregate_seconds': 0.13143779383972287, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.127769901999272, 'verification_seconds': '', 'decode_seconds': 0.01776433305349201, 'model_update_seconds': 0.0044252160005271435, 'evaluation_seconds': 0.1730303739896044, 'checkpoint_seconds': 0.1204724769340828, 'paper_agg_time_seconds': 4.935796400881372, 'online_compute_seconds': 41.91479132103268, 'online_protocol_seconds': 41.91479132103268, 'network_seconds': 'not_measured', 'round_wall_seconds': 52.82036065403372, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.19, 'loss': 0.027}
+2026-12-13 14:19:06 | client 0 sequential train time: 0.8757s
+2026-12-13 14:19:06 | client 1 sequential train time: 0.8970s
+2026-12-13 14:19:06 | client 2 sequential train time: 0.8394s
+2026-12-13 14:19:06 | client 3 sequential train time: 0.8584s
+2026-12-13 14:19:07 | client 4 sequential train time: 0.8505s
+2026-12-13 14:19:07 | client 5 sequential train time: 0.8570s
+2026-12-13 14:19:07 | client 6 sequential train time: 0.8447s
+2026-12-13 14:19:07 | client 7 sequential train time: 0.8361s
+2026-12-13 14:19:11 | [Epoch 34] Server homomorphic aggregation time: 0.1315s
+2026-12-13 14:19:11 | [Epoch 34] Server decrypt/combine time: 4.0971s (standard_decrypt)
+2026-12-13 14:19:11 | [Epoch 34] Decode time: 0.0176s; verification time: 0.0000s
+2026-12-13 14:19:11 | [Epoch 34] Paper Agg Time: 4.9506s
+2026-12-13 14:19:11 | [Epoch 34] Sequential resident clients: 1/8
+2026-12-13 14:19:11 | [Epoch 34] Client encryption max: 4.7982s
+2026-12-13 14:19:11 | ***********Server epoch 34, Clients accuracy:99.07000000000001, loss:0.029%***********
+
+2026-12-13 14:19:11 | [Epoch 34] Total sequential round time: 54.2805s
+2026-12-13 14:19:11 | Checkpoint committed for completed epoch 34: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:19:11 | [Epoch 34] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 34, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.858912705210969, 'local_train_max_seconds': 0.8969970230245963, 'client_encode_sum_seconds': 0.16558280598837882, 'client_encode_max_seconds': 0.021372691029682755, 'client_encrypt_sum_seconds': 37.87376478605438, 'client_encrypt_max_seconds': 4.798235916998237, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021985810017213225, 'client_serialize_max_seconds': 0.0004200830589979887, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.03934759204276, 'client_crypto_max_seconds': 4.819062839960679, 'uplink_bytes': 2043677, 'server_homomorphic_aggregate_seconds': 0.13150545000098646, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.097075121942908, 'verification_seconds': '', 'decode_seconds': 0.01759048504754901, 'model_update_seconds': 0.004443129058927298, 'evaluation_seconds': 0.1644525839947164, 'checkpoint_seconds': 0.1234209859976545, 'paper_agg_time_seconds': 4.950568289961666, 'online_compute_seconds': 42.29216035909485, 'online_protocol_seconds': 42.29216035909485, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.28324542695191, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.07000000000001, 'loss': 0.029}
+2026-12-13 14:19:59 | client 0 sequential train time: 0.7521s
+2026-12-13 14:19:59 | client 1 sequential train time: 0.7298s
+2026-12-13 14:19:59 | client 2 sequential train time: 0.7083s
+2026-12-13 14:19:59 | client 3 sequential train time: 0.7131s
+2026-12-13 14:20:00 | client 4 sequential train time: 0.7034s
+2026-12-13 14:20:00 | client 5 sequential train time: 0.6970s
+2026-12-13 14:20:00 | client 6 sequential train time: 0.6994s
+2026-12-13 14:20:00 | client 7 sequential train time: 0.7000s
+2026-12-13 14:20:05 | [Epoch 35] Server homomorphic aggregation time: 0.1314s
+2026-12-13 14:20:05 | [Epoch 35] Server decrypt/combine time: 4.2551s (standard_decrypt)
+2026-12-13 14:20:05 | [Epoch 35] Decode time: 0.0174s; verification time: 0.0000s
+2026-12-13 14:20:05 | [Epoch 35] Paper Agg Time: 5.0009s
+2026-12-13 14:20:05 | [Epoch 35] Sequential resident clients: 1/8
+2026-12-13 14:20:05 | [Epoch 35] Client encryption max: 4.8495s
+2026-12-13 14:20:05 | ***********Server epoch 35, Clients accuracy:99.11999999999999, loss:0.028%***********
+
+2026-12-13 14:20:05 | [Epoch 35] Total sequential round time: 52.9873s
+2026-12-13 14:20:05 | Checkpoint committed for completed epoch 35: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:20:05 | [Epoch 35] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 35, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.703105588094331, 'local_train_max_seconds': 0.7521301379892975, 'client_encode_sum_seconds': 0.1616434050956741, 'client_encode_max_seconds': 0.02049753093160689, 'client_encrypt_sum_seconds': 37.50791558390483, 'client_encrypt_max_seconds': 4.8495337419444695, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0024494179524481297, 'client_serialize_max_seconds': 0.0004230770282447338, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.66955898900051, 'client_crypto_max_seconds': 4.869476767024025, 'uplink_bytes': 2043688, 'server_homomorphic_aggregate_seconds': 0.13141354313120246, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.255070393090136, 'verification_seconds': '', 'decode_seconds': 0.01737242506351322, 'model_update_seconds': 0.004738232004456222, 'evaluation_seconds': 0.16707055096048862, 'checkpoint_seconds': 0.13109182589687407, 'paper_agg_time_seconds': 5.000890310155228, 'online_compute_seconds': 42.08060300024226, 'online_protocol_seconds': 42.08060300024226, 'network_seconds': 'not_measured', 'round_wall_seconds': 52.98975461802911, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.11999999999999, 'loss': 0.028}
+2026-12-13 14:20:54 | client 0 sequential train time: 0.8465s
+2026-12-13 14:20:54 | client 1 sequential train time: 0.8833s
+2026-12-13 14:20:54 | client 2 sequential train time: 0.8416s
+2026-12-13 14:20:54 | client 3 sequential train time: 0.8496s
+2026-12-13 14:20:54 | client 4 sequential train time: 0.8317s
+2026-12-13 14:20:55 | client 5 sequential train time: 0.8400s
+2026-12-13 14:20:55 | client 6 sequential train time: 0.8468s
+2026-12-13 14:20:55 | client 7 sequential train time: 0.8487s
+2026-12-13 14:21:00 | [Epoch 36] Server homomorphic aggregation time: 0.1318s
+2026-12-13 14:21:00 | [Epoch 36] Server decrypt/combine time: 4.2328s (standard_decrypt)
+2026-12-13 14:21:00 | [Epoch 36] Decode time: 0.0178s; verification time: 0.0000s
+2026-12-13 14:21:00 | [Epoch 36] Paper Agg Time: 5.0409s
+2026-12-13 14:21:00 | [Epoch 36] Sequential resident clients: 1/8
+2026-12-13 14:21:00 | [Epoch 36] Client encryption max: 4.8885s
+2026-12-13 14:21:00 | ***********Server epoch 36, Clients accuracy:99.11999999999999, loss:0.028%***********
+
+2026-12-13 14:21:00 | [Epoch 36] Total sequential round time: 54.8568s
+2026-12-13 14:21:00 | Checkpoint committed for completed epoch 36: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:21:00 | [Epoch 36] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 36, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.7881959431106225, 'local_train_max_seconds': 0.8832865089643747, 'client_encode_sum_seconds': 0.16478828934486955, 'client_encode_max_seconds': 0.020901596057228744, 'client_encrypt_sum_seconds': 38.20887790201232, 'client_encrypt_max_seconds': 4.888497325940989, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0019763901364058256, 'client_serialize_max_seconds': 0.0002641320461407304, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.37366619135719, 'client_crypto_max_seconds': 4.909154493943788, 'uplink_bytes': 2043694, 'server_homomorphic_aggregate_seconds': 0.1317553010303527, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.232824226026423, 'verification_seconds': '', 'decode_seconds': 0.017793408944271505, 'model_update_seconds': 0.004735814989544451, 'evaluation_seconds': 0.1725351329660043, 'checkpoint_seconds': 0.12754450796637684, 'paper_agg_time_seconds': 5.040909794974141, 'online_compute_seconds': 42.762751332484186, 'online_protocol_seconds': 42.762751332484186, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.859443660010584, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.11999999999999, 'loss': 0.028}
+2026-12-13 14:21:48 | client 0 sequential train time: 0.7341s
+2026-12-13 14:21:48 | client 1 sequential train time: 0.7783s
+2026-12-13 14:21:48 | client 2 sequential train time: 0.7201s
+2026-12-13 14:21:48 | client 3 sequential train time: 0.7216s
+2026-12-13 14:21:48 | client 4 sequential train time: 0.7004s
+2026-12-13 14:21:48 | client 5 sequential train time: 0.6968s
+2026-12-13 14:21:48 | client 6 sequential train time: 0.7005s
+2026-12-13 14:21:48 | client 7 sequential train time: 0.6930s
+2026-12-13 14:21:53 | [Epoch 37] Server homomorphic aggregation time: 0.1315s
+2026-12-13 14:21:53 | [Epoch 37] Server decrypt/combine time: 4.2296s (standard_decrypt)
+2026-12-13 14:21:53 | [Epoch 37] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:21:53 | [Epoch 37] Paper Agg Time: 5.0574s
+2026-12-13 14:21:53 | [Epoch 37] Sequential resident clients: 1/8
+2026-12-13 14:21:53 | [Epoch 37] Client encryption max: 4.9056s
+2026-12-13 14:21:53 | ***********Server epoch 37, Clients accuracy:99.08, loss:0.027%***********
+
+2026-12-13 14:21:53 | [Epoch 37] Total sequential round time: 53.4507s
+2026-12-13 14:21:53 | Checkpoint committed for completed epoch 37: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:21:53 | [Epoch 37] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 37, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.7447932491777465, 'local_train_max_seconds': 0.7782873180694878, 'client_encode_sum_seconds': 0.16219323105178773, 'client_encode_max_seconds': 0.020450916956178844, 'client_encrypt_sum_seconds': 37.93790107103996, 'client_encrypt_max_seconds': 4.905633305897936, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0024598409654572606, 'client_serialize_max_seconds': 0.00042535993270576, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.10009430209175, 'client_crypto_max_seconds': 4.925873051979579, 'uplink_bytes': 2043691, 'server_homomorphic_aggregate_seconds': 0.1315282181603834, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.229555197991431, 'verification_seconds': '', 'decode_seconds': 0.017515511019155383, 'model_update_seconds': 0.004427949897944927, 'evaluation_seconds': 0.16634863603394479, 'checkpoint_seconds': 0.12428725289646536, 'paper_agg_time_seconds': 5.057401270139962, 'online_compute_seconds': 42.48558102012612, 'online_protocol_seconds': 42.48558102012612, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.45331748400349, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.08, 'loss': 0.027}
+2026-12-13 14:22:42 | client 0 sequential train time: 0.8769s
+2026-12-13 14:22:42 | client 1 sequential train time: 0.8370s
+2026-12-13 14:22:42 | client 2 sequential train time: 0.8355s
+2026-12-13 14:22:42 | client 3 sequential train time: 0.8286s
+2026-12-13 14:22:42 | client 4 sequential train time: 0.8458s
+2026-12-13 14:22:42 | client 5 sequential train time: 0.8254s
+2026-12-13 14:22:43 | client 6 sequential train time: 0.8381s
+2026-12-13 14:22:43 | client 7 sequential train time: 0.8391s
+2026-12-13 14:22:47 | [Epoch 38] Server homomorphic aggregation time: 0.1316s
+2026-12-13 14:22:47 | [Epoch 38] Server decrypt/combine time: 4.1039s (standard_decrypt)
+2026-12-13 14:22:47 | [Epoch 38] Decode time: 0.0176s; verification time: 0.0000s
+2026-12-13 14:22:47 | [Epoch 38] Paper Agg Time: 5.0523s
+2026-12-13 14:22:47 | [Epoch 38] Sequential resident clients: 1/8
+2026-12-13 14:22:47 | [Epoch 38] Client encryption max: 4.9000s
+2026-12-13 14:22:47 | ***********Server epoch 38, Clients accuracy:99.1, loss:0.028%***********
+
+2026-12-13 14:22:47 | [Epoch 38] Total sequential round time: 54.0352s
+2026-12-13 14:22:47 | Checkpoint committed for completed epoch 38: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:22:47 | [Epoch 38] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 38, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.726470964495093, 'local_train_max_seconds': 0.8769357058918104, 'client_encode_sum_seconds': 0.16361442301422358, 'client_encode_max_seconds': 0.02067091199569404, 'client_encrypt_sum_seconds': 37.76746966096107, 'client_encrypt_max_seconds': 4.900049770949408, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.001925250981003046, 'client_serialize_max_seconds': 0.00025102298241108656, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.93108408397529, 'client_crypto_max_seconds': 4.920680491952226, 'uplink_bytes': 2043681, 'server_homomorphic_aggregate_seconds': 0.13161509484052658, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.103898575063795, 'verification_seconds': '', 'decode_seconds': 0.017624474014155567, 'model_update_seconds': 0.004533782950602472, 'evaluation_seconds': 0.1680116989882663, 'checkpoint_seconds': 0.12514016090426594, 'paper_agg_time_seconds': 5.052295586792752, 'online_compute_seconds': 42.190681261825375, 'online_protocol_seconds': 42.190681261825375, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.03780182392802, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.1, 'loss': 0.028}
+2026-12-13 14:23:36 | client 0 sequential train time: 0.8678s
+2026-12-13 14:23:36 | client 1 sequential train time: 0.8229s
+2026-12-13 14:23:36 | client 2 sequential train time: 0.8118s
+2026-12-13 14:23:37 | client 3 sequential train time: 0.8142s
+2026-12-13 14:23:37 | client 4 sequential train time: 0.8224s
+2026-12-13 14:23:37 | client 5 sequential train time: 0.8293s
+2026-12-13 14:23:37 | client 6 sequential train time: 0.8521s
+2026-12-13 14:23:37 | client 7 sequential train time: 0.8369s
+2026-12-13 14:23:42 | [Epoch 39] Server homomorphic aggregation time: 0.1313s
+2026-12-13 14:23:42 | [Epoch 39] Server decrypt/combine time: 4.1251s (standard_decrypt)
+2026-12-13 14:23:42 | [Epoch 39] Decode time: 0.0176s; verification time: 0.0000s
+2026-12-13 14:23:42 | [Epoch 39] Paper Agg Time: 5.1059s
+2026-12-13 14:23:42 | [Epoch 39] Sequential resident clients: 1/8
+2026-12-13 14:23:42 | [Epoch 39] Client encryption max: 4.9538s
+2026-12-13 14:23:42 | ***********Server epoch 39, Clients accuracy:99.19, loss:0.026%***********
+
+2026-12-13 14:23:42 | [Epoch 39] Total sequential round time: 54.2687s
+2026-12-13 14:23:42 | Checkpoint committed for completed epoch 39: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:23:42 | [Epoch 39] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 39, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.65742466179654, 'local_train_max_seconds': 0.8677577679045498, 'client_encode_sum_seconds': 0.16620569094084203, 'client_encode_max_seconds': 0.02107865794096142, 'client_encrypt_sum_seconds': 37.930205468903296, 'client_encrypt_max_seconds': 4.9538266729796305, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002474761102348566, 'client_serialize_max_seconds': 0.00042871199548244476, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.09641115984414, 'client_crypto_max_seconds': 4.974619122920558, 'uplink_bytes': 2043684, 'server_homomorphic_aggregate_seconds': 0.13132598984520882, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.12511382100638, 'verification_seconds': '', 'decode_seconds': 0.017639880068600178, 'model_update_seconds': 0.004539211047813296, 'evaluation_seconds': 0.20529406494461, 'checkpoint_seconds': 0.12619113095570356, 'paper_agg_time_seconds': 5.105945112765767, 'online_compute_seconds': 42.37750482291449, 'online_protocol_seconds': 42.37750482291449, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.27130199794192, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.19, 'loss': 0.026}
+2026-12-13 14:24:29 | client 0 sequential train time: 0.7413s
+2026-12-13 14:24:30 | client 1 sequential train time: 0.6989s
+2026-12-13 14:24:30 | client 2 sequential train time: 0.7092s
+2026-12-13 14:24:30 | client 3 sequential train time: 0.7024s
+2026-12-13 14:24:30 | client 4 sequential train time: 0.7429s
+2026-12-13 14:24:30 | client 5 sequential train time: 0.7033s
+2026-12-13 14:24:30 | client 6 sequential train time: 0.7046s
+2026-12-13 14:24:30 | client 7 sequential train time: 0.7173s
+2026-12-13 14:24:35 | [Epoch 40] Server homomorphic aggregation time: 0.1315s
+2026-12-13 14:24:35 | [Epoch 40] Server decrypt/combine time: 4.1184s (standard_decrypt)
+2026-12-13 14:24:35 | [Epoch 40] Decode time: 0.0176s; verification time: 0.0000s
+2026-12-13 14:24:35 | [Epoch 40] Paper Agg Time: 5.1297s
+2026-12-13 14:24:35 | [Epoch 40] Sequential resident clients: 1/8
+2026-12-13 14:24:35 | [Epoch 40] Client encryption max: 4.9779s
+2026-12-13 14:24:35 | ***********Server epoch 40, Clients accuracy:99.16, loss:0.027%***********
+
+2026-12-13 14:24:35 | [Epoch 40] Total sequential round time: 53.1698s
+2026-12-13 14:24:35 | Checkpoint committed for completed epoch 40: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:24:35 | [Epoch 40] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 40, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.719941871822812, 'local_train_max_seconds': 0.7428565749432892, 'client_encode_sum_seconds': 0.16189346800092608, 'client_encode_max_seconds': 0.02043021994177252, 'client_encrypt_sum_seconds': 37.80551010812633, 'client_encrypt_max_seconds': 4.977911797934212, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002152167959138751, 'client_serialize_max_seconds': 0.00041144806891679764, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.96740357612725, 'client_crypto_max_seconds': 4.998242002911866, 'uplink_bytes': 2043692, 'server_homomorphic_aggregate_seconds': 0.13145366008393466, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.1184066699352115, 'verification_seconds': '', 'decode_seconds': 0.01763293007388711, 'model_update_seconds': 0.00455002102535218, 'evaluation_seconds': 0.17656492197420448, 'checkpoint_seconds': 0.12869768997188658, 'paper_agg_time_seconds': 5.1296956629958, 'online_compute_seconds': 42.24159902520478, 'online_protocol_seconds': 42.24159902520478, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.172422870993614, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.16, 'loss': 0.027}
+2026-12-13 14:25:23 | client 0 sequential train time: 0.7707s
+2026-12-13 14:25:23 | client 1 sequential train time: 0.7262s
+2026-12-13 14:25:23 | client 2 sequential train time: 0.7058s
+2026-12-13 14:25:23 | client 3 sequential train time: 0.7363s
+2026-12-13 14:25:23 | client 4 sequential train time: 0.7127s
+2026-12-13 14:25:24 | client 5 sequential train time: 0.7134s
+2026-12-13 14:25:24 | client 6 sequential train time: 0.6965s
+2026-12-13 14:25:24 | client 7 sequential train time: 0.6997s
+2026-12-13 14:25:28 | [Epoch 41] Server homomorphic aggregation time: 0.1315s
+2026-12-13 14:25:28 | [Epoch 41] Server decrypt/combine time: 4.1508s (standard_decrypt)
+2026-12-13 14:25:28 | [Epoch 41] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:25:28 | [Epoch 41] Paper Agg Time: 5.0180s
+2026-12-13 14:25:28 | [Epoch 41] Sequential resident clients: 1/8
+2026-12-13 14:25:28 | [Epoch 41] Client encryption max: 4.8663s
+2026-12-13 14:25:28 | ***********Server epoch 41, Clients accuracy:99.13, loss:0.027%***********
+
+2026-12-13 14:25:28 | [Epoch 41] Total sequential round time: 53.4314s
+2026-12-13 14:25:28 | Checkpoint committed for completed epoch 41: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:25:28 | [Epoch 41] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 41, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.761312531074509, 'local_train_max_seconds': 0.7706569549627602, 'client_encode_sum_seconds': 0.16375023871660233, 'client_encode_max_seconds': 0.022734861937351525, 'client_encrypt_sum_seconds': 37.91647690185346, 'client_encrypt_max_seconds': 4.866315201972611, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0022424747003242373, 'client_serialize_max_seconds': 0.00041093199979513884, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.08022714057006, 'client_crypto_max_seconds': 4.886561295948923, 'uplink_bytes': 2043691, 'server_homomorphic_aggregate_seconds': 0.13147692882921547, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.150783593999222, 'verification_seconds': '', 'decode_seconds': 0.01754823897499591, 'model_update_seconds': 0.004446336999535561, 'evaluation_seconds': 0.1686901820357889, 'checkpoint_seconds': 0.12654246611054987, 'paper_agg_time_seconds': 5.018038224778138, 'online_compute_seconds': 42.38672471407335, 'online_protocol_seconds': 42.38672471407335, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.43390020204242, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.13, 'loss': 0.027}
+2026-12-13 14:26:16 | client 0 sequential train time: 0.7448s
+2026-12-13 14:26:16 | client 1 sequential train time: 0.7054s
+2026-12-13 14:26:16 | client 2 sequential train time: 0.7064s
+2026-12-13 14:26:16 | client 3 sequential train time: 0.7154s
+2026-12-13 14:26:16 | client 4 sequential train time: 0.7090s
+2026-12-13 14:26:16 | client 5 sequential train time: 0.7124s
+2026-12-13 14:26:16 | client 6 sequential train time: 0.7021s
+2026-12-13 14:26:17 | client 7 sequential train time: 0.7097s
+2026-12-13 14:26:21 | [Epoch 42] Server homomorphic aggregation time: 0.1316s
+2026-12-13 14:26:21 | [Epoch 42] Server decrypt/combine time: 4.1735s (standard_decrypt)
+2026-12-13 14:26:21 | [Epoch 42] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:26:21 | [Epoch 42] Paper Agg Time: 4.9033s
+2026-12-13 14:26:21 | [Epoch 42] Sequential resident clients: 1/8
+2026-12-13 14:26:21 | [Epoch 42] Client encryption max: 4.7514s
+2026-12-13 14:26:21 | ***********Server epoch 42, Clients accuracy:99.17, loss:0.026%***********
+
+2026-12-13 14:26:21 | [Epoch 42] Total sequential round time: 52.6594s
+2026-12-13 14:26:21 | Checkpoint committed for completed epoch 42: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:26:21 | [Epoch 42] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 42, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.705149973859079, 'local_train_max_seconds': 0.744801391963847, 'client_encode_sum_seconds': 0.16001184307970107, 'client_encode_max_seconds': 0.020352102001197636, 'client_encrypt_sum_seconds': 37.193901924882084, 'client_encrypt_max_seconds': 4.751387141994201, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021530671510845423, 'client_serialize_max_seconds': 0.0003416080726310611, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.353913767961785, 'client_crypto_max_seconds': 4.771656583063304, 'uplink_bytes': 2043677, 'server_homomorphic_aggregate_seconds': 0.13162254821509123, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.1735208299942315, 'verification_seconds': '', 'decode_seconds': 0.017526220995932817, 'model_update_seconds': 0.004497927031479776, 'evaluation_seconds': 0.17720533593092114, 'checkpoint_seconds': 0.12476731091737747, 'paper_agg_time_seconds': 4.903279131278396, 'online_compute_seconds': 41.683234361349605, 'online_protocol_seconds': 41.683234361349605, 'network_seconds': 'not_measured', 'round_wall_seconds': 52.66190906299744, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.17, 'loss': 0.026}
+2026-12-13 14:27:10 | client 0 sequential train time: 0.8854s
+2026-12-13 14:27:10 | client 1 sequential train time: 0.8295s
+2026-12-13 14:27:10 | client 2 sequential train time: 0.8298s
+2026-12-13 14:27:10 | client 3 sequential train time: 0.8115s
+2026-12-13 14:27:11 | client 4 sequential train time: 0.8070s
+2026-12-13 14:27:11 | client 5 sequential train time: 0.8260s
+2026-12-13 14:27:11 | client 6 sequential train time: 0.8472s
+2026-12-13 14:27:11 | client 7 sequential train time: 0.8084s
+2026-12-13 14:27:15 | [Epoch 43] Server homomorphic aggregation time: 0.1319s
+2026-12-13 14:27:15 | [Epoch 43] Server decrypt/combine time: 4.1684s (standard_decrypt)
+2026-12-13 14:27:15 | [Epoch 43] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:27:15 | [Epoch 43] Paper Agg Time: 5.0178s
+2026-12-13 14:27:15 | [Epoch 43] Sequential resident clients: 1/8
+2026-12-13 14:27:15 | [Epoch 43] Client encryption max: 4.8651s
+2026-12-13 14:27:15 | ***********Server epoch 43, Clients accuracy:99.24, loss:0.026%***********
+
+2026-12-13 14:27:15 | [Epoch 43] Total sequential round time: 54.2063s
+2026-12-13 14:27:15 | Checkpoint committed for completed epoch 43: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:27:15 | [Epoch 43] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 43, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.644894161843695, 'local_train_max_seconds': 0.8853637370048091, 'client_encode_sum_seconds': 0.16590316407382488, 'client_encode_max_seconds': 0.020879085990600288, 'client_encrypt_sum_seconds': 37.78531098028179, 'client_encrypt_max_seconds': 4.865054987021722, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0020201558945700526, 'client_serialize_max_seconds': 0.0002706149825826287, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.95121414435562, 'client_crypto_max_seconds': 4.8858690951019526, 'uplink_bytes': 2043691, 'server_homomorphic_aggregate_seconds': 0.13193217269144952, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.168442739988677, 'verification_seconds': '', 'decode_seconds': 0.017450460931286216, 'model_update_seconds': 0.00446282303892076, 'evaluation_seconds': 0.17635494004935026, 'checkpoint_seconds': 0.12188033701386303, 'paper_agg_time_seconds': 5.017801267793402, 'online_compute_seconds': 42.27552249690052, 'online_protocol_seconds': 42.27552249690052, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.20887522993144, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.24, 'loss': 0.026}
+2026-12-13 14:28:05 | client 0 sequential train time: 0.8840s
+2026-12-13 14:28:05 | client 1 sequential train time: 0.8366s
+2026-12-13 14:28:05 | client 2 sequential train time: 0.8826s
+2026-12-13 14:28:05 | client 3 sequential train time: 0.8295s
+2026-12-13 14:28:05 | client 4 sequential train time: 0.8969s
+2026-12-13 14:28:05 | client 5 sequential train time: 0.8444s
+2026-12-13 14:28:05 | client 6 sequential train time: 0.8637s
+2026-12-13 14:28:05 | client 7 sequential train time: 0.8282s
+2026-12-13 14:28:10 | [Epoch 44] Server homomorphic aggregation time: 0.1317s
+2026-12-13 14:28:10 | [Epoch 44] Server decrypt/combine time: 4.1114s (standard_decrypt)
+2026-12-13 14:28:10 | [Epoch 44] Decode time: 0.0208s; verification time: 0.0000s
+2026-12-13 14:28:10 | [Epoch 44] Paper Agg Time: 5.2787s
+2026-12-13 14:28:10 | [Epoch 44] Sequential resident clients: 1/8
+2026-12-13 14:28:10 | [Epoch 44] Client encryption max: 5.1267s
+2026-12-13 14:28:10 | ***********Server epoch 44, Clients accuracy:99.2, loss:0.026%***********
+
+2026-12-13 14:28:10 | [Epoch 44] Total sequential round time: 54.5509s
+2026-12-13 14:28:10 | Checkpoint committed for completed epoch 44: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:28:10 | [Epoch 44] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 44, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.865952353226021, 'local_train_max_seconds': 0.8969123080605641, 'client_encode_sum_seconds': 0.1628209789050743, 'client_encode_max_seconds': 0.020645624957978725, 'client_encrypt_sum_seconds': 37.96932661603205, 'client_encrypt_max_seconds': 5.126683279057033, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002553153783082962, 'client_serialize_max_seconds': 0.00043282099068164825, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 38.13214759493712, 'client_crypto_max_seconds': 5.147040718002245, 'uplink_bytes': 2043686, 'server_homomorphic_aggregate_seconds': 0.1316726297372952, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.1114109880290926, 'verification_seconds': '', 'decode_seconds': 0.020766259054653347, 'model_update_seconds': 0.0048792819725349545, 'evaluation_seconds': 0.19896210497245193, 'checkpoint_seconds': 0.14642524404916912, 'paper_agg_time_seconds': 5.27871334773954, 'online_compute_seconds': 42.40342990751378, 'online_protocol_seconds': 42.40342990751378, 'network_seconds': 'not_measured', 'round_wall_seconds': 54.55409846804105, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.2, 'loss': 0.026}
+2026-12-13 14:28:58 | client 0 sequential train time: 0.7638s
+2026-12-13 14:28:58 | client 1 sequential train time: 0.7177s
+2026-12-13 14:28:58 | client 2 sequential train time: 0.7212s
+2026-12-13 14:28:58 | client 3 sequential train time: 0.7811s
+2026-12-13 14:28:59 | client 4 sequential train time: 0.7271s
+2026-12-13 14:28:59 | client 5 sequential train time: 0.7358s
+2026-12-13 14:28:59 | client 6 sequential train time: 0.7198s
+2026-12-13 14:28:59 | client 7 sequential train time: 0.7260s
+2026-12-13 14:29:03 | [Epoch 45] Server homomorphic aggregation time: 0.1313s
+2026-12-13 14:29:03 | [Epoch 45] Server decrypt/combine time: 4.1206s (standard_decrypt)
+2026-12-13 14:29:03 | [Epoch 45] Decode time: 0.0174s; verification time: 0.0000s
+2026-12-13 14:29:03 | [Epoch 45] Paper Agg Time: 4.9416s
+2026-12-13 14:29:03 | [Epoch 45] Sequential resident clients: 1/8
+2026-12-13 14:29:03 | [Epoch 45] Client encryption max: 4.7901s
+2026-12-13 14:29:03 | ***********Server epoch 45, Clients accuracy:99.2, loss:0.026%***********
+
+2026-12-13 14:29:03 | [Epoch 45] Total sequential round time: 53.2424s
+2026-12-13 14:29:03 | Checkpoint committed for completed epoch 45: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:29:03 | [Epoch 45] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 45, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.892516355146654, 'local_train_max_seconds': 0.7810787210473791, 'client_encode_sum_seconds': 0.16205039189662784, 'client_encode_max_seconds': 0.02158092998433858, 'client_encrypt_sum_seconds': 37.65936869988218, 'client_encrypt_max_seconds': 4.790061118896119, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.002362143248319626, 'client_serialize_max_seconds': 0.0004313300596550107, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.82141909177881, 'client_crypto_max_seconds': 4.810273036942817, 'uplink_bytes': 2043683, 'server_homomorphic_aggregate_seconds': 0.13130702602211386, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.12061793601606, 'verification_seconds': '', 'decode_seconds': 0.017444732948206365, 'model_update_seconds': 0.0043980610789731145, 'evaluation_seconds': 0.1906754330266267, 'checkpoint_seconds': 0.12119373015593737, 'paper_agg_time_seconds': 4.941580062964931, 'online_compute_seconds': 42.09754899109248, 'online_protocol_seconds': 42.09754899109248, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.2452569269808, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.2, 'loss': 0.026}
+2026-12-13 14:29:51 | client 0 sequential train time: 0.8348s
+2026-12-13 14:29:51 | client 1 sequential train time: 0.7660s
+2026-12-13 14:29:51 | client 2 sequential train time: 0.7333s
+2026-12-13 14:29:52 | client 3 sequential train time: 0.7302s
+2026-12-13 14:29:52 | client 4 sequential train time: 0.7323s
+2026-12-13 14:29:52 | client 5 sequential train time: 0.7454s
+2026-12-13 14:29:52 | client 6 sequential train time: 0.7516s
+2026-12-13 14:29:52 | client 7 sequential train time: 0.7629s
+2026-12-13 14:29:57 | [Epoch 46] Server homomorphic aggregation time: 0.1315s
+2026-12-13 14:29:57 | [Epoch 46] Server decrypt/combine time: 4.0946s (standard_decrypt)
+2026-12-13 14:29:57 | [Epoch 46] Decode time: 0.0176s; verification time: 0.0000s
+2026-12-13 14:29:57 | [Epoch 46] Paper Agg Time: 4.8787s
+2026-12-13 14:29:57 | [Epoch 46] Sequential resident clients: 1/8
+2026-12-13 14:29:57 | [Epoch 46] Client encryption max: 4.7274s
+2026-12-13 14:29:57 | ***********Server epoch 46, Clients accuracy:99.21, loss:0.026%***********
+
+2026-12-13 14:29:57 | [Epoch 46] Total sequential round time: 53.0341s
+2026-12-13 14:29:57 | Checkpoint committed for completed epoch 46: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:29:57 | [Epoch 46] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 46, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.0564317390089855, 'local_train_max_seconds': 0.8347559500252828, 'client_encode_sum_seconds': 0.16155578813049942, 'client_encode_max_seconds': 0.021106700995005667, 'client_encrypt_sum_seconds': 37.381736041978, 'client_encrypt_max_seconds': 4.72744946309831, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021874740486964583, 'client_serialize_max_seconds': 0.0004056110046803951, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.5432918301085, 'client_crypto_max_seconds': 4.747253291076049, 'uplink_bytes': 2043687, 'server_homomorphic_aggregate_seconds': 0.13145337474998087, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.094591091037728, 'verification_seconds': '', 'decode_seconds': 0.01764674298465252, 'model_update_seconds': 0.0044428190449252725, 'evaluation_seconds': 0.1769683719612658, 'checkpoint_seconds': 0.12317944201640785, 'paper_agg_time_seconds': 4.87870666582603, 'online_compute_seconds': 41.793613331974484, 'online_protocol_seconds': 41.793613331974484, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.036665720981546, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.21, 'loss': 0.026}
+2026-12-13 14:30:45 | client 0 sequential train time: 0.8829s
+2026-12-13 14:30:45 | client 1 sequential train time: 0.8347s
+2026-12-13 14:30:45 | client 2 sequential train time: 0.8286s
+2026-12-13 14:30:45 | client 3 sequential train time: 0.8097s
+2026-12-13 14:30:45 | client 4 sequential train time: 0.8115s
+2026-12-13 14:30:45 | client 5 sequential train time: 0.8572s
+2026-12-13 14:30:46 | client 6 sequential train time: 0.8524s
+2026-12-13 14:30:46 | client 7 sequential train time: 0.8344s
+2026-12-13 14:30:50 | [Epoch 47] Server homomorphic aggregation time: 0.1313s
+2026-12-13 14:30:50 | [Epoch 47] Server decrypt/combine time: 4.1232s (standard_decrypt)
+2026-12-13 14:30:50 | [Epoch 47] Decode time: 0.0175s; verification time: 0.0000s
+2026-12-13 14:30:50 | [Epoch 47] Paper Agg Time: 4.8854s
+2026-12-13 14:30:50 | [Epoch 47] Sequential resident clients: 1/8
+2026-12-13 14:30:50 | [Epoch 47] Client encryption max: 4.7335s
+2026-12-13 14:30:50 | ***********Server epoch 47, Clients accuracy:99.26, loss:0.026%***********
+
+2026-12-13 14:30:50 | [Epoch 47] Total sequential round time: 53.5836s
+2026-12-13 14:30:50 | Checkpoint committed for completed epoch 47: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:30:50 | [Epoch 47] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 47, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.711473978124559, 'local_train_max_seconds': 0.8829369350569323, 'client_encode_sum_seconds': 0.16123291687108576, 'client_encode_max_seconds': 0.02056350896600634, 'client_encrypt_sum_seconds': 37.266402453999035, 'client_encrypt_max_seconds': 4.733481244998984, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0021915422985330224, 'client_serialize_max_seconds': 0.00032052304595708847, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.42763537087012, 'client_crypto_max_seconds': 4.75404475396499, 'uplink_bytes': 2043685, 'server_homomorphic_aggregate_seconds': 0.13131822005379945, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.123203019960783, 'verification_seconds': '', 'decode_seconds': 0.017534321057610214, 'model_update_seconds': 0.004536619991995394, 'evaluation_seconds': 0.1697156340815127, 'checkpoint_seconds': 0.12447582499589771, 'paper_agg_time_seconds': 4.88536297401879, 'online_compute_seconds': 41.70641909423284, 'online_protocol_seconds': 41.70641909423284, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.58622891001869, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.26, 'loss': 0.026}
+2026-12-13 14:31:38 | client 0 sequential train time: 0.7531s
+2026-12-13 14:31:38 | client 1 sequential train time: 0.7127s
+2026-12-13 14:31:38 | client 2 sequential train time: 0.7388s
+2026-12-13 14:31:38 | client 3 sequential train time: 0.6928s
+2026-12-13 14:31:38 | client 4 sequential train time: 0.6976s
+2026-12-13 14:31:39 | client 5 sequential train time: 0.6936s
+2026-12-13 14:31:39 | client 6 sequential train time: 0.6839s
+2026-12-13 14:31:39 | client 7 sequential train time: 0.6859s
+2026-12-13 14:31:43 | [Epoch 48] Server homomorphic aggregation time: 0.1313s
+2026-12-13 14:31:43 | [Epoch 48] Server decrypt/combine time: 4.2099s (standard_decrypt)
+2026-12-13 14:31:43 | [Epoch 48] Decode time: 0.0180s; verification time: 0.0000s
+2026-12-13 14:31:43 | [Epoch 48] Paper Agg Time: 4.9221s
+2026-12-13 14:31:43 | [Epoch 48] Sequential resident clients: 1/8
+2026-12-13 14:31:43 | [Epoch 48] Client encryption max: 4.7705s
+2026-12-13 14:31:43 | ***********Server epoch 48, Clients accuracy:99.22, loss:0.026%***********
+
+2026-12-13 14:31:43 | [Epoch 48] Total sequential round time: 53.0247s
+2026-12-13 14:31:43 | Checkpoint committed for completed epoch 48: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:31:43 | [Epoch 48] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 48, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 5.658280909876339, 'local_train_max_seconds': 0.7530986849451438, 'client_encode_sum_seconds': 0.16054220485966653, 'client_encode_max_seconds': 0.020278385956771672, 'client_encrypt_sum_seconds': 37.64429991703946, 'client_encrypt_max_seconds': 4.770485525019467, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.0019942482467740774, 'client_serialize_max_seconds': 0.000305761001072824, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.80484212189913, 'client_crypto_max_seconds': 4.7907639109762385, 'uplink_bytes': 2043689, 'server_homomorphic_aggregate_seconds': 0.13131425203755498, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.20989144500345, 'verification_seconds': '', 'decode_seconds': 0.017980351927690208, 'model_update_seconds': 0.0046141729690134525, 'evaluation_seconds': 0.16948085906915367, 'checkpoint_seconds': 0.1230752719566226, 'paper_agg_time_seconds': 4.9220781630137935, 'online_compute_seconds': 42.17063659208361, 'online_protocol_seconds': 42.17063659208361, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.02726283099037, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.22, 'loss': 0.026}
+2026-12-13 14:32:32 | client 0 sequential train time: 0.8885s
+2026-12-13 14:32:32 | client 1 sequential train time: 0.8237s
+2026-12-13 14:32:32 | client 2 sequential train time: 0.8468s
+2026-12-13 14:32:32 | client 3 sequential train time: 0.8381s
+2026-12-13 14:32:32 | client 4 sequential train time: 0.8420s
+2026-12-13 14:32:32 | client 5 sequential train time: 0.8301s
+2026-12-13 14:32:32 | client 6 sequential train time: 0.8308s
+2026-12-13 14:32:32 | client 7 sequential train time: 0.8219s
+2026-12-13 14:32:37 | [Epoch 49] Server homomorphic aggregation time: 0.1322s
+2026-12-13 14:32:37 | [Epoch 49] Server decrypt/combine time: 4.1003s (standard_decrypt)
+2026-12-13 14:32:37 | [Epoch 49] Decode time: 0.0178s; verification time: 0.0000s
+2026-12-13 14:32:37 | [Epoch 49] Paper Agg Time: 4.8557s
+2026-12-13 14:32:37 | [Epoch 49] Sequential resident clients: 1/8
+2026-12-13 14:32:37 | [Epoch 49] Client encryption max: 4.7033s
+2026-12-13 14:32:37 | ***********Server epoch 49, Clients accuracy:99.17, loss:0.028%***********
+
+2026-12-13 14:32:37 | [Epoch 49] Total sequential round time: 53.5542s
+2026-12-13 14:32:37 | Checkpoint committed for completed epoch 49: /home/chenmengjia/samp-paper-rerun-20261212/fig3/mnist_batchcrypt_seed42/checkpoints/server.pt
+2026-12-13 14:32:37 | [Epoch 49] Phase timing: {'run_id': 'MNIST_BatchCrypt_20261213_134715', 'epoch': 49, 'dataset': 'MNIST', 'n_clients': 8, 'threshold': '', 'scheme': 'BatchCrypt', 'execution_mode': 'sequential_clients_v1', 'client_threads': 4, 'seed': 42, 'split': 'iid', 'batch_size': 64, 'learning_rate': 0.001, 'device': 'cpu', 'quan_bits': 16, 'quan_alpha': 5.0, 'enc_batch_size': 4096, 'combine_mode': 'standard_decrypt', 'partial_decrypt_mode': 'not_applicable', 'verification_mode': 'not_applicable', 'setup_seconds': 0.0, 'local_train_sum_seconds': 6.721896342234686, 'local_train_max_seconds': 0.8885179089847952, 'client_encode_sum_seconds': 0.16315566189587116, 'client_encode_max_seconds': 0.020770157920196652, 'client_encrypt_sum_seconds': 37.242661470896564, 'client_encrypt_max_seconds': 4.703335994970985, 'client_proof_sum_seconds': 0.0, 'client_proof_max_seconds': 0.0, 'client_serialize_sum_seconds': 0.001977429026737809, 'client_serialize_max_seconds': 0.0002547639887779951, 'client_tag_sum_seconds': 0, 'client_tag_max_seconds': 0.0, 'projections': '', 'member_offset_sum_max_seconds': '', 'client_crypto_sum_seconds': 37.405817132792436, 'client_crypto_max_seconds': 4.723414825974032, 'uplink_bytes': 2043690, 'server_homomorphic_aggregate_seconds': 0.13223957503214478, 'partial_decrypt_seconds': '', 'server_decrypt_or_combine_seconds': 4.1002892759861425, 'verification_seconds': '', 'decode_seconds': 0.017798717017285526, 'model_update_seconds': 0.0046470590168610215, 'evaluation_seconds': 0.16761198197491467, 'checkpoint_seconds': 0.12502792000304908, 'paper_agg_time_seconds': 4.855654401006177, 'online_compute_seconds': 41.66276918887161, 'online_protocol_seconds': 41.66276918887161, 'network_seconds': 'not_measured', 'round_wall_seconds': 53.55706831102725, 'quant_total_values': '', 'quant_clipped_values': '', 'quant_clipped_fraction': '', 'quant_max_abs_input': '', 'quant_effective_alpha': '', 'quant_max_abs_over_alpha': '', 'quantization_step': '', 'quantization_mae': '', 'quantization_rmse': '', 'accuracy': 99.17, 'loss': 0.028}
+2026-12-13 14:32:37 | Accuracy list: [86.57000000000001, 93.58999999999999, 95.02000000000001, 96.17, 96.94, 97.22, 97.41, 97.69, 97.99, 97.92, 98.22999999999999, 98.2, 98.22999999999999, 98.38, 98.36, 98.50999999999999, 98.57000000000001, 98.72, 98.72, 98.82, 98.78, 98.75, 98.83999999999999, 98.87, 98.92, 98.97, 98.94, 98.88, 99.03, 98.98, 98.99, 99.03, 99.03, 99.19, 99.07000000000001, 99.11999999999999, 99.11999999999999, 99.08, 99.1, 99.19, 99.16, 99.13, 99.17, 99.24, 99.2, 99.2, 99.21, 99.26, 99.22, 99.17]%.
+2026-12-13 14:32:37 | Loss list:[0.492, 0.228, 0.161, 0.122, 0.101, 0.088, 0.078, 0.071, 0.064, 0.06, 0.056, 0.052, 0.051, 0.046, 0.046, 0.042, 0.041, 0.039, 0.038, 0.036, 0.037, 0.035, 0.033, 0.033, 0.032, 0.03, 0.03, 0.031, 0.029, 0.03, 0.03, 0.029, 0.029, 0.027, 0.029, 0.028, 0.028, 0.027, 0.028, 0.026, 0.027, 0.027, 0.026, 0.026, 0.026, 0.026, 0.026, 0.026, 0.026, 0.028]
+2026-12-13 14:32:37 | Participate list: [50, 50, 50, 50, 50, 50, 50, 50].
+2026-12-13 14:32:37 | Final End

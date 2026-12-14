@@ -1,0 +1,42 @@
+2026-12-13 04:18:53 | Real threshold mode: three OpenFHE key-holder processes and four witness processes on one physical host.
+2026-12-13 04:18:53 | Crypto setup/key generation time: 1.270261s
+2026-12-13 04:18:53 | Basic information: device cpu, learning rate 0.001, num clients 4, epochs 1,noniid_method dirichlet,            isEnc True,HE_algo bfv,isBatch True,sparsification full, client selection False,topk 0.2, enc_batch_size 4096
+2026-12-13 04:18:54 | training weights: [np.float64(0.25), np.float64(0.25), np.float64(0.25), np.float64(0.25)]
+2026-12-13 04:18:54 | testing weights:[np.float64(0.25), np.float64(0.25), np.float64(0.25), np.float64(0.25)]
+2026-12-13 04:18:54 | client0, train samples 15000,test samples 2500
+2026-12-13 04:18:54 | client1, train samples 15000,test samples 2500
+2026-12-13 04:18:54 | client2, train samples 15000,test samples 2500
+2026-12-13 04:18:54 | client3, train samples 15000,test samples 2500
+2026-12-13 04:18:54 | data split finished!
+2026-12-13 04:18:54 | Batch num:11
+2026-12-13 04:19:04 | id:0,train time:3.0591235160827637
+2026-12-13 04:19:05 | id:0, real OpenFHE BFV encryption time:0.06169468001462519
+2026-12-13 04:19:06 | id:1,train time:1.5228443145751953
+2026-12-13 04:19:06 | id:1, real OpenFHE BFV encryption time:0.0653686510049738
+2026-12-13 04:19:08 | id:2,train time:1.5345149040222168
+2026-12-13 04:19:09 | id:2, real OpenFHE BFV encryption time:0.060235422977712005
+2026-12-13 04:19:11 | id:3,train time:1.4352772235870361
+2026-12-13 04:19:11 | id:3, real OpenFHE BFV encryption time:0.06040841696085408
+2026-12-13 04:19:13 | [Epoch 0] real BFV threshold path: 1.2723s (client encryption max: 0.0654s, certified aggregation/partial/fusion: 1.2070s)
+2026-12-13 04:19:13 | [Epoch 0] real BFV ciphertext uplink: 9473448 bytes; released parties: 3
+2026-12-13 04:19:13 | [Epoch 0] Aggregation time: 1.2297s
+2026-12-13 04:19:13 | server agg: epoch 0.
+2026-12-13 04:19:13 | id:3, real BFV service receive/decode time:0.002384816005360335
+2026-12-13 04:19:13 | id:2, real BFV service receive/decode time:0.002330401970539242
+2026-12-13 04:19:13 | id:0, real BFV service receive/decode time:0.002345882006920874
+2026-12-13 04:19:13 | id:1, real BFV service receive/decode time:0.002575676015112549
+2026-12-13 04:19:13 | client 2 finished!
+2026-12-13 04:19:13 | client 3 finished!
+2026-12-13 04:19:13 | client 0 finished!
+2026-12-13 04:19:13 | client 1 finished!
+2026-12-13 04:19:13 | ***********Server epoch 0, Clients accuracy:96.47%***********
+
+2026-12-13 04:19:13 | time:14.6s
+2026-12-13 04:19:13 | server end!
+2026-12-13 04:19:13 | Total ciphertext size: 9473448 bytes, size list: [9473448].
+2026-12-13 04:19:13 | Accuracy list: [96.47]%.
+2026-12-13 04:19:13 | Loss list:[0.113]
+2026-12-13 04:19:13 | time list:[14.6]s
+2026-12-13 04:19:13 | Participate list: [1, 1, 1, 1].
+2026-12-13 04:19:13 | tmp_len_clusters:[]
+2026-12-13 04:19:14 | Final End

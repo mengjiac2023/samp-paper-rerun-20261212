@@ -1,0 +1,32 @@
+
+===== attempt 1 started 2026-12-13T01:31:16.013506+00:00 =====
+["/home/chenmengjia/.venv-real/bin/python", "-m", "real_threshold.run_protocol_regression", "--output", "/home/chenmengjia/samp-paper-rerun-20261212/attacks/protocol_regression_12seeds/result.json"]
+{
+  "output": "/home/chenmengjia/samp-paper-rerun-20261212/attacks/protocol_regression_12seeds/result.json",
+  "counts": {
+    "legacy_target_ciphertext_recovers_target": {
+      "successes": 12,
+      "trials": 12
+    },
+    "hardened_target_ciphertext_blocked_before_shares": {
+      "successes": 12,
+      "trials": 12
+    },
+    "hardened_aggregate_plus_one_blocked_before_shares": {
+      "successes": 12,
+      "trials": 12
+    },
+    "legacy_public_challenge_orthogonal_forgery_accepts": {
+      "successes": 12,
+      "trials": 12
+    },
+    "hardened_postcommit_challenge_rejects_same_delta": {
+      "successes": 12,
+      "trials": 12
+    },
+    "hardened_honest_transcript_accepts": {
+      "successes": 12,
+      "trials": 12
+    }
+  }
+}

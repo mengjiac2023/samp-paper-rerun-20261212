@@ -1,0 +1,35 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-real/bin/python",
+    "-m",
+    "real_threshold.run_protocol_regression",
+    "--output",
+    "/home/chenmengjia/samp-paper-rerun-20261212/attacks/protocol_regression_12seeds/result.json"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 3.751486840948928,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-13T01:31:19.766474+00:00",
+  "job": "protocol_regression_12seeds",
+  "output_sha256": {
+    "attempt-1.json": "9e40b2f6ec4100ec35a0490637311e4f7d63f598f55d6b54942437759c3ef787",
+    "console.log": "21cb573cfa2e8de54357501f28ea7fd0fff92305150adab7c94fe853c294dc67",
+    "result.json": "e36c49482f33d0c682fb6a5afd81c4ae54cd1e77a37f162b0e43d056ea894c3b"
+  },
+  "return_code": 0,
+  "stage": "attacks",
+  "started_at_utc": "2026-12-13T01:31:16.013506+00:00",
+  "validation": {
+    "counts": {
+      "hardened_aggregate_plus_one_blocked_before_shares": 12,
+      "hardened_honest_transcript_accepts": 12,
+      "hardened_postcommit_challenge_rejects_same_delta": 12,
+      "hardened_target_ciphertext_blocked_before_shares": 12,
+      "legacy_public_challenge_orthogonal_forgery_accepts": 12,
+      "legacy_target_ciphertext_recovers_target": 12
+    },
+    "projections": 9
+  }
+}

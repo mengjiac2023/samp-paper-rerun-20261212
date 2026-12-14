@@ -1,0 +1,23 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/samp-g1-dropout/benchmarks/msm_bls12_381/target/release/samp-msm-bls12-381",
+    "--scalars",
+    "aggregate",
+    "--reps",
+    "20",
+    "--warmup",
+    "5"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 16.860848114010878,
+  "environment_overrides": {
+    "RAYON_NUM_THREADS": "8"
+  },
+  "finished_at_utc": "2026-12-12T23:13:51.992727+00:00",
+  "job": "d472756_aggregate_t8",
+  "return_code": 0,
+  "stage": "msm",
+  "started_at_utc": "2026-12-12T23:13:35.130496+00:00"
+}

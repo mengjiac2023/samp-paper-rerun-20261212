@@ -1,0 +1,39 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-training/bin/python",
+    "attack_experiments.py",
+    "--n",
+    "8",
+    "--trials",
+    "5",
+    "--quan-bits",
+    "16",
+    "--quan-alpha",
+    "20.0",
+    "--model",
+    "cifar10",
+    "--seed",
+    "42",
+    "--output",
+    "/home/chenmengjia/samp-paper-rerun-20261212/attacks/cifar10_n8/result.json"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 1730.469621737022,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-13T00:05:57.444748+00:00",
+  "job": "cifar10_n8",
+  "output_sha256": {
+    "attempt-1.json": "e8513ed259d4a44c35e528b2f2b16e92cc409b27af5405a21f7769f0c1a3854b",
+    "console.log": "624f58de1aaf2c070cd4191e35da9501b851cdb721f190a4831e9717d7960840",
+    "result.json": "0df2d7e4bb51ef0bc19bcdef023343cdd0b129606d4e5b9bc1701a32ce479d5a"
+  },
+  "return_code": 0,
+  "stage": "attacks",
+  "started_at_utc": "2026-12-12T23:37:06.973636+00:00",
+  "validation": {
+    "json": "result.json",
+    "top_level_type": "dict"
+  }
+}

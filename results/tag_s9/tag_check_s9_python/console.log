@@ -1,0 +1,25 @@
+
+===== attempt 1 started 2026-12-12T23:09:00.141712+00:00 =====
+["/home/chenmengjia/.venv-training/bin/python", "benchmarks/projection_check/bench_tag_check_s9.py", "--runs", "20", "--warmup", "2", "--backend", "python", "--output", "/home/chenmengjia/samp-paper-rerun-20261212/tag_s9/tag_check_s9_python/result.json"]
+setup: d=472756 s=9 n=8 t=3
+run 1/20: total 839.6 ms (challenges 410.3 ms)
+run 2/20: total 840.5 ms (challenges 410.9 ms)
+run 3/20: total 839.1 ms (challenges 408.1 ms)
+run 4/20: total 834.4 ms (challenges 405.8 ms)
+run 5/20: total 831.9 ms (challenges 402.9 ms)
+run 6/20: total 831.2 ms (challenges 401.6 ms)
+run 7/20: total 828.7 ms (challenges 398.2 ms)
+run 8/20: total 826.4 ms (challenges 396.6 ms)
+run 9/20: total 823.7 ms (challenges 394.1 ms)
+run 10/20: total 823.8 ms (challenges 393.9 ms)
+run 11/20: total 822.7 ms (challenges 393.1 ms)
+run 12/20: total 822.5 ms (challenges 393.3 ms)
+run 13/20: total 820.7 ms (challenges 392.0 ms)
+run 14/20: total 820.5 ms (challenges 392.1 ms)
+run 15/20: total 820.7 ms (challenges 392.2 ms)
+run 16/20: total 821.0 ms (challenges 392.1 ms)
+run 17/20: total 820.2 ms (challenges 391.6 ms)
+run 18/20: total 820.9 ms (challenges 392.1 ms)
+run 19/20: total 821.0 ms (challenges 392.1 ms)
+run 20/20: total 820.8 ms (challenges 392.1 ms)
+s=9: 826.5 ± 7.1 ms (n=20, sample std; challenges 397.3 ms, inner products 428.7 ms) on INTEL(R) XEON(R) GOLD 6538Y+

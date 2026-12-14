@@ -1,0 +1,25 @@
+{
+  "attempt": 1,
+  "code_commit": "6f64d808eb32f5413e319f86b651f28da8679b9e",
+  "command": [
+    "/home/chenmengjia/.venv-real/bin/python",
+    "-m",
+    "real_threshold.g1_bfv_smoke",
+    "--runs",
+    "5",
+    "--dimension",
+    "274063",
+    "--base-port",
+    "44410",
+    "--output-dir",
+    "/home/chenmengjia/samp-paper-rerun-20261212/g1/g1_cifar10_d274063_runs5/run-output"
+  ],
+  "cwd": "/home/chenmengjia/samp-g1-dropout",
+  "elapsed_seconds": 3462.3113984590163,
+  "environment_overrides": {},
+  "finished_at_utc": "2026-12-13T02:38:32.846873+00:00",
+  "job": "g1_cifar10_d274063_runs5",
+  "return_code": 0,
+  "stage": "g1",
+  "started_at_utc": "2026-12-13T01:40:50.534016+00:00"
+}
